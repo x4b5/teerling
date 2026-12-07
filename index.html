@@ -1,13 +1,406 @@
 <!doctype html>
-<html lang="nl">
+<html lang="nl" data-lang="nl" data-titel-nl="De teerling is geworpen · Start" data-titel-en="The Die Is Cast · Start">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>De teerling is geworpen</title>
+<title>De teerling is geworpen · Start</title>
+<meta name="description" content="Voor het eerst spelleider bij Dungeons &amp; Dragons? Eerst genoeg om te starten, daarna per level één ding erbij. For first-time Dungeon Masters, in Dutch and English.">
+<script>(function(){var t=null;try{t=new URLSearchParams(location.search).get('lang')||localStorage.getItem('teerling:taal')}catch(e){}if(t!=='nl'&&t!=='en'){t=(navigator.language||'nl').toLowerCase().indexOf('nl')===0?'nl':'en'}document.documentElement.dataset.lang=t;document.documentElement.lang=t})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,700;1,400&amp;family=Grenze+Gotisch:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body>
-<h1>De teerling is geworpen</h1>
-<p>Hier komt de uitleg voor wie voor het eerst spelleider is. We zijn aan het bouwen.</p>
-<p lang="en">A guide for first-time Dungeon Masters. Under construction.</p>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="vul-inkt"/></marker>
+    <marker id="pijl-rood" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="vul-rood-vol"/></marker>
+    <symbol id="d20" viewBox="0 0 60 60">
+      <polygon points="30,3 53.4,16.5 53.4,43.5 30,57 6.6,43.5 6.6,16.5" class="vul-rood lijn-rood"/>
+      <polygon points="30,15 44,39 16,39" class="lijn-rood"/>
+      <path d="M30,3 V15 M30,15 L53.4,16.5 M30,15 L6.6,16.5 M44,39 L53.4,16.5 M44,39 L53.4,43.5 M44,39 L30,57 M16,39 L30,57 M16,39 L6.6,43.5 M16,39 L6.6,16.5" class="lijn-rood" style="stroke-width:1.6"/>
+    </symbol>
+    <symbol id="d20-leeg" viewBox="0 0 60 60">
+      <polygon points="30,3 53.4,16.5 53.4,43.5 30,57 6.6,43.5 6.6,16.5" class="vul-blad lijn"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="balk">
+  <a class="naam" href="index.html"><span class="nl">De teerling is geworpen</span><span class="en">The Die Is Cast</span></a>
+  <div class="taal" role="group" aria-label="Taal / Language">
+    <button type="button" data-taal="nl" aria-pressed="true">NL</button>
+    <button type="button" data-taal="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<nav class="trap" aria-label="Treden / Steps">
+  <a href="index.html" aria-current="page">Start<small><span class="nl">vooraf</span><span class="en">before</span></small></a>
+  <a href="level-1.html">Level 1<small><span class="nl">avond 1</span><span class="en">night 1</span></small></a>
+  <a href="level-2.html">Level 2<small><span class="nl">erbij</span><span class="en">added</span></small></a>
+  <a href="level-3.html">Level 3<small><span class="nl">erbij</span><span class="en">added</span></small></a>
+  <a href="spiek.html"><span class="nl">Tafel</span><span class="en">Table</span><small><span class="nl">spiek</span><span class="en">cheats</span></small></a>
+</nav>
+
+<main class="blad">
+
+  <p class="boven"><span class="nl">Voor wie voor het eerst spelleider is</span><span class="en">For first-time Dungeon Masters</span></p>
+  <h1><span class="nl">De teerling is geworpen</span><span class="en">The Die Is Cast</span></h1>
+
+  <p class="kern">
+    <span class="nl">D&amp;D is samen een verhaal vertellen. Jij vertelt wat er te zien is, je vrienden zeggen wat hun held doet, en de dobbelsteen beslist als het spannend wordt.</span>
+    <span class="en">D&amp;D is telling a story together. You say what there is to see, your friends say what their hero does, and the die decides when things get tense.</span>
+  </p>
+  <p class="leestijd">
+    <span class="nl">Acht minuten lezen. Daarna weet je genoeg om te beginnen. Een teerling is een oud woord voor dobbelsteen: is hij geworpen, dan is het avontuur begonnen.</span>
+    <span class="en">An eight-minute read. After that you know enough to begin. “The die is cast” is an old saying: once it is thrown, the adventure has started.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 270" role="img" aria-labelledby="trap-nl trap-en">
+      <title id="trap-nl" class="nl">Een trap met vier treden: Start, Level 1, Level 2 en Level 3. Je staat op de onderste trede.</title>
+      <title id="trap-en" class="en">A staircase with four steps: Start, Level 1, Level 2 and Level 3. You are on the bottom step.</title>
+      <polyline class="lijn" points="20,222 180,222 180,172 340,172 340,122 500,122 500,72 660,72"/>
+      <text x="100" y="186" text-anchor="middle" class="t-vet">Start</text>
+      <text x="100" y="208" text-anchor="middle" class="t-klein nl">verhaal + dobbelsteen</text>
+      <text x="100" y="208" text-anchor="middle" class="t-klein en">story + die</text>
+      <text x="260" y="136" text-anchor="middle" class="t-vet">Level 1</text>
+      <text x="260" y="158" text-anchor="middle" class="t-klein nl">bord + gevecht</text>
+      <text x="260" y="158" text-anchor="middle" class="t-klein en">board + combat</text>
+      <text x="420" y="86" text-anchor="middle" class="t-vet">Level 2</text>
+      <text x="420" y="108" text-anchor="middle" class="t-klein nl">één ding erbij</text>
+      <text x="420" y="108" text-anchor="middle" class="t-klein en">one thing more</text>
+      <text x="580" y="36" text-anchor="middle" class="t-vet">Level 3</text>
+      <text x="580" y="58" text-anchor="middle" class="t-klein nl">nog één ding erbij</text>
+      <text x="580" y="58" text-anchor="middle" class="t-klein en">one more again</text>
+      <line class="lijn-rood" x1="100" y1="258" x2="100" y2="232" marker-end="url(#pijl-rood)"/>
+      <text x="116" y="256" class="t-vet t-rood nl">je bent hier</text>
+      <text x="116" y="256" class="t-vet t-rood en">you are here</text>
+    </svg>
+    <figcaption>
+      <span class="nl">Je hoeft niet alles te kennen. Op de onderste trede kun je al spelen.</span>
+      <span class="en">You do not need to know everything. You can already play on the bottom step.</span>
+    </figcaption>
+  </figure>
+
+  <h2><span class="nr">1</span><span><span class="nl">Wat is dit voor spel?</span><span class="en">What kind of game is this?</span></span></h2>
+  <p>
+    <span class="nl">Er is geen bord met vakjes waar je overheen loopt, en niemand wint van een ander. Elke speler speelt één held. Eén iemand speelt geen held maar al het andere: de wereld, de monsters, de mensen die je tegenkomt. Dat is de spelleider. Op de doos heet die de <span class="term" lang="en">Dungeon Master</span>, kort <span class="term" lang="en">DM</span>. Dat ben jij.</span>
+    <span class="en">There is no track of squares to walk along, and nobody beats anybody. Each player plays one hero. One person plays no hero but everything else: the world, the monsters, the people you meet. That person is the <span class="term">Dungeon Master</span>, or <span class="term">DM</span> for short. That is you.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 320" role="img" aria-labelledby="tafel-nl tafel-en">
+      <title id="tafel-nl" class="nl">Een tafel van boven gezien. Aan de ene kant zit de spelleider, aan de andere kant vier spelers. In het midden ligt het verhaal.</title>
+      <title id="tafel-en" class="en">A table seen from above. The Dungeon Master sits on one side, four players on the other. The story lies in the middle.</title>
+      <circle class="vul-rood lijn-rood" cx="340" cy="44" r="24"/>
+      <text x="376" y="40" class="t-vet nl">jij, de spelleider</text>
+      <text x="376" y="40" class="t-vet en">you, the Dungeon Master</text>
+      <text x="376" y="60" class="t-klein nl">speelt de hele wereld</text>
+      <text x="376" y="60" class="t-klein en">plays the whole world</text>
+      <rect class="vul-blauw lijn" x="120" y="100" width="440" height="120" rx="14"/>
+      <text x="340" y="156" text-anchor="middle" class="t-groot nl">het verhaal</text>
+      <text x="340" y="156" text-anchor="middle" class="t-groot en">the story</text>
+      <text x="340" y="184" text-anchor="middle" class="t-klein nl">dat maken jullie samen</text>
+      <text x="340" y="184" text-anchor="middle" class="t-klein en">you make it together</text>
+      <line class="lijn" x1="340" y1="72" x2="340" y2="96" marker-end="url(#pijl)"/>
+      <circle class="vul-blad lijn" cx="190" cy="258" r="20"/>
+      <circle class="vul-blad lijn" cx="290" cy="258" r="20"/>
+      <circle class="vul-blad lijn" cx="390" cy="258" r="20"/>
+      <circle class="vul-blad lijn" cx="490" cy="258" r="20"/>
+      <line class="lijn" x1="190" y1="234" x2="190" y2="224" marker-end="url(#pijl)"/>
+      <line class="lijn" x1="290" y1="234" x2="290" y2="224" marker-end="url(#pijl)"/>
+      <line class="lijn" x1="390" y1="234" x2="390" y2="224" marker-end="url(#pijl)"/>
+      <line class="lijn" x1="490" y1="234" x2="490" y2="224" marker-end="url(#pijl)"/>
+      <text x="340" y="306" text-anchor="middle" class="t-vet nl">je vrienden: elk één held</text>
+      <text x="340" y="306" text-anchor="middle" class="t-vet en">your friends: one hero each</text>
+    </svg>
+  </figure>
+
+  <p>
+    <span class="nl">Als spelleider heb je drie taken. Je bent <strong>verteller</strong>: je zegt wat de helden zien, horen en ruiken. Je bent <strong>de stem van iedereen die geen held is</strong>: de wachter bij de poort, het monster in de grot. En je bent <strong>scheidsrechter</strong>: jij zegt wanneer er gegooid wordt en wat er daarna gebeurt.</span>
+    <span class="en">As Dungeon Master you have three jobs. You are the <strong>storyteller</strong>: you say what the heroes see, hear and smell. You are <strong>the voice of everyone who is not a hero</strong>: the guard at the gate, the monster in the cave. And you are the <strong>referee</strong>: you say when dice are rolled and what happens next.</span>
+  </p>
+  <div class="gouden-regel">
+    <p>
+      <span class="nl"><strong>Je bent niet de tegenstander.</strong> De monsters zijn tegen de helden, jij niet. Jij wint als iedereen aan tafel een leuk avontuur had.</span>
+      <span class="en"><strong>You are not the enemy.</strong> The monsters are against the heroes; you are not. You win when everyone at the table had a good adventure.</span>
+    </p>
+  </div>
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">De spelers spelen elk één held; jij speelt de rest van de wereld.</span>
+    <span class="en">Each player plays one hero; you play the rest of the world.</span>
+  </p>
+
+  <h2><span class="nr">2</span><span><span class="nl">De lus: zo gaat het hele spel</span><span class="en">The loop: this is the whole game</span></span></h2>
+  <p>
+    <span class="nl">Het hele spel is één rondje van drie stappen, steeds opnieuw. Of de helden nu praten met een koopman of vechten met een monster: het is altijd dit rondje.</span>
+    <span class="en">The whole game is one loop of three steps, over and over. Whether the heroes are talking to a merchant or fighting a monster: it is always this loop.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 300" role="img" aria-labelledby="lus-nl lus-en">
+      <title id="lus-nl" class="nl">Drie vakken in een kring met pijlen: één, jij beschrijft wat er te zien is; twee, zij zeggen wat hun held doet; drie, jij vertelt wat er gebeurt. Daarna begint het opnieuw.</title>
+      <title id="lus-en" class="en">Three boxes in a circle with arrows: one, you describe what they see; two, they say what their hero does; three, you tell what happens. Then it starts again.</title>
+      <rect class="vul-rood lijn" x="230" y="14" width="220" height="72" rx="8"/>
+      <text x="340" y="44" text-anchor="middle" class="t-vet nl">1 · Jij beschrijft</text>
+      <text x="340" y="44" text-anchor="middle" class="t-vet en">1 · You describe</text>
+      <text x="340" y="68" text-anchor="middle" class="nl">wat er te zien is</text>
+      <text x="340" y="68" text-anchor="middle" class="en">what they see</text>
+
+      <rect class="vul-blauw lijn" x="440" y="210" width="220" height="72" rx="8"/>
+      <text x="550" y="240" text-anchor="middle" class="t-vet nl">2 · Zij zeggen</text>
+      <text x="550" y="240" text-anchor="middle" class="t-vet en">2 · They say</text>
+      <text x="550" y="264" text-anchor="middle" class="nl">wat hun held doet</text>
+      <text x="550" y="264" text-anchor="middle" class="en">what their hero does</text>
+
+      <rect class="vul-rood lijn" x="20" y="210" width="220" height="72" rx="8"/>
+      <text x="130" y="240" text-anchor="middle" class="t-vet nl">3 · Jij vertelt</text>
+      <text x="130" y="240" text-anchor="middle" class="t-vet en">3 · You tell</text>
+      <text x="130" y="264" text-anchor="middle" class="nl">wat er gebeurt</text>
+      <text x="130" y="264" text-anchor="middle" class="en">what happens</text>
+
+      <path class="lijn" d="M456 52 Q 556 70 552 202" marker-end="url(#pijl)"/>
+      <path class="lijn" d="M434 246 L 250 246" marker-end="url(#pijl)"/>
+      <path class="lijn" d="M128 204 Q 124 70 222 52" marker-end="url(#pijl)"/>
+
+      <use href="#d20" x="312" y="112" width="56" height="56"/>
+      <text x="340" y="192" text-anchor="middle" class="t-klein nl">spannend? dan eerst gooien</text>
+      <text x="340" y="192" text-anchor="middle" class="t-klein en">tense? then roll first</text>
+    </svg>
+  </figure>
+
+  <p><span class="nl">Zo klinkt dat aan tafel:</span><span class="en">This is how it sounds at the table:</span></p>
+  <ul>
+    <li>
+      <span class="nl"><strong>Jij:</strong> “Jullie staan voor een oude poort. Hij staat op een kier. Binnen hoor je iets schuifelen. Wat doen jullie?”</span>
+      <span class="en"><strong>You:</strong> “You stand before an old gate. It is slightly open. Inside you hear something shuffling. What do you do?”</span>
+    </li>
+    <li>
+      <span class="nl"><strong>Een speler:</strong> “Ik duw de poort open en houd mijn fakkel naar binnen.”</span>
+      <span class="en"><strong>A player:</strong> “I push the gate open and hold my torch inside.”</span>
+    </li>
+    <li>
+      <span class="nl"><strong>Jij:</strong> “De poort piept. In het licht zie je een rat wegschieten, en verderop een trap naar beneden. Wat doen jullie?”</span>
+      <span class="en"><strong>You:</strong> “The gate creaks. In the light you see a rat dart away, and further on a staircase going down. What do you do?”</span>
+    </li>
+  </ul>
+  <p>
+    <span class="nl">Weet je even niet hoe het verder moet? Zeg dan: <strong>“Wat doen jullie?”</strong> Dat is de belangrijkste zin van de spelleider. Hij geeft de beurt terug aan je vrienden, en jij hebt even tijd om na te denken.</span>
+    <span class="en">Not sure how to go on? Say: <strong>“What do you do?”</strong> It is the most important sentence a Dungeon Master has. It hands the turn back to your friends, and gives you a moment to think.</span>
+  </p>
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">Jij beschrijft, zij zeggen wat ze doen, jij vertelt wat er gebeurt.</span>
+    <span class="en">You describe, they say what they do, you tell what happens.</span>
+  </p>
+
+  <h2><span class="nr">3</span><span><span class="nl">Wanneer gooien we?</span><span class="en">When do we roll?</span></span></h2>
+  <p>
+    <span class="nl">Niet bij alles. Een gewone deur opendoen lukt gewoon. Je gooit alleen als iets <strong>kan mislukken</strong> én het <strong>spannend</strong> is wat er dan gebeurt. Over een gladde muur klimmen terwijl de wachters eraan komen: dát is een worp.</span>
+    <span class="en">Not for everything. Opening an ordinary door just works. You roll only when something <strong>can fail</strong> and it is <strong>exciting</strong> what happens then. Climbing a slippery wall while the guards are coming: that is a roll.</span>
+  </p>
+  <p>
+    <span class="nl">Alle belangrijke worpen gaan met de dobbelsteen met twintig vlakken, de <span class="term" lang="en">d20</span>. De speler gooit, telt er een getal van zijn bord bij op, en vergelijkt het met een doelgetal dat jij noemt. Dat doelgetal heet de <span class="term" lang="en">DC</span>. Is het totaal <strong>gelijk of hoger</strong>, dan lukt het.</span>
+    <span class="en">Every important roll uses the twenty-sided die, the <span class="term">d20</span>. The player rolls, adds a number from their board, and compares it to a target number that you name. That target is called the <span class="term">DC</span>. If the total is <strong>equal or higher</strong>, it works.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 190" role="img" aria-labelledby="worp-nl worp-en">
+      <title id="worp-nl" class="nl">De worp met de d20, plus het getal van het bord, moet minstens het doelgetal zijn.</title>
+      <title id="worp-en" class="en">The d20 roll, plus the number from the board, must be at least the target number.</title>
+      <use href="#d20" x="34" y="24" width="104" height="104"/>
+      <text x="86" y="162" text-anchor="middle" class="t-vet nl">de worp</text>
+      <text x="86" y="162" text-anchor="middle" class="t-vet en">the roll</text>
+      <text x="178" y="88" text-anchor="middle" class="t-groot">+</text>
+      <rect class="vul-blauw lijn" x="218" y="34" width="124" height="84" rx="8"/>
+      <text x="280" y="88" text-anchor="middle" class="t-groot">+3</text>
+      <text x="280" y="162" text-anchor="middle" class="t-vet nl">getal van het bord</text>
+      <text x="280" y="162" text-anchor="middle" class="t-vet en">number on the board</text>
+      <text x="418" y="82" text-anchor="middle" class="t-vet nl">minstens</text>
+      <text x="418" y="82" text-anchor="middle" class="t-vet en">at least</text>
+      <circle class="vul-goud lijn" cx="560" cy="76" r="52"/>
+      <circle class="lijn lijn-stip" cx="560" cy="76" r="40"/>
+      <text x="560" y="68" text-anchor="middle" class="t-klein">DC</text>
+      <text x="560" y="98" text-anchor="middle" class="t-groot">12</text>
+      <text x="560" y="162" text-anchor="middle" class="t-vet nl">het doelgetal</text>
+      <text x="560" y="162" text-anchor="middle" class="t-vet en">the target number</text>
+    </svg>
+  </figure>
+
+  <p>
+    <span class="nl">Welk doelgetal kies je? Hoe moeilijker, hoe hoger. Voor iets makkelijks <strong>10</strong>, voor iets wat best lastig is <strong>15</strong>, voor iets wat echt moeilijk is <strong>20</strong>. Staat er in je boekje al een getal bij, dan gebruik je dat.</span>
+    <span class="en">Which target do you pick? The harder it is, the higher. Something easy is <strong>10</strong>, something fairly tricky is <strong>15</strong>, something really hard is <strong>20</strong>. If your booklet already gives a number, use that one.</span>
+  </p>
+
+  <div class="dobbel" data-bonus="3" data-doel="12">
+    <p>
+      <span class="nl"><strong>Probeer het.</strong> Een held wil over de muur klimmen. Op zijn bord staat +3. Jij zegt: “Dat is DC 12.”</span>
+      <span class="en"><strong>Try it.</strong> A hero wants to climb the wall. Their board says +3. You say: “That is DC 12.”</span>
+    </p>
+    <button type="button" class="dobbel-gooi"><span class="nl">Gooi de d20</span><span class="en">Roll the d20</span></button>
+    <output class="dobbel-uit" aria-live="polite"></output>
+  </div>
+
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">Gooi alleen als het kan mislukken en spannend is: d20 plus het getal van het bord, minstens het doelgetal.</span>
+    <span class="en">Roll only when it can fail and it is exciting: d20 plus the number on the board, at least the target number.</span>
+  </p>
+
+  <h2><span class="nr">4</span><span><span class="nl">Meevaller en tegenvaller</span><span class="en">A lucky break and a setback</span></span></h2>
+  <p>
+    <span class="nl">Soms heeft een held het makkelijker dan normaal: een vriend geeft een kontje, of het plan is erg slim. Dan krijgt hij <span class="term" lang="en">Advantage</span>: hij gooit <strong>twee</strong> d20's en de <strong>hoogste</strong> telt. Heeft hij het juist moeilijker, in het pikkedonker of op een gladde vloer, dan krijgt hij <span class="term" lang="en">Disadvantage</span>: twee d20's en de <strong>laagste</strong> telt.</span>
+    <span class="en">Sometimes a hero has it easier than usual: a friend gives a leg-up, or the plan is very clever. Then they get <span class="term">Advantage</span>: they roll <strong>two</strong> d20s and the <strong>higher</strong> one counts. If things are harder instead, in pitch dark or on a slippery floor, they get <span class="term">Disadvantage</span>: two d20s and the <strong>lower</strong> one counts.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 190" role="img" aria-labelledby="adv-nl adv-en">
+      <title id="adv-nl" class="nl">Twee keer twee dobbelstenen met 7 en 16. Bij Advantage telt de 16 en valt de 7 weg. Bij Disadvantage telt de 7 en valt de 16 weg.</title>
+      <title id="adv-en" class="en">Two pairs of dice showing 7 and 16. With Advantage the 16 counts and the 7 is dropped. With Disadvantage the 7 counts and the 16 is dropped.</title>
+      <text x="160" y="26" text-anchor="middle" class="t-vet t-groen">Advantage</text>
+      <use href="#d20-leeg" x="60" y="44" width="84" height="84"/>
+      <text x="102" y="96" text-anchor="middle" class="t-groot">7</text>
+      <line class="lijn-rood" x1="66" y1="122" x2="138" y2="50"/>
+      <use href="#d20-leeg" x="176" y="44" width="84" height="84"/>
+      <text x="218" y="96" text-anchor="middle" class="t-groot t-groen">16</text>
+      <text x="160" y="160" text-anchor="middle" class="nl">de hoogste telt</text>
+      <text x="160" y="160" text-anchor="middle" class="en">the higher one counts</text>
+
+      <line class="lijn lijn-stip" x1="340" y1="14" x2="340" y2="176"/>
+
+      <text x="520" y="26" text-anchor="middle" class="t-vet t-rood">Disadvantage</text>
+      <use href="#d20-leeg" x="420" y="44" width="84" height="84"/>
+      <text x="462" y="96" text-anchor="middle" class="t-groot t-rood">7</text>
+      <use href="#d20-leeg" x="536" y="44" width="84" height="84"/>
+      <text x="578" y="96" text-anchor="middle" class="t-groot">16</text>
+      <line class="lijn-rood" x1="542" y1="122" x2="614" y2="50"/>
+      <text x="520" y="160" text-anchor="middle" class="nl">de laagste telt</text>
+      <text x="520" y="160" text-anchor="middle" class="en">the lower one counts</text>
+    </svg>
+  </figure>
+
+  <p>
+    <span class="nl">Meer dan twee dobbelstenen worden het nooit, ook niet als er drie redenen zijn. En heeft een held allebei tegelijk, dan heffen ze elkaar op en gooit hij gewoon één d20.</span>
+    <span class="en">It is never more than two dice, even with three reasons. And if a hero has both at once, they cancel out and the hero rolls one d20 as normal.</span>
+  </p>
+
+  <div class="dobbel" data-bonus="3" data-doel="12">
+    <p>
+      <span class="nl"><strong>Zelfde muur, nu met hulp of met pech.</strong> Kies hoe de held gooit en kijk wat het verschil is.</span>
+      <span class="en"><strong>Same wall, now with help or with bad luck.</strong> Choose how the hero rolls and see the difference.</span>
+    </p>
+    <div class="dobbel-wijze" role="group" aria-label="Advantage / Disadvantage">
+      <button type="button" data-wijze="gewoon" aria-pressed="true"><span class="nl">Gewoon</span><span class="en">Normal</span></button>
+      <button type="button" data-wijze="advantage" aria-pressed="false">Advantage</button>
+      <button type="button" data-wijze="disadvantage" aria-pressed="false">Disadvantage</button>
+    </div>
+    <button type="button" class="dobbel-gooi"><span class="nl">Gooi</span><span class="en">Roll</span></button>
+    <output class="dobbel-uit" aria-live="polite"></output>
+  </div>
+
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">Makkelijker dan normaal: twee keer gooien, hoogste telt. Moeilijker: twee keer gooien, laagste telt.</span>
+    <span class="en">Easier than usual: roll twice, higher counts. Harder: roll twice, lower counts.</span>
+  </p>
+
+  <h2><span class="nr">5</span><span><span class="nl">Speel het nu: jij bent de spelleider</span><span class="en">Play it now: you are the Dungeon Master</span></span></h2>
+  <p>
+    <span class="nl">Lezen is één ding, doen is beter. In deze oefenronde spelen wij je vrienden en ben jij de spelleider. Er wordt echt gegooid, dus het loopt elke keer anders. Drie minuten.</span>
+    <span class="en">Reading is one thing, doing is better. In this practice round we play your friends and you are the Dungeon Master. The dice are real, so it goes differently every time. Three minutes.</span>
+  </p>
+  <div class="oefen" data-oefen="start">
+    <noscript><p>Voor de oefenronde moet JavaScript aan staan. / The practice round needs JavaScript.</p></noscript>
+  </div>
+
+  <h2><span class="nr">6</span><span><span class="nl">Klaarzetten voor de eerste avond</span><span class="en">Getting ready for the first night</span></span></h2>
+  <p>
+    <span class="nl">Doe dit vóór je vrienden komen. Vink af wat klaar is; de lijst onthoudt het op dit apparaat.</span>
+    <span class="en">Do this before your friends arrive. Tick what is done; the list remembers it on this device.</span>
+  </p>
+  <ul class="afvink" id="klaarzetten">
+    <li><label><input type="checkbox" data-id="start-readme"><span><span class="nl">Lees het blad dat bovenop ligt in de doos: <span class="term" lang="en">Read Me First</span>. Het zegt hoe je uitpakt.</span><span class="en">Read the sheet on top of the box: <span class="term">Read Me First</span>. It tells you how to unpack.</span></span></label></li>
+    <li><label><input type="checkbox" data-id="start-fiches"><span><span class="nl">Druk de fiches uit het karton en leg ze op soort.</span><span class="en">Punch the tokens out of the cardboard and sort them by type.</span></span></label></li>
+    <li><label><input type="checkbox" data-id="start-kaarten"><span><span class="nl">Leg de kaarten op soort. <strong>Niet schudden</strong>: het is geen kaartspel.</span><span class="en">Sort the cards by type. <strong>Do not shuffle</strong>: it is not a card game.</span></span></label></li>
+    <li><label><input type="checkbox" data-id="start-borden"><span><span class="nl">Leg de vier klassenborden klaar met <strong>level 1</strong> naar boven. Elke vriend kiest er één; twee dezelfde kan niet.</span><span class="en">Lay out the four class boards with <strong>level 1</strong> facing up. Each friend picks one; two of the same is not possible.</span></span></label></li>
+    <li><label><input type="checkbox" data-id="start-geheim"><span><span class="nl">Houd bij jou wat alleen voor de spelleider is: de drie boekjes, de plattegronden, de kaarten van monsters en de monsterfiches, en het blok <span class="term" lang="en">Combat Tracker</span>.</span><span class="en">Keep with you what is for the Dungeon Master only: the three booklets, the maps, the monster cards and monster tokens, and the <span class="term">Combat Tracker</span> pad.</span></span></label></li>
+    <li><label><input type="checkbox" data-id="start-keep"><span><span class="nl">Lees in je boekje alleen het stuk <span class="term" lang="en">Getting Started</span>. Meer hoeft niet. Je vrienden mogen het niet lezen.</span><span class="en">In your booklet, read only the <span class="term">Getting Started</span> part. That is enough. Your friends must not read it.</span></span></label></li>
+    <li><label><input type="checkbox" data-id="start-worp"><span><span class="nl">Speel de oefenronde hierboven twee keer.</span><span class="en">Play the practice round above twice.</span></span></label></li>
+    <li><label><input type="checkbox" data-id="start-level1"><span><span class="nl">Lees de volgende trede: Level 1. Daar staat hoe een gevecht gaat.</span><span class="en">Read the next step: Level 1. It explains how a fight works.</span></span></label></li>
+    <li><label><input type="checkbox" data-id="start-spiek"><span><span class="nl">Leg de spiekpagina klaar op een telefoon of tablet, of print hem.</span><span class="en">Put the cheat sheet ready on a phone or tablet, or print it.</span></span></label></li>
+  </ul>
+
+  <p>
+    <span class="nl">De doos is voor hoogstens <strong>vier spelers en één spelleider</strong>. Begin de avond met twee zinnen over waarom de helden hier zijn. Dan weet iedereen wat hij komt doen.</span>
+    <span class="en">The box is for at most <strong>four players and one Dungeon Master</strong>. Open the night with two sentences about why the heroes are here. Then everyone knows what they came to do.</span>
+  </p>
+
+  <details class="vraag">
+    <summary><span class="nl">Alleen voor de spelleider: met welk boekje begin je?</span><span class="en">Dungeon Master only: which booklet do you start with?</span></summary>
+    <div class="antwoord">
+      <p>
+        <span class="nl">Er zijn drie boekjes. In <span class="term" lang="en">Keep on the Borderlands</span> wordt vooral gepraat, in <span class="term" lang="en">Wilderness</span> verkend en in <span class="term" lang="en">Caves of Chaos</span> gevochten. De Keep is de thuisbasis: daar rusten de helden uit.</span>
+        <span class="en">There are three booklets. <span class="term">Keep on the Borderlands</span> is mostly talking, <span class="term">Wilderness</span> is exploring and <span class="term">Caves of Chaos</span> is fighting. The Keep is home base: that is where the heroes rest.</span>
+      </p>
+      <p>
+        <span class="nl">De makers raden aan te beginnen in het boekje Wilderness, bij <span class="term" lang="en">Region 1: Trail</span>, en daarna aan te komen bij de Keep. Begin je liever meteen in de Keep, dan kan dat ook: elk boekje heeft zijn eigen <span class="term" lang="en">Getting Started</span>.</span>
+        <span class="en">The makers suggest starting in the Wilderness booklet, at <span class="term">Region 1: Trail</span>, and then arriving at the Keep. If you would rather start in the Keep right away, that works too: each booklet has its own <span class="term">Getting Started</span>.</span>
+      </p>
+    </div>
+  </details>
+
+  <div class="gouden-regel">
+    <p>
+      <span class="nl"><strong>Weet je een regel niet?</strong> Zoek hem niet op terwijl iedereen wacht. Kies wat eerlijk voelt, zeg het hardop en speel door. Opzoeken doe je na afloop. Elke spelleider doet dit, ook de ervaren.</span>
+      <span class="en"><strong>Not sure about a rule?</strong> Do not look it up while everyone waits. Pick what feels fair, say it out loud and keep playing. Look it up afterwards. Every Dungeon Master does this, experienced ones too.</span>
+    </p>
+  </div>
+
+  <h2><span class="nr">?</span><span><span class="nl">Overhoor jezelf</span><span class="en">Quiz yourself</span></span></h2>
+  <p>
+    <span class="nl">Bedenk eerst zelf het antwoord. Klik dan pas.</span>
+    <span class="en">Think of the answer first. Only then click.</span>
+  </p>
+  <details class="vraag">
+    <summary><span class="nl">Wat zijn de drie stappen van de lus?</span><span class="en">What are the three steps of the loop?</span></summary>
+    <div class="antwoord"><p>
+      <span class="nl">Jij beschrijft wat er te zien is. Zij zeggen wat hun held doet. Jij vertelt wat er gebeurt. En dan opnieuw.</span>
+      <span class="en">You describe what they see. They say what their hero does. You tell what happens. And then again.</span>
+    </p></div>
+  </details>
+  <details class="vraag">
+    <summary><span class="nl">Een speler wil een gewone deur opendoen. Laat je gooien?</span><span class="en">A player wants to open an ordinary door. Do you ask for a roll?</span></summary>
+    <div class="antwoord"><p>
+      <span class="nl">Nee. Het kan niet echt mislukken en het is niet spannend. Je zegt gewoon wat er achter de deur is.</span>
+      <span class="en">No. It cannot really fail and it is not exciting. You simply say what is behind the door.</span>
+    </p></div>
+  </details>
+  <details class="vraag">
+    <summary><span class="nl">Een speler gooit 9 en heeft +3 op zijn bord. Het doelgetal is 12. Gelukt?</span><span class="en">A player rolls 9 and has +3 on their board. The target number is 12. Success?</span></summary>
+    <div class="antwoord"><p>
+      <span class="nl">Ja. 9 + 3 = 12, en gelijk aan het doelgetal is genoeg.</span>
+      <span class="en">Yes. 9 + 3 = 12, and equal to the target number is enough.</span>
+    </p></div>
+  </details>
+
+  <a class="verder" href="level-1.html">
+    <span><span class="nl">Verder naar Level 1</span><span class="en">On to Level 1</span><small><span class="nl">Het bord lezen en je eerste gevecht</span><span class="en">Reading the board and your first fight</span></small></span>
+    <span class="pijl" aria-hidden="true">→</span>
+  </a>
+
+</main>
+
+<footer class="voet">
+  <p>
+    <span class="nl">Een fan-uitleg in eigen woorden, niet verbonden aan of goedgekeurd door Wizards of the Coast. Dungeons &amp; Dragons en D&amp;D zijn handelsmerken van Wizards of the Coast LLC. De regels komen uit de <a href="https://www.dndbeyond.com/sources/dnd/free-rules">gratis regels van 2024</a>. Voor het spel zelf heb je de doos nodig.</span>
+    <span class="en">A fan-made guide in our own words, not affiliated with or endorsed by Wizards of the Coast. Dungeons &amp; Dragons and D&amp;D are trademarks of Wizards of the Coast LLC. The rules come from the <a href="https://www.dndbeyond.com/sources/dnd/free-rules">2024 free rules</a>. To play, you need the box.</span>
+  </p>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/dobbel.js"></script>
+<script src="js/oefen-start.js"></script>
+<script src="js/oefen.js"></script>
 </body>
 </html>
