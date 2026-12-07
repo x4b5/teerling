@@ -45,7 +45,9 @@ level-2.html   Wat erbij komt op level 2
 level-3.html   Wat erbij komt op level 3
 spiek.html     Spiekpagina voor aan tafel
 wilderness.html  ALLEEN SPELLEIDER: stappenplan eerste avond over de Trail. Verklapt het
-               avontuur; daarom buiten de trap, achter één klik, met noindex. De enige
+               avontuur; daarom buiten de trap, achter één klik, met noindex. Wel een
+               zichtbare balk ernaartoe (`.spelleider-link`) op Start, Level 1 en
+               Tafel: de eigenaar wilde dat de link te vinden is. De enige
                pagina waar namen uit het avontuur op mogen staan.
 css/site.css   Vormgeving ("kaartpapier": ruitjespapier, blauwe kaartlijn, één rood)
 js/site.js     Taalknop en afvinklijst (localStorage, alles blijft op het apparaat)

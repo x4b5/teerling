@@ -409,6 +409,25 @@ strong { font-weight: 700; }
 .geheim > summary { font-size: 1.2rem; padding: 1rem 0.9rem; }
 .geheim > .antwoord { padding: 0.2rem 0.9rem 1.2rem; }
 
+/* De zichtbare link naar een spelleiderspagina */
+.spelleider-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding: 0.85rem 1rem;
+  border: 2px dashed var(--inkt);
+  background: var(--goud-vlak);
+  color: var(--inkt);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.spelleider-link small { display: block; font-size: 0.9rem; letter-spacing: 0.02em; color: var(--rood); }
+.spelleider-link .pijl { font-size: 1.5rem; flex: none; }
+.spelleider-link:hover { background: var(--blauw-vlak); }
+
 /* ---------- Verder ---------- */
 .verder {
   display: flex;
@@ -458,7 +477,7 @@ strong { font-weight: 700; }
 
 @media print {
   body { background: #fff; font-size: 11pt; }
-  .balk .taal, .trap, .verder, .voet, .dobbel { display: none; }
+  .balk .taal, .trap, .verder, .spelleider-link, .voet, .dobbel { display: none; }
   .blad { border: 0; box-shadow: none; padding: 0; max-width: none; }
   .kaart, .vraag { break-inside: avoid; }
 }
