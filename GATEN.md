@@ -10,6 +10,8 @@ gestippeld vakje. Vul niets in op gevoel. Wat we wél weten staat in BRONNEN.md.
 - [ ] In het boekje van woensdag: de bladzijde waar staat **wanneer de helden een level omhoog gaan**. → vakje in `level-2.html`
 - [ ] Play Guide, **"Dropping to 0 Hit Points"**: klopt het met de gratis regels? → vakje in `level-1.html`
 - [ ] De binnenkant van **Read Me First**. → afvinklijst in `index.html`
+- [ ] Eén **Monster Card** (liefst een bandiet), voor- en achterkant: waar staan Armor Class, hit points, het getal om te raken en de schade? → `level-1.html`, sectie 3
+- [ ] Eén wapenkaart en één spreukkaart: staat de schade erop zoals wij zeggen ("1d8 + 3")?
 
 ## Zwak bewijs, nog bevestigen
 

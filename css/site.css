@@ -242,6 +242,69 @@ strong { font-weight: 700; }
 .vul-rood-vol { fill: var(--rood); }
 .vul-blauw-vol { fill: var(--blauw); }
 
+/* Tekeningen met alleen cijfers erin (de woorden staan eronder) mogen wel meekrimpen */
+.tekening.past svg { min-width: 0; }
+/* Tekst op een getekend voorwerp (het bord) houdt zijn eigen kleur, ook in het donker */
+.tekening .t-vast { fill: #26222e; font-size: 15px; font-weight: 700; }
+.tekening.smal svg { max-width: 23rem; margin: 0 auto; }
+
+/* Brede tekeningen schuiven op een smal scherm opzij; zeg dat er dan bij */
+@media (max-width: 34rem) {
+  .tekening:not(.past)::after { display: block; margin-top: 0.4rem; font-size: 0.9rem; font-weight: 700; color: var(--blauw); text-align: center; }
+  html[data-lang="nl"] .tekening:not(.past)::after { content: "← schuif de tekening opzij →"; }
+  html[data-lang="en"] .tekening:not(.past)::after { content: "← slide the drawing sideways →"; }
+}
+.tekening .t-nr { font-family: var(--tekst); font-size: 26px; font-weight: 700; fill: #fff; }
+
+/* ---------- Herkennen: een plaatje van het echte onderdeel, met de naam die erop staat ---------- */
+.herken-kop { font-weight: 700; margin-top: 1.4rem; }
+.herken {
+  list-style: none;
+  padding: 0;
+  margin: 0.7rem 0 0;
+  max-width: none;
+  display: grid;
+  gap: 0.55rem;
+  grid-template-columns: repeat(auto-fit, minmax(15.5rem, 1fr));
+}
+.herken li {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 0.75rem;
+  align-items: center;
+  margin: 0;
+  padding: 0.55rem 0.7rem;
+  border: 2px solid var(--inkt);
+  background: var(--blad);
+  font-size: 1.0625rem;
+  line-height: 1.35;
+}
+.herken svg { display: block; width: 3.5rem; height: 3.5rem; }
+.herken b { display: block; color: var(--blauw); }
+.herken.geheim-spul li { border-style: dashed; }
+
+.dobbelrij { list-style: none; padding: 0; margin: 0.8rem 0 0; max-width: none; display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; }
+.dobbelrij li { margin: 0; text-align: center; font-weight: 700; line-height: 1.2; }
+.dobbelrij li small { display: block; font-weight: 400; color: var(--zacht); }
+.dobbelrij svg { display: block; width: 3.4rem; height: 3.4rem; margin: 0 auto 0.2rem; }
+.dob { fill: var(--rood); stroke: var(--inkt); stroke-width: 2; stroke-linejoin: round; }
+.dob-l { fill: none; stroke: var(--blad); stroke-width: 1.5; opacity: 0.55; stroke-linejoin: round; }
+.dob-t { fill: var(--blad); font-family: var(--tekst); font-size: 20px; font-weight: 700; }
+
+/* Genummerde uitleg onder een tekening */
+.bij-tekening { counter-reset: nr; list-style: none; padding: 0; margin-top: 1rem; }
+.bij-tekening li { counter-increment: nr; display: grid; grid-template-columns: 2rem 1fr; gap: 0.6rem; margin: 0; padding: 0.4rem 0; border-bottom: 1px solid var(--raster); }
+.bij-tekening li::before {
+  content: counter(nr);
+  width: 1.8rem; height: 1.8rem;
+  display: inline-grid; place-items: center;
+  border-radius: 50%;
+  background: var(--rood);
+  color: var(--blad);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
 /* ---------- Blokken ---------- */
 .in-een-zin {
   margin-top: 1.25rem;

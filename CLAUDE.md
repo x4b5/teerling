@@ -70,70 +70,58 @@ Testen: `npm i --no-save playwright && npx playwright install chromium`, daarna
 `node tools/kijk.cjs index.html level-1.html level-2.html level-3.html spiek.html`.
 Beelden komen in `tools/beeld/` (niet in git).
 
-## Stand op 7 december 2026, 's avonds
+## Stand op 7 december 2026, laat op de avond
 
-Af en getest (geen consolefouten, niets loopt buiten beeld, oefenrondes zijn in
-beide talen uit te spelen):
+Alle pagina's bestaan en zijn getest (geen consolefouten, niets loopt buiten
+beeld, beide oefenrondes zijn in alle vertakkingen uit te spelen).
 
-- `index.html` Start, met vier tekeningen, twee oefendobbelstenen, oefenronde, afvinklijst
-- `level-1.html` met vijf tekeningen en het oefengevecht
-- `spiek.html` met tien kaartjes en de dobbelbak
-- `level-2.html` en `level-3.html`: kort, met vakjes voor wat we nog niet weten
+**Herkenning.** De eigenaar vroeg om "tekeningen als herkenning". Daarom:
+
+- `index.html`: de zeven vormen dobbelstenen met wat "1d8 + 3" betekent, en twee
+  lijsten met plaatjes van wat er in de doos zit (voor iedereen / alleen spelleider).
+- `level-1.html`: een schets van het echte bord met cijfers 1 t/m 7 en de uitleg
+  eronder als gewone tekst; plaatjes van de fiches, de kaart On Your Turn, de
+  Combat Tracker en een monsterkaart.
+- De plaatjes zijn eigen schetsen (`<symbol id="i-…">` bovenaan de pagina), in
+  de kleuren van de echte onderdelen. Ze staan in index én level-1: pas je er
+  één aan, pas dan beide aan.
+- Patroon voor nieuwe tekeningen: **cijfers in de tekening, woorden eronder**
+  (`.tekening.past` + `<ol class="bij-tekening">`). Dan blijft het leesbaar op
+  een telefoon.
+
+**Gauntlet-lus, ronde 1 gedaan.** Twee verse beoordelaars:
+
+- Tafeltoets: met alleen de site loste een beginner **6 van de 22** situaties
+  goed op. Grootste gat: de site vertaalde te weinig van wat er echt op bord,
+  kaart en in het boekje staat.
+- Regeltoets: **21 punten**, waarvan 8 echte fouten. De kern (worp, doelgetal,
+  Advantage, beurt) had er geen.
+
+Verwerkt: oefengevecht volgt nu Initiative en is een hele ronde, een 20 geeft
+dubbele schadedobbelstenen; saving throws; Opportunity Attack en Disengage; wat
+Dodge doet; gelijkspel bij Initiative; schade op 0 hit points, stabiel, meteen
+dood; waar het aanvalsgetal staat; welke vaardigheid bij welke handeling; hoe je
+"DC 12 Wisdom (Perception) check" leest; plan voor twee avonden; Heroic
+Inspiration op de spiekpagina; tegenstrijdige afvinklijsten gelijkgetrokken.
+
+Bewust niet gedaan: de lat (dndbeyond.com/how-to-play-dnd) heeft video's; wij
+niet. En wat een held doet na de dood van zijn held staat er niet.
 
 ## Wat nog moet, in deze volgorde
 
-1. **Tekeningen op een telefoon.** De tekst in de SVG's (viewBox 680 breed) wordt
-   op 390 px te klein. Nu staat er een tussenoplossing: `min-width: 30rem` en
-   opzij schuiven. Beter: per tekening minder en grotere tekst, of een staande
-   variant voor smalle schermen. Dit is de grootste zwakte voor gebruik aan tafel.
-2. **De gauntlet-lus draaien** (zie "De lat"). Nog geen enkele ronde gedaan. Begin
-   met de regeltoets op `index.html`, `level-1.html` en `spiek.html`: die drie
-   heeft hij woensdag nodig.
-3. **Foto's van de doos verwerken** zodra de eigenaar ze aanlevert (zie GATEN.md):
-   level 2 en 3 van Fighter, Rogue en Wizard; wanneer je een level omhoog gaat.
-4. **Oefenronde voor Level 2 en 3** (Heroic Inspiration uitdelen; Concentration).
-5. Lettertypen zelf hosten in plaats van via Google Fonts (privacy, en het werkt
-   dan ook zonder internet aan tafel).
+1. **Ronde 2 van de gauntlet-lus**: twee nieuwe, verse beoordelaars met dezelfde
+   opdrachten als ronde 1 (tafeltoets met 22 situaties; regeltoets tegen de
+   gratis regels en BRONNEN.md). Doel: tafeltoets ruim boven de 15, regeltoets
+   zonder echte fouten. Na ronde 3 kiest de eigenaar; niet eindeloos lussen.
+2. **Foto's van de doos verwerken** zodra de eigenaar ze aanlevert (zie GATEN.md).
+3. **De overige brede tekeningen op een telefoon.** De bordschets en de worp
+   passen nu. De rest schuift opzij met een hint; beter is ze om te tekenen
+   volgens het patroon hierboven (trap, tafel, lus, Advantage, Initiative,
+   beurt, aanval, nul hit points).
+4. **Oefenronde voor Level 2 en 3**, en een oefengevecht met meer helden en
+   meer monsters.
+5. Lettertypen zelf hosten in plaats van via Google Fonts.
 
-Let op bij punt 3: de eigenaar noemde **Keep on the Borderlands** als het
-avontuur van woensdag. De makers raden aan te beginnen in het boekje Wilderness
-(Region 1: Trail) en daarna bij de Keep aan te komen. De site laat beide open.
-
-## De lat (gauntlet-lus)
-
-De site moet een kind sneller speelklaar maken dan de officiële beginnersuitleg
-van D&D Beyond. Twee toetsen, elk door een **verse** beoordelaar die het
-bouwwerk niet kent:
-
-1. **Tafeltoets:** een lezer die alleen onze site kent lost tafelsituaties op
-   ("een speler wil over de muur klimmen, wat doe je?"). Alles goed.
-2. **Regeltoets:** een controleur legt elke regel naast de gratis regels van
-   2024 (https://www.dndbeyond.com/sources/dnd/free-rules). Nul fouten.
-
-Na hoogstens drie rondes laten we de eigenaar kiezen; niet eindeloos lussen.
-
-## Bronnen
-
-- Gratis regels 2024: https://www.dndbeyond.com/sources/dnd/free-rules
-- Over de doos: https://www.dndbeyond.com/posts/2031-what-is-heroes-of-the-borderlands-your-gateway-to
-- Productpagina: https://wpn.wizards.com/en/products/starter-set-heroes-of-the-borderlands
-- Review met details: https://gamingtrend.com/reviews/dungeons-dragons-starter-set-heroes-of-the-borderlands-review-d-ds-best-start-so-far/
-
-## Zeker over de doos
-
-Level 1 t/m 3. Vier klassen: Fighter, Rogue, Cleric, Wizard. Geen karakterblad
-maar een klassenbord met kaarten en fiches. Drie boekjes: Keep on the
-Borderlands, Caves of Chaos, Wilderness. Level omhoog na avonturen, geen punten
-tellen. 3 tot 5 spelers. Alleen Engels. Bovenop ligt "Read Me First".
-
-## Open gaten
-
-Zie `GATEN.md`. Die lijst is de waarheid; werk hem bij als er een gat dicht gaat.
-
-## Werkwijze
-
-- Commits in het Nederlands, vorm `feat: …` / `fix: …`, met de reden erbij.
-- Vóór elke commit `git status --short` lezen. Bericht via een bestand
-  (`git commit --file=…`), en niets achter de commit ketenen.
-- Na een wijziging: lokaal openen in licht én donker, in NL én EN, op
-  telefoonbreedte.
+Let op: de eigenaar noemde eerst **Keep on the Borderlands** als avontuur en
+vroeg daarna om een stappenplan voor **Wilderness**. `wilderness.html` volgt de
+volgorde van de makers: Region 1: Trail, dan aankomen bij de Keep.

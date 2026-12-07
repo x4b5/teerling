@@ -4,12 +4,17 @@
 //
 // Soorten stappen:
 //   voorlees  tekst om hardop te zeggen
-//   keuze     een speler zegt iets, de spelleider kiest; kan een waarde onthouden
-//   worp      d20 + bonus tegen een doelgetal; de spelleider zegt of het gelukt is
-//   beurt     Initiative: twee worpen, wie is eerst?
-//   schade    schadeworp; hoeveel hit points blijven er over?
-//   vertel    wat de spelleider vertelt, afhankelijk van een eerdere worp
+//   keuze     een speler zegt iets, de spelleider kiest; kan een waarde onthouden (id + waarde)
+//   worp      d20 + bonus tegen een doelgetal; de spelleider zegt of het gelukt is.
+//             Met aanval: true gelden de regels van een aanval: een 20 raakt altijd
+//             (Critical Hit), een 1 mist altijd.
+//   beurt     Initiative: twee worpen, wie is eerst? Onthoudt of de eerste van de lijst begint.
+//   schade    schadeworp; hoeveel hit points blijven er over? Bij een Critical Hit dubbele dobbelstenen.
+//   vertel    wat de spelleider vertelt
 //   einde     afsluiting
+//
+// Elke stap mag alleenAls en alleenAlsNiet hebben (een sleutel of een lijst sleutels):
+// de stap wordt overgeslagen als die voorwaarde niet klopt.
 (() => {
   const dobbel = (zijden) => Math.floor(Math.random() * zijden) + 1;
 
@@ -35,22 +40,27 @@
   };
 
   const VERDER = { nl: 'Verder', en: 'Next' };
+  const HET_MONSTER = { nl: 'Het monster', en: 'The monster' };
   const getal = (n) => (n < 0 ? `− ${Math.abs(n)}` : `+ ${n}`);
+  const lijst = (x) => (x === undefined ? [] : [].concat(x));
 
   // Een rij knoppen waarvan er minstens één goed is. Fout = uitleg en opnieuw proberen.
-  const keuzeBlok = (opties, klaar) => {
+  const keuzeBlok = (opties, hulp, klaar) => {
     const wrap = maak('div');
     const rij = maak('div', 'oefen-opties');
     const uitleg = maak('div', 'oefen-uitleg');
     uitleg.setAttribute('aria-live', 'polite');
     opties.forEach((optie) => {
       const el = knop(optie.label, 'knop', () => {
-        rij.querySelectorAll('button').forEach((b) => b.removeAttribute('data-gekozen'));
+        if (el.dataset.gekozen === 'fout') return;
+        rij.querySelectorAll('button[data-gekozen="goed"]').forEach((b) => b.removeAttribute('data-gekozen'));
         el.dataset.gekozen = optie.goed ? 'goed' : 'fout';
         uitleg.replaceChildren(tweetalig('p', optie.goed ? 'goed' : 'fout', optie.uitleg));
         if (optie.goed) {
           rij.querySelectorAll('button').forEach((b) => { b.disabled = true; });
           klaar(optie);
+        } else {
+          hulp.telFout();
         }
       });
       rij.append(el);
@@ -60,30 +70,30 @@
   };
 
   const bouwers = {
-    voorlees: (stap, stand, verder) => {
+    voorlees: (stap, stand, hulp) => {
       const blok = maak('div');
       blok.append(
         tweetalig('p', 'oefen-wie', { nl: 'Zeg dit hardop, alsof je vrienden erbij zitten:', en: 'Say this out loud, as if your friends were here:' }),
         tweetalig('blockquote', 'oefen-citaat', stap.tekst),
-        knop({ nl: 'Gezegd. Verder', en: 'Said it. Next' }, 'knop knop-vol', () => verder({})),
+        knop({ nl: 'Gezegd. Verder', en: 'Said it. Next' }, 'knop knop-vol', () => hulp.verder({})),
       );
       return blok;
     },
 
-    keuze: (stap, stand, verder) => {
+    keuze: (stap, stand, hulp) => {
       const blok = maak('div');
       if (stap.wie) blok.append(tweetalig('p', 'oefen-wie', stap.wie));
       if (stap.zegt) blok.append(tweetalig('blockquote', 'oefen-citaat speler', stap.zegt));
       blok.append(tweetalig('p', 'oefen-vraag', stap.vraag));
       const na = maak('div');
-      blok.append(keuzeBlok(stap.opties, (optie) => {
+      blok.append(keuzeBlok(stap.opties, hulp, (optie) => {
         const onthoud = stap.id && optie.waarde !== undefined ? { [stap.id]: optie.waarde } : {};
-        na.replaceChildren(knop(VERDER, 'knop knop-vol', () => verder(onthoud)));
+        na.replaceChildren(knop(VERDER, 'knop knop-vol', () => hulp.verder(onthoud)));
       }), na);
       return blok;
     },
 
-    worp: (stap, stand, verder) => {
+    worp: (stap, stand, hulp) => {
       const doel = stap.doelVan ? stand.onthouden[stap.doelVan] : stap.doel;
       const wijze = stap.wijzeVan ? stand.onthouden[stap.wijzeVan] : (stap.wijze || 'gewoon');
       const naam = stap.doelNaam || 'DC';
@@ -91,22 +101,35 @@
       blok.append(tweetalig('p', 'oefen-vraag', stap.inleiding));
       blok.append(maak('p', 'oefen-som-uitleg', `d20 ${getal(stap.bonus)}  →  ${naam} ${doel}${wijze === 'gewoon' ? '' : `  ·  ${wijze === 'advantage' ? 'Advantage' : 'Disadvantage'}`}`));
       const uit = maak('div');
-      const gooi = knop({ nl: 'De speler gooit', en: 'The player rolls' }, 'dobbel-gooi', () => {
+      const gooi = knop(stap.gooiLabel || { nl: 'De speler gooit', en: 'The player rolls' }, 'dobbel-gooi', () => {
         gooi.disabled = true;
         const a = dobbel(20);
         const b = dobbel(20);
         const telt = wijze === 'advantage' ? Math.max(a, b) : wijze === 'disadvantage' ? Math.min(a, b) : a;
         const totaal = telt + stap.bonus;
-        const gelukt = totaal >= doel;
+        const altijdRaak = Boolean(stap.aanval) && telt === 20;
+        const altijdMis = Boolean(stap.aanval) && telt === 1;
+        const gelukt = altijdRaak || (!altijdMis && totaal >= doel);
         const som = maak('p', 'dobbel-som');
         if (wijze !== 'gewoon') som.append(maak('span', 'weg', String(telt === a ? b : a)), document.createTextNode(' '));
         som.append(document.createTextNode(`${telt} ${getal(stap.bonus)} = ${totaal}`));
-        const goedUitleg = gelukt
-          ? { nl: `Klopt. ${totaal} is ${doel} of hoger: gelukt.`, en: `Right. ${totaal} is ${doel} or higher: success.` }
-          : { nl: `Klopt. ${totaal} is lager dan ${doel}: mislukt.`, en: `Right. ${totaal} is lower than ${doel}: failure.` };
-        const foutUitleg = gelukt
-          ? { nl: `Kijk nog eens: ${totaal} is ${doel} of hoger. Gelijk is ook genoeg.`, en: `Look again: ${totaal} is ${doel} or higher. Equal is enough too.` }
-          : { nl: `Kijk nog eens: ${totaal} is lager dan ${doel}.`, en: `Look again: ${totaal} is lower than ${doel}.` };
+
+        let goedUitleg;
+        let foutUitleg;
+        if (altijdRaak) {
+          goedUitleg = { nl: 'Klopt. Een 20 op de dobbelsteen raakt altijd, en het is een Critical Hit: dubbele schadedobbelstenen!', en: 'Right. A 20 on the die always hits, and it is a Critical Hit: double damage dice!' };
+          foutUitleg = { nl: 'Kijk naar de dobbelsteen: een 20 raakt bij een aanval altijd.', en: 'Look at the die: a 20 always hits in an attack.' };
+        } else if (altijdMis) {
+          goedUitleg = { nl: 'Klopt. Een 1 op de dobbelsteen mist bij een aanval altijd.', en: 'Right. A 1 on the die always misses in an attack.' };
+          foutUitleg = { nl: 'Kijk naar de dobbelsteen: een 1 mist bij een aanval altijd.', en: 'Look at the die: a 1 always misses in an attack.' };
+        } else if (gelukt) {
+          goedUitleg = { nl: `Klopt. ${totaal} is ${doel} of hoger.`, en: `Right. ${totaal} is ${doel} or higher.` };
+          foutUitleg = { nl: `Kijk nog eens: ${totaal} is ${doel} of hoger. Gelijk is ook genoeg.`, en: `Look again: ${totaal} is ${doel} or higher. Equal is enough too.` };
+        } else {
+          goedUitleg = { nl: `Klopt. ${totaal} is lager dan ${doel}.`, en: `Right. ${totaal} is lower than ${doel}.` };
+          foutUitleg = { nl: `Kijk nog eens: ${totaal} is lager dan ${doel}.`, en: `Look again: ${totaal} is lower than ${doel}.` };
+        }
+
         const na = maak('div');
         uit.replaceChildren(
           som,
@@ -114,8 +137,9 @@
           keuzeBlok([
             { label: stap.jaLabel || { nl: 'Gelukt', en: 'Success' }, goed: gelukt, uitleg: gelukt ? goedUitleg : foutUitleg },
             { label: stap.neeLabel || { nl: 'Mislukt', en: 'Failure' }, goed: !gelukt, uitleg: gelukt ? foutUitleg : goedUitleg },
-          ], () => {
-            na.replaceChildren(knop(VERDER, 'knop knop-vol', () => verder(stap.id ? { [stap.id]: gelukt } : {})));
+          ], hulp, () => {
+            const onthoud = stap.id ? { [stap.id]: gelukt, [`${stap.id}Kritiek`]: altijdRaak } : {};
+            na.replaceChildren(knop(VERDER, 'knop knop-vol', () => hulp.verder(onthoud)));
           }),
           na,
         );
@@ -124,7 +148,7 @@
       return blok;
     },
 
-    beurt: (stap, stand, verder) => {
+    beurt: (stap, stand, hulp) => {
       const blok = maak('div');
       blok.append(tweetalig('p', 'oefen-vraag', stap.inleiding));
       const uit = maak('div');
@@ -136,15 +160,15 @@
           uitslag = stap.wie.map((w) => ({ ...w, totaal: dobbel(20) + w.bonus }));
         }
         const hoogste = Math.max(...uitslag.map((u) => u.totaal));
-        const lijst = maak('ul', 'oefen-lijst');
+        const rij = maak('ul', 'oefen-lijst');
         uitslag.forEach((u) => {
           const li = maak('li');
           li.append(tweetalig('span', '', u.naam), document.createTextNode(`: ${u.totaal}`));
-          lijst.append(li);
+          rij.append(li);
         });
         const na = maak('div');
         uit.replaceChildren(
-          lijst,
+          rij,
           tweetalig('p', 'oefen-vraag', { nl: 'Wie is als eerste aan de beurt?', en: 'Who takes the first turn?' }),
           keuzeBlok(uitslag.map((u) => ({
             label: u.naam,
@@ -152,8 +176,9 @@
             uitleg: u.totaal === hoogste
               ? { nl: 'Klopt. De hoogste begint, daarna de volgende.', en: 'Right. The highest goes first, then the next.' }
               : { nl: 'Nee: de hoogste worp begint.', en: 'No: the highest roll goes first.' },
-          })), () => {
-            na.replaceChildren(knop(VERDER, 'knop knop-vol', () => verder({})));
+          })), hulp, () => {
+            const onthoud = stap.id ? { [stap.id]: uitslag[0].totaal === hoogste } : {};
+            na.replaceChildren(knop(VERDER, 'knop knop-vol', () => hulp.verder(onthoud)));
           }),
           na,
         );
@@ -162,34 +187,44 @@
       return blok;
     },
 
-    schade: (stap, stand, verder) => {
+    schade: (stap, stand, hulp) => {
+      const kritiek = Boolean(stap.kritiekVan && stand.onthouden[`${stap.kritiekVan}Kritiek`]);
+      const doelwit = stap.doelwit || HET_MONSTER;
       const blok = maak('div');
       blok.append(tweetalig('p', 'oefen-vraag', stap.inleiding));
+      if (kritiek) {
+        blok.append(tweetalig('p', 'oefen-som-uitleg', {
+          nl: 'Critical Hit: je gooit de schadedobbelsteen twee keer en telt alles op.',
+          en: 'Critical Hit: you roll the damage die twice and add it all up.',
+        }));
+      }
       const uit = maak('div');
       const gooi = knop({ nl: 'Gooi de schade', en: 'Roll the damage' }, 'dobbel-gooi', () => {
         gooi.disabled = true;
-        const worp = dobbel(stap.zijden);
-        const schade = worp + stap.bonus;
+        const worpen = Array.from({ length: kritiek ? 2 : 1 }, () => dobbel(stap.zijden));
+        const ogen = worpen.reduce((som, w) => som + w, 0);
+        const schade = ogen + stap.bonus;
         const over = Math.max(0, stap.hp - schade);
-        const fout = [...new Set([Math.max(0, stap.hp - worp), stap.hp, schade])].filter((n) => n !== over).slice(0, 2);
-        const opties = [over, ...fout].sort((x, y) => x - y);
+        const andere = [...new Set([Math.max(0, stap.hp - ogen), stap.hp, schade, over + 1])].filter((n) => n !== over).slice(0, 2);
+        const opties = [over, ...andere].sort((x, y) => x - y);
+        const bijNul = stap.bijNul || { nl: 'Het monster is verslagen.', en: 'The monster is defeated.' };
         const na = maak('div');
         uit.replaceChildren(
-          maak('p', 'dobbel-som', `${worp} ${getal(stap.bonus)} = ${schade}`),
+          maak('p', 'dobbel-som', `${worpen.join(' + ')} ${getal(stap.bonus)} = ${schade}`),
           tweetalig('p', 'oefen-vraag', {
-            nl: `Dat is ${schade} schade. Het monster had ${stap.hp} hit points. Hoeveel heeft het er nog?`,
-            en: `That is ${schade} damage. The monster had ${stap.hp} hit points. How many are left?`,
+            nl: `Dat is ${schade} schade. ${doelwit.nl} had ${stap.hp} hit points. Hoeveel blijven er over?`,
+            en: `That is ${schade} damage. ${doelwit.en} had ${stap.hp} hit points. How many are left?`,
           }),
           keuzeBlok(opties.map((n) => ({
             label: { nl: String(n), en: String(n) },
             goed: n === over,
             uitleg: n === over
               ? (over === 0
-                ? { nl: `Klopt: ${stap.hp} − ${schade} komt op 0 of lager. Het monster is verslagen.`, en: `Right: ${stap.hp} − ${schade} is 0 or lower. The monster is defeated.` }
-                : { nl: `Klopt: ${stap.hp} − ${schade} = ${over}. Het monster vecht door.`, en: `Right: ${stap.hp} − ${schade} = ${over}. The monster fights on.` })
+                ? { nl: `Klopt: ${stap.hp} − ${schade} komt op 0 of lager. ${bijNul.nl}`, en: `Right: ${stap.hp} − ${schade} is 0 or lower. ${bijNul.en}` }
+                : { nl: `Klopt: ${stap.hp} − ${schade} = ${over}. Zoveel fiches blijven er liggen.`, en: `Right: ${stap.hp} − ${schade} = ${over}. That many tokens stay.` })
               : { nl: `Reken nog eens: ${stap.hp} min ${schade}. Lager dan 0 kan niet.`, en: `Work it out again: ${stap.hp} minus ${schade}. It cannot go below 0.` },
-          })), () => {
-            na.replaceChildren(knop(VERDER, 'knop knop-vol', () => verder(stap.id ? { [stap.id]: over === 0 } : {})));
+          })), hulp, () => {
+            na.replaceChildren(knop(VERDER, 'knop knop-vol', () => hulp.verder(stap.id ? { [stap.id]: over === 0 } : {})));
           }),
           na,
         );
@@ -198,53 +233,65 @@
       return blok;
     },
 
-    vertel: (stap, stand, verder) => {
+    vertel: (stap, stand, hulp) => {
       const blok = maak('div');
       const tak = stap.als === undefined ? stap : (stand.onthouden[stap.als] ? stap.gelukt : stap.mislukt);
       blok.append(
-        tweetalig('p', 'oefen-wie', { nl: 'Nu vertel jij wat er gebeurt. Bijvoorbeeld:', en: 'Now you tell what happens. For example:' }),
+        tweetalig('p', 'oefen-wie', { nl: 'Nu vertel jij wat er gebeurt. Zeg het hardop, bijvoorbeeld:', en: 'Now you tell what happens. Say it out loud, for example:' }),
         tweetalig('blockquote', 'oefen-citaat', tak.tekst),
       );
       if (tak.les) blok.append(tweetalig('p', '', tak.les));
-      blok.append(knop(VERDER, 'knop knop-vol', () => verder({})));
+      blok.append(knop(VERDER, 'knop knop-vol', () => hulp.verder({})));
       return blok;
     },
 
-    einde: (stap, stand, verder, opnieuw) => {
+    einde: (stap, stand, hulp) => {
       const blok = maak('div');
+      const score = stand.fouten === 0
+        ? { nl: 'Alles in één keer goed!', en: 'Everything right first time!' }
+        : { nl: `${stand.fouten} keer had je een tweede poging nodig. Speel nog eens en kijk of het zonder kan.`, en: `You needed a second try ${stand.fouten} time(s). Play again and see if you can do without.` };
       blok.append(
         tweetalig('p', 'oefen-klaar', stap.tekst),
-        knop({ nl: 'Nog een keer spelen', en: 'Play again' }, 'knop', opnieuw),
+        tweetalig('p', 'oefen-wie', score),
+        knop({ nl: 'Nog een keer spelen', en: 'Play again' }, 'knop', hulp.opnieuw),
       );
       return blok;
     },
   };
 
+  const BEGIN = { index: 0, onthouden: {}, fouten: 0 };
+
   const start = (wortel, scenario) => {
-    let stand = { index: 0, onthouden: {} };
+    let stand = BEGIN;
+
+    const past = (stap, onthouden) => lijst(stap.alleenAls).every((sleutel) => Boolean(onthouden[sleutel]))
+      && lijst(stap.alleenAlsNiet).every((sleutel) => !onthouden[sleutel]);
 
     const toon = () => {
       const stap = scenario.stappen[stand.index];
       const bouw = bouwers[stap.soort];
       if (!bouw) return;
+      const hulp = {
+        verder: (erbij) => {
+          const onthouden = { ...stand.onthouden, ...erbij };
+          // Sla stappen over die bij een andere afloop horen.
+          const rest = scenario.stappen.slice(stand.index + 1);
+          const sprong = rest.findIndex((s) => past(s, onthouden));
+          stand = { ...stand, index: stand.index + 1 + (sprong === -1 ? rest.length - 1 : sprong), onthouden };
+          toon();
+          wortel.querySelector('button')?.focus({ preventScroll: true });
+        },
+        opnieuw: () => {
+          stand = BEGIN;
+          toon();
+        },
+        telFout: () => {
+          stand = { ...stand, fouten: stand.fouten + 1 };
+        },
+      };
       // Geen "stap x van y": door de vertakkingen is y niet voor elke afloop gelijk.
       const teller = tweetalig('p', 'oefen-teller', { nl: 'Jij bent de spelleider', en: 'You are the Dungeon Master' });
-      const verder = (erbij) => {
-        const onthouden = { ...stand.onthouden, ...erbij };
-        // Sla stappen over die bij een andere afloop horen (alleenAls / alleenAlsNiet).
-        const past = (s) => (s.alleenAls === undefined || Boolean(onthouden[s.alleenAls]))
-          && (s.alleenAlsNiet === undefined || !onthouden[s.alleenAlsNiet]);
-        const rest = scenario.stappen.slice(stand.index + 1);
-        const sprong = rest.findIndex(past);
-        stand = { index: stand.index + 1 + (sprong === -1 ? rest.length - 1 : sprong), onthouden };
-        toon();
-        wortel.querySelector('button')?.focus({ preventScroll: true });
-      };
-      const opnieuw = () => {
-        stand = { index: 0, onthouden: {} };
-        toon();
-      };
-      wortel.replaceChildren(tweetalig('h3', 'oefen-titel', scenario.titel), teller, bouw(stap, stand, verder, opnieuw));
+      wortel.replaceChildren(tweetalig('h3', 'oefen-titel', scenario.titel), teller, bouw(stap, stand, hulp));
     };
 
     toon();

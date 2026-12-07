@@ -16,7 +16,7 @@ komen in een gestippeld vakje, met "kijk in je boekje" erbij.
 - "Designed for 2-4 players and a Dungeon Master". [WotC: dndbeyond.com/en/heroes]
 - Leeftijd 12+. [REVIEW: geekdad, thealexandrian]
 - Niet in het Nederlands. Wel Engels, en sinds maart 2026 Frans, Duits, Italiaans, Spaans. [WotC: dndbeyond.com/posts/2145-heroes-of-the-borderlands-arrives-in-localized]
-- Een sessie: stukken van 30 tot 90 minuten. [WotC: posts/2062, posts/2063]
+- De boekjes zijn "suitable for 30- to 90-minute game sessions": één speelsessie duurt dus 30 tot 90 minuten (niet: elk stukje). [WotC: posts/2062, posts/2063]
 - Van uitpakken tot spelen: ongeveer 20 minuten bij testers. [WotC: posts/2063]
 
 ## Read Me First, voorkant [FOTO: geekdad.com/wp-content/uploads/2025/10/DNDBorderlands-Components.png]
@@ -89,6 +89,62 @@ Level 2 en 3, **alleen de Cleric is bekend** [FOTO: attachments/12/313 en /315]:
 Subklassen op level 3: Cleric Life of Light [WotC: posts/2045]; Fighter Champion
 of Eldritch Knight, Rogue Thief of Assassin [REVIEW: enworld, solorpgstudio];
 Wizard twee richtingen, gedrukte namen niet bevestigd.
+
+## Wat de foto's laten zien (voor de herkenningstekeningen) [FOTO]
+
+Read Me First (geekdad …/DNDBorderlands-Components.png): een rood vouwblad met
+van elk onderdeel een plaatje en de naam eronder.
+
+- **For Everyone:** Play Guide, Quick-Start Guide; 8 Background, 8 Species, 55
+  Equipment, 53 Spell en 4 On Your Turn Cards; 8 Player Character, 40 Power, 46
+  Hit Point, 75 Gold Piece en 6 Gem Tokens; 11 dobbelstenen (rood); 8 Class
+  Boards; 4 Storage Baggies.
+- **For the Dungeon Master only:** de drie boekjes; 42 Monster, 20 Magic Item
+  en 20 NPC Cards; 5 grote en 4 halve Poster Maps; 18 Terrain en 80 Monster
+  Tokens; Combat Tracker; 5 Handouts.
+- Er is een plattegrond met de naam **TRAIL**, "1 Square = 5 Feet".
+- Dobbelstenen: 1 d4, 4 d6, 1 d8, 1 d10, 1 d12, 2 d20, 1 tientallen. [WotC: posts/2031]
+
+Fiches (dndbeyond.com/attachments/12/252/tokens.jpg): Hit Point = zwart met een
+rood hart, "1HP" en "5HP"; Power = klein, zwart, oranje krul; goud = munt met
+1, 5 of 25.
+
+Klassenbord (geekdad …/DNDBorderlands-Classes.png), bij alle vier dezelfde indeling:
+
+- Donker bord, per klasse een andere kleur; linksboven een embleem, "LEVEL 1"
+  en de naam van de klasse.
+- **Links:** "Ability Modifiers · Saving Throws & Skills": zes eigenschappen
+  met een getal in een rondje, en onder elk de Save en de vaardigheden met een
+  eigen getal (bv. "+2 DEX Save, +2 Acrobatics, +2 Sleight of Hand, +2 Stealth").
+  Linksonder een rondje "Heroic Inspiration" en een vak "What you need to play"
+  met de startkaarten en het startgoud.
+- **Midden:** Initiative, Speed ("30 Feet"), Hit Point Maximum met de tekst
+  "Place Hit Point Tokens here. Remove them as you take damage. If you are
+  reduced to 0 Hit Points, see the 'Dropping to 0 Hit Points' section on page
+  16 of the Play Guide." Een rood vak Armor Class. Daaronder vakken voor
+  kaarten, en een rode balk met "Melee/Ranged Attack Rolls" of "Spell Attack
+  Rolls: d20 + 5 · Spell Save DC: 13".
+- **Rechts:** de krachten van de klasse (met stippelrondjes voor Power Tokens),
+  "Playing a …", "Gaining a Level", en "After a Short Rest" / "After a Long Rest".
+  Aan de rand twee flappen: Species Card en Background Card.
+- Op het bord van de Wizard staat de Concentration-regel voluit: "The DC equals
+  10 or half the damage taken (round down), whichever number is higher."
+
+Startkaarten: Cleric o.a. Cure Wounds (genezen), 8 spreuken; Wizard 9 spreuken;
+Fighter Chain Mail, Greatsword, Shortbow; Rogue Dagger, Shortbow, Shortsword,
+Leather Armor, Thieves' Tools.
+
+Kaart On Your Turn (geekdad …/DNDBorderlands-Actions.png): crème met een rode
+band. Kant "On your turn: combat": move up to your Speed (mag je opdelen), take
+one action, communicate (kort praten is gratis), interact with one thing (één
+voorwerp gratis), take one Bonus Action alleen als iets hem geeft. Kant
+"Actions": de twaalf acties. Dodge: "attack rolls against you have Disadvantage,
+and you make Dexterity saving throws with Advantage".
+
+Bij de Keep, uit het artikel van de makers [WotC: posts/2062]: de poortwachters
+houden de helden aan en moedigen ze aan hun diensten aan te bieden; in de
+tavern (area 9) "a warm meal and maybe a rumor or two"; rusten in de traveler's
+inn (area 8). Het gevecht met Pral is "likely", niet zeker.
 
 ## Fiches [FOTO]
 

@@ -15,18 +15,18 @@ window.OEFENINGEN = {
       {
         soort: 'keuze',
         wie: { nl: 'Een speler zegt:', en: 'A player says:' },
-        zegt: { nl: 'Ik kijk eerst even rond. Wat staat er nog meer in de kelder?', en: 'I look around first. What else is in the cellar?' },
+        zegt: { nl: 'Ik steek eerst mijn fakkel aan.', en: 'I light my torch first.' },
         vraag: { nl: 'Laat je gooien?', en: 'Do you ask for a roll?' },
         opties: [
           {
             label: { nl: 'Ja, gooien', en: 'Yes, roll' },
             goed: false,
-            uitleg: { nl: 'Liever niet. Gewoon rondkijken kan niet mislukken en er staat niets op het spel.', en: 'Better not. Just looking around cannot fail and nothing is at stake.' },
+            uitleg: { nl: 'Liever niet. Een fakkel aansteken kan niet echt mislukken en er staat niets op het spel.', en: 'Better not. Lighting a torch cannot really fail and nothing is at stake.' },
           },
           {
             label: { nl: 'Nee, gewoon vertellen', en: 'No, just tell them' },
             goed: true,
-            uitleg: { nl: 'Goed. Je vertelt wat er staat: tonnen, een bezem, een emmer naast de hond. Geen worp nodig.', en: 'Good. You tell them what is there: barrels, a broom, a bucket next to the dog. No roll needed.' },
+            uitleg: { nl: 'Goed. Je vertelt wat het licht laat zien: tonnen, een bezem, een emmer naast de hond. Geen worp nodig.', en: 'Good. You tell them what the light shows: barrels, a broom, a bucket next to the dog. No roll needed.' },
           },
         ],
       },
@@ -44,7 +44,7 @@ window.OEFENINGEN = {
           {
             label: { nl: 'Nee, het lukt gewoon', en: 'No, it just works' },
             goed: false,
-            uitleg: { nl: 'Dat mag, maar je mist iets spannends: de hond kan wakker worden. Hier past een worp.', en: 'You may, but you miss something exciting: the dog might wake up. A roll fits here.' },
+            uitleg: { nl: 'Dan mis je iets spannends: de hond kan wakker worden, en dat verandert het verhaal. Hier past een worp.', en: 'Then you miss something exciting: the dog might wake up, and that changes the story. A roll fits here.' },
           },
         ],
       },
@@ -66,9 +66,9 @@ window.OEFENINGEN = {
             uitleg: { nl: 'Kan ook. Dan vind jij het best lastig, bijvoorbeeld omdat de vloer kraakt. Jij bent de spelleider.', en: 'That works too. You judge it fairly tricky, perhaps because the floor creaks. You are the Dungeon Master.' },
           },
           {
-            label: { nl: 'DC 25', en: 'DC 25' },
+            label: { nl: 'DC 20', en: 'DC 20' },
             goed: false,
-            uitleg: { nl: 'Te hoog. 25 is voor iets wat heel erg moeilijk is. Langs een slapende hond sluipen is dat niet.', en: 'Too high. 25 is for something very hard indeed. Sneaking past a sleeping dog is not that.' },
+            uitleg: { nl: 'Te hoog. 20 is voor iets wat echt moeilijk is. Langs een hond sluipen die diep slaapt is dat niet.', en: 'Too high. 20 is for something really hard. Sneaking past a dog that is fast asleep is not that.' },
           },
         ],
       },
@@ -91,25 +91,26 @@ window.OEFENINGEN = {
             uitleg: { nl: 'Nee, dat is voor als het moeilijker wordt. Dit plan maakt het juist makkelijker.', en: 'No, that is for when things get harder. This plan makes it easier.' },
           },
           {
-            label: { nl: 'Niets', en: 'Nothing' },
-            goed: false,
-            uitleg: { nl: 'Mag, maar als je slimme plannen beloont, gaan je vrienden er meer bedenken. Dat maakt het spel leuker.', en: 'Allowed, but if you reward clever plans, your friends will come up with more. That makes the game better.' },
+            label: { nl: 'Niets extra', en: 'Nothing extra' },
+            goed: true,
+            waarde: 'gewoon',
+            uitleg: { nl: 'Dat mag: jij beslist. De sluiper gooit dan gewoon één d20. Tip: als je slimme plannen beloont met Advantage, gaan je vrienden er meer bedenken.', en: 'That is allowed: you decide. The sneaker then rolls one d20 as normal. Tip: if you reward clever plans with Advantage, your friends will come up with more.' },
           },
         ],
       },
       {
         soort: 'worp',
         id: 'sluip',
-        bonus: 5,
+        bonus: 2,
         doelVan: 'dc',
         wijzeVan: 'wijze',
-        inleiding: { nl: 'Op het bord van de sluiper staat +5 bij sluipen. Je zegt het doelgetal en laat gooien.', en: 'The sneaker\'s board shows +5 for sneaking. You name the target number and ask for the roll.' },
+        inleiding: { nl: 'Jij zegt: “Gooi Stealth.” In de linkerkolom van zijn bord staat +2 Stealth. Je noemt het doelgetal en laat gooien.', en: 'You say: “Roll Stealth.” The left column of their board shows +2 Stealth. You name the target number and ask for the roll.' },
       },
       {
         soort: 'vertel',
         als: 'sluip',
         gelukt: {
-          tekst: { nl: 'Je glipt langs de hond. Hij zucht in zijn slaap. Je staat bij de kist. Wat doe je?', en: 'You slip past the dog. It sighs in its sleep. You are at the chest. What do you do?' },
+          tekst: { nl: 'Je glipt langs de hond. Hij zucht in zijn slaap. Je tilt het deksel van de kist op: tien goudstukken glinsteren in het licht. Wat doe je?', en: 'You slip past the dog. It sighs in its sleep. You lift the lid of the chest: ten gold pieces glint in the light. What do you do?' },
           les: { nl: 'Zie je: je eindigt weer met “Wat doe je?”. De lus begint opnieuw.', en: 'See: you end with “What do you do?” again. The loop starts over.' },
         },
         mislukt: {
