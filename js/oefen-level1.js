@@ -163,7 +163,7 @@
             {
               label: { nl: '“Je held is dood.”', en: '“Your hero is dead.”' },
               goed: false,
-              uitleg: { nl: 'Nee. Een held op 0 is bewusteloos. Meteen dood is hij alleen bij een reusachtige klap, en dat komt bijna nooit voor.', en: 'No. A hero at 0 is unconscious. They only die at once from a gigantic blow, which almost never happens.' },
+              uitleg: { nl: 'Nee. Een held op 0 is bewusteloos. Meteen dood is hij alleen bij een heel grote klap; dat is zeldzaam.', en: 'No. A hero at 0 is unconscious. They only die at once from a very big blow; that is rare.' },
             },
             {
               label: { nl: '“Je bent bewusteloos. Begin van je eigen beurt: gooi een d20.”', en: '“You are unconscious. Start of your own turn: roll a d20.”' },
