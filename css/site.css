@@ -552,3 +552,9 @@ strong { font-weight: 700; }
   .blad { border: 0; box-shadow: none; padding: 0; max-width: none; }
   .kaart, .vraag { break-inside: avoid; }
 }
+
+/* Spiekpagina: sprongen naar de kaartjes */
+.sprongen { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1rem; }
+.sprongen a { padding: 0.3rem 0.7rem; border: 1.5px solid var(--blauw); border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 0.95rem; color: var(--blauw); background: var(--blad); }
+.spiek .kaart { scroll-margin-top: 1rem; }
+@media print { .sprongen { display: none; } }
