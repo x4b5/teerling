@@ -1,17 +1,26 @@
 # Open gaten
 
-Wat we nog niet uit een bron weten. Op de site staat hiervoor een gestippeld
-vakje. Vul niets in op gevoel.
+Wat we nog niet uit een sterke bron weten. Op de site staat hiervoor een
+gestippeld vakje. Vul niets in op gevoel. Wat we wél weten staat in BRONNEN.md.
 
 ## Wachten op foto's uit de doos
 
-- [ ] De vier klassenborden, voor- en achterkant: wat staat er bij level 1, 2 en 3?
-- [ ] Het begin van het boekje *Keep on the Borderlands*: wat zegt het de spelleider te doen, en wanneer gaan de helden naar level 2 en 3?
-- [ ] "Read Me First": de stappen van het klaarzetten, in volgorde.
+- [ ] Klassenborden **Fighter, Rogue, Wizard**: de kant van level 2, en het bord van level 3 (beide kanten). → `level-2.html` en `level-3.html`
+- [ ] Klassenbord **Cleric**, level 3, kant Light Domain.
+- [ ] In het boekje van woensdag: de bladzijde waar staat **wanneer de helden een level omhoog gaan**. → vakje in `level-2.html`
+- [ ] Play Guide, **"Dropping to 0 Hit Points"**: klopt het met de gratis regels? → vakje in `level-1.html`
+- [ ] De binnenkant van **Read Me First**. → afvinklijst in `index.html`
 
-## Nog uit te zoeken
+## Zwak bewijs, nog bevestigen
 
-- [ ] Welke regels de doos weglaat of eenvoudiger maakt dan de volledige regels.
-- [ ] Waar de fiches op het bord precies voor dienen.
-- [ ] Of de doos twee subklassen per klasse heeft op level 3 (bronnen spreken elkaar tegen).
-- [ ] Aanbevolen leeftijd, en of de spelleider meetelt in "3 tot 5 spelers".
+- [ ] Level 2 na twee grotten, level 3 na vijf (twee spelers zeggen het, de uitgever niet).
+- [ ] Opdrachten in de Keep geven geen level (één speler).
+- [ ] Subklassen van Fighter (Champion / Eldritch Knight) en Rogue (Thief / Assassin): uit recensies.
+- [ ] De gedrukte namen van de twee Wizard-richtingen.
+
+## Dicht
+
+- [x] Heeft de doos subklassen? Ja: het bord van level 3 heeft twee kanten. (foto van het bord)
+- [x] Telt de spelleider mee in "3 tot 5"? Ja: 2 tot 4 spelers plus een spelleider, hoogstens 4 + 1.
+- [x] Waar dienen de fiches voor? Hit points, Power Tokens (krachten en spreuken), goud.
+- [x] Welke regels zitten in de doos? Zie BRONNEN.md, "Regels: zitten ze in de doos?".

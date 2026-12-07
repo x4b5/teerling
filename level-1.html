@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="nl" data-lang="nl" data-titel-nl="De teerling is geworpen · Level 1" data-titel-en="The Die Is Cast · Level 1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De teerling is geworpen · Level 1</title>
+<meta name="description" content="Level 1: het klassenbord lezen en je eerste gevecht leiden. Level 1: reading the class board and running your first fight.">
+<script>(function(){var t=null;try{t=new URLSearchParams(location.search).get('lang')||localStorage.getItem('teerling:taal')}catch(e){}if(t!=='nl'&&t!=='en'){t=(navigator.language||'nl').toLowerCase().indexOf('nl')===0?'nl':'en'}document.documentElement.dataset.lang=t;document.documentElement.lang=t})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,700;1,400&amp;family=Grenze+Gotisch:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <marker id="pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="vul-inkt"/></marker>
+    <symbol id="d20" viewBox="0 0 60 60">
+      <polygon points="30,3 53.4,16.5 53.4,43.5 30,57 6.6,43.5 6.6,16.5" class="vul-rood lijn-rood"/>
+      <polygon points="30,15 44,39 16,39" class="lijn-rood"/>
+      <path d="M30,3 V15 M30,15 L53.4,16.5 M30,15 L6.6,16.5 M44,39 L53.4,16.5 M44,39 L53.4,43.5 M44,39 L30,57 M16,39 L30,57 M16,39 L6.6,43.5 M16,39 L6.6,16.5" class="lijn-rood" style="stroke-width:1.6"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="balk">
+  <a class="naam" href="index.html"><span class="nl">De teerling is geworpen</span><span class="en">The Die Is Cast</span></a>
+  <div class="taal" role="group" aria-label="Taal / Language">
+    <button type="button" data-taal="nl" aria-pressed="true">NL</button>
+    <button type="button" data-taal="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<nav class="trap" aria-label="Treden / Steps">
+  <a href="index.html">Start<small><span class="nl">vooraf</span><span class="en">before</span></small></a>
+  <a href="level-1.html" aria-current="page">Level 1<small><span class="nl">avond 1</span><span class="en">night 1</span></small></a>
+  <a href="level-2.html">Level 2<small><span class="nl">erbij</span><span class="en">added</span></small></a>
+  <a href="level-3.html">Level 3<small><span class="nl">erbij</span><span class="en">added</span></small></a>
+  <a href="spiek.html"><span class="nl">Tafel</span><span class="en">Table</span><small><span class="nl">spiek</span><span class="en">cheats</span></small></a>
+</nav>
+
+<main class="blad">
+
+  <p class="boven"><span class="nl">Level 1 · de eerste avond</span><span class="en">Level 1 · the first night</span></p>
+  <h1><span class="nl">Het bord en het gevecht</span><span class="en">The board and the fight</span></h1>
+
+  <p class="kern">
+    <span class="nl">Een gevecht is dezelfde lus als altijd, alleen om de beurt. En alles wat je over een held moet weten, ligt op zijn bord.</span>
+    <span class="en">A fight is the same loop as always, only in turns. And everything you need to know about a hero lies on their board.</span>
+  </p>
+  <p class="leestijd">
+    <span class="nl">Tien minuten lezen, daarna een oefengevecht. Ken je dit, dan kun je de hele eerste avond leiden.</span>
+    <span class="en">A ten-minute read, then a practice fight. Know this and you can run the whole first night.</span>
+  </p>
+
+  <h2><span class="nr">1</span><span><span class="nl">Het bord: je held op tafel</span><span class="en">The board: your hero on the table</span></span></h2>
+  <p>
+    <span class="nl">Elke speler heeft een klassenbord. Daar staat op wat zijn held kan, en er liggen fiches en kaarten op. Jij hoeft de borden niet uit je hoofd te kennen. Je moet alleen weten waar je vrienden moeten kijken.</span>
+    <span class="en">Every player has a class board. It shows what their hero can do, and tokens and cards lie on it. You do not need to know the boards by heart. You only need to know where your friends should look.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 330" role="img" aria-labelledby="bord-nl bord-en">
+      <title id="bord-nl" class="nl">Een schets van een klassenbord met vier vakken: hit points met fiches, drie losse getallen (Armor Class, Initiative, Speed), getallen voor je worpen, en krachten met Power Tokens en kaarten.</title>
+      <title id="bord-en" class="en">A sketch of a class board with four areas: hit points with tokens, three single numbers (Armor Class, Initiative, Speed), numbers for your rolls, and powers with Power Tokens and cards.</title>
+      <rect class="vul-blad lijn" x="14" y="14" width="652" height="302" rx="12"/>
+
+      <rect class="vul-rood lijn" x="34" y="34" width="270" height="124" rx="8"/>
+      <text x="50" y="62" class="t-vet">Hit Points</text>
+      <circle class="vul-rood-vol" cx="62" cy="92" r="11"/><circle class="vul-rood-vol" cx="92" cy="92" r="11"/><circle class="vul-rood-vol" cx="122" cy="92" r="11"/><circle class="vul-rood-vol" cx="152" cy="92" r="11"/><circle class="vul-rood-vol" cx="182" cy="92" r="11"/>
+      <circle class="lijn-rood lijn-stip" cx="212" cy="92" r="11"/><circle class="lijn-rood lijn-stip" cx="242" cy="92" r="11"/>
+      <text x="50" y="132" class="t-klein nl">fiches: zoveel klappen kan je held nog hebben</text>
+      <text x="50" y="132" class="t-klein en">tokens: how many hits your hero can still take</text>
+
+      <rect class="vul-goud lijn" x="324" y="34" width="100" height="124" rx="8"/>
+      <text x="374" y="62" text-anchor="middle" class="t-klein">Armor Class</text>
+      <text x="374" y="108" text-anchor="middle" class="t-groot">16</text>
+      <text x="374" y="140" text-anchor="middle" class="t-klein nl">raak vanaf</text>
+      <text x="374" y="140" text-anchor="middle" class="t-klein en">hit from</text>
+      <rect class="vul-goud lijn" x="436" y="34" width="100" height="124" rx="8"/>
+      <text x="486" y="62" text-anchor="middle" class="t-klein">Initiative</text>
+      <text x="486" y="108" text-anchor="middle" class="t-groot">+1</text>
+      <text x="486" y="140" text-anchor="middle" class="t-klein nl">wie eerst</text>
+      <text x="486" y="140" text-anchor="middle" class="t-klein en">who is first</text>
+      <rect class="vul-goud lijn" x="548" y="34" width="100" height="124" rx="8"/>
+      <text x="598" y="62" text-anchor="middle" class="t-klein">Speed</text>
+      <text x="598" y="108" text-anchor="middle" class="t-groot">30</text>
+      <text x="598" y="140" text-anchor="middle" class="t-klein nl">6 vakjes</text>
+      <text x="598" y="140" text-anchor="middle" class="t-klein en">6 squares</text>
+
+      <rect class="vul-blauw lijn" x="34" y="172" width="270" height="124" rx="8"/>
+      <text x="50" y="200" class="t-vet nl">Getallen voor je worpen</text>
+      <text x="50" y="200" class="t-vet en">Numbers for your rolls</text>
+      <text x="50" y="230" class="t-vet t-blauw">+5   +3   +1   −1</text>
+      <text x="50" y="258" class="t-klein nl">staan al uitgerekend bij elke vaardigheid;</text>
+      <text x="50" y="258" class="t-klein en">already worked out next to each skill;</text>
+      <text x="50" y="278" class="t-klein nl">tel het juiste getal bij de d20 op</text>
+      <text x="50" y="278" class="t-klein en">add the right one to the d20</text>
+
+      <rect class="vul-groen lijn" x="324" y="172" width="324" height="124" rx="8"/>
+      <text x="340" y="200" class="t-vet nl">Krachten en kaarten</text>
+      <text x="340" y="200" class="t-vet en">Powers and cards</text>
+      <circle class="vul-blauw-vol" cx="352" cy="230" r="11"/><circle class="lijn-blauw lijn-stip" cx="382" cy="230" r="11"/>
+      <text x="404" y="236" class="t-vet t-blauw">Power Tokens</text>
+      <text x="340" y="268" class="t-klein nl">fiche eraf = kracht gebruikt; rusten brengt ze terug</text>
+      <text x="340" y="268" class="t-klein en">token off = power used; resting brings them back</text>
+    </svg>
+    <figcaption>
+      <span class="nl">Een schets, geen foto. Het echte bord ziet er anders uit, maar deze vier dingen staan erop.</span>
+      <span class="en">A sketch, not a photo. The real board looks different, but these four things are on it.</span>
+    </figcaption>
+  </figure>
+
+  <ul>
+    <li>
+      <span class="nl"><span class="term" lang="en">Hit Points</span>: hoeveel schade een held kan hebben. Voor elk punt ligt er een fiche. Krijgt hij schade, dan gaan er fiches af.</span>
+      <span class="en"><span class="term">Hit Points</span>: how much damage a hero can take. There is a token for each point. When the hero takes damage, tokens come off.</span>
+    </li>
+    <li>
+      <span class="nl"><span class="term" lang="en">Armor Class</span>: hoe moeilijk de held te raken is. Het is het doelgetal voor iedereen die hem aanvalt.</span>
+      <span class="en"><span class="term">Armor Class</span>: how hard the hero is to hit. It is the target number for anyone attacking them.</span>
+    </li>
+    <li>
+      <span class="nl"><span class="term" lang="en">Power Tokens</span>: krachten en spreuken die op kunnen. Wil een speler zo'n kracht gebruiken, dan haalt hij er één fiche af.</span>
+      <span class="en"><span class="term">Power Tokens</span>: powers and spells that can run out. To use such a power, the player takes one token off.</span>
+    </li>
+  </ul>
+
+  <p><span class="nl">De vier helden op level 1, in één oogopslag:</span><span class="en">The four heroes at level 1, at a glance:</span></p>
+  <div class="rij">
+    <div class="kaart">
+      <h3>Fighter</h3>
+      <p><span class="nl">De vechter. <strong>12</strong> hit points, moeilijk te raken. Kan zichzelf één keer oplappen met <span class="term" lang="en">Second Wind</span>.</span><span class="en">The warrior. <strong>12</strong> hit points, hard to hit. Can patch themselves up once with <span class="term">Second Wind</span>.</span></p>
+    </div>
+    <div class="kaart">
+      <h3>Rogue</h3>
+      <p><span class="nl">De sluiper. <strong>9</strong> hit points, vaak als eerste aan de beurt. Doet extra schade met <span class="term" lang="en">Sneak Attack</span>.</span><span class="en">The sneak. <strong>9</strong> hit points, often first to act. Deals extra damage with <span class="term">Sneak Attack</span>.</span></p>
+    </div>
+    <div class="kaart">
+      <h3>Cleric</h3>
+      <p><span class="nl">De genezer. <strong>8</strong> hit points. Heeft spreuken op kaarten, ook om vrienden beter te maken.</span><span class="en">The healer. <strong>8</strong> hit points. Has spells on cards, including ones that heal friends.</span></p>
+    </div>
+    <div class="kaart">
+      <h3>Wizard</h3>
+      <p><span class="nl">De tovenaar. <strong>7</strong> hit points, dus kwetsbaar. Heeft de meeste spreuken.</span><span class="en">The spellcaster. <strong>7</strong> hit points, so fragile. Has the most spells.</span></p>
+    </div>
+  </div>
+  <div class="let-op">
+    <p>
+      <span class="nl"><strong>Het bord is de baas.</strong> Staat er op het bord of op een kaart iets anders dan hier, dan geldt wat daar staat.</span>
+      <span class="en"><strong>The board is the boss.</strong> If the board or a card says something different from this page, the board or card wins.</span>
+    </p>
+  </div>
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">Fiches zijn hit points en krachten; de getallen tel je bij de d20 op.</span>
+    <span class="en">Tokens are hit points and powers; the numbers get added to the d20.</span>
+  </p>
+
+  <h2><span class="nr">2</span><span><span class="nl">Een gevecht begint: wie is eerst?</span><span class="en">A fight begins: who goes first?</span></span></h2>
+  <p>
+    <span class="nl">Zodra het vechten wordt, zeg je: <strong>“Gooi <span lang="en">Initiative</span>!”</strong> Elke speler gooit een d20 en telt het getal bij <span class="term" lang="en">Initiative</span> van zijn bord erbij op. Jij gooit voor de monsters. Schrijf alles van hoog naar laag op het blok <span class="term" lang="en">Combat Tracker</span>. Dat is de volgorde, en die blijft elke ronde hetzelfde.</span>
+    <span class="en">As soon as it comes to fighting, you say: <strong>“Roll Initiative!”</strong> Each player rolls a d20 and adds the <span class="term">Initiative</span> number from their board. You roll for the monsters. Write everything from high to low on the <span class="term">Combat Tracker</span> pad. That is the order, and it stays the same every round.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 190" role="img" aria-labelledby="init-nl init-en">
+      <title id="init-nl" class="nl">Vier vakken van links naar rechts met de worpen 18, 14, 9 en 6. De hoogste is eerst aan de beurt; na de laatste begint de volgende ronde weer vooraan.</title>
+      <title id="init-en" class="en">Four boxes from left to right with the rolls 18, 14, 9 and 6. The highest acts first; after the last one the next round starts at the front again.</title>
+      <rect class="vul-blauw lijn" x="20" y="40" width="140" height="80" rx="8"/>
+      <text x="90" y="74" text-anchor="middle" class="t-groot">18</text>
+      <text x="90" y="104" text-anchor="middle">Rogue</text>
+      <rect class="vul-rood lijn" x="186" y="40" width="140" height="80" rx="8"/>
+      <text x="256" y="74" text-anchor="middle" class="t-groot">14</text>
+      <text x="256" y="104" text-anchor="middle" class="nl">monsters</text>
+      <text x="256" y="104" text-anchor="middle" class="en">monsters</text>
+      <rect class="vul-blauw lijn" x="352" y="40" width="140" height="80" rx="8"/>
+      <text x="422" y="74" text-anchor="middle" class="t-groot">9</text>
+      <text x="422" y="104" text-anchor="middle">Fighter</text>
+      <rect class="vul-blauw lijn" x="518" y="40" width="140" height="80" rx="8"/>
+      <text x="588" y="74" text-anchor="middle" class="t-groot">6</text>
+      <text x="588" y="104" text-anchor="middle">Wizard</text>
+      <line class="lijn" x1="162" y1="80" x2="182" y2="80" marker-end="url(#pijl)"/>
+      <line class="lijn" x1="328" y1="80" x2="348" y2="80" marker-end="url(#pijl)"/>
+      <line class="lijn" x1="494" y1="80" x2="514" y2="80" marker-end="url(#pijl)"/>
+      <path class="lijn lijn-stip" d="M588 124 V 158 H 90 V 128" marker-end="url(#pijl)"/>
+      <text x="340" y="24" text-anchor="middle" class="t-vet nl">hoogste eerst</text>
+      <text x="340" y="24" text-anchor="middle" class="t-vet en">highest first</text>
+      <text x="340" y="180" text-anchor="middle" class="t-klein nl">volgende ronde: zelfde volgorde</text>
+      <text x="340" y="180" text-anchor="middle" class="t-klein en">next round: same order</text>
+    </svg>
+  </figure>
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">Iedereen gooit d20 plus Initiative; de hoogste begint, en die volgorde blijft.</span>
+    <span class="en">Everyone rolls d20 plus Initiative; the highest starts, and that order stays.</span>
+  </p>
+
+  <h2><span class="nr">3</span><span><span class="nl">Een beurt: bewegen en één actie</span><span class="en">A turn: move and one action</span></span></h2>
+  <p>
+    <span class="nl">Wie aan de beurt is, mag twee dingen: <strong>bewegen</strong> en <strong>één actie</strong> doen. In welke volgorde mag hij zelf weten. Bewegen kan tot zijn <span class="term" lang="en">Speed</span>. Op de plattegrond is één vakje 5 feet, dus met Speed 30 loop je hoogstens 6 vakjes.</span>
+    <span class="en">Whoever's turn it is may do two things: <strong>move</strong> and take <strong>one action</strong>. The order is up to them. Moving goes up to their <span class="term">Speed</span>. On the map one square is 5 feet, so with Speed 30 you walk at most 6 squares.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 170" role="img" aria-labelledby="beurt-nl beurt-en">
+      <title id="beurt-nl" class="nl">Een beurt is bewegen plus één actie. Soms komt daar een Bonus Action bij, maar alleen als een kaart of het bord dat zegt.</title>
+      <title id="beurt-en" class="en">A turn is moving plus one action. Sometimes a Bonus Action is added, but only if a card or the board says so.</title>
+      <rect class="vul-blauw lijn" x="20" y="30" width="190" height="90" rx="8"/>
+      <text x="115" y="68" text-anchor="middle" class="t-vet nl">bewegen</text>
+      <text x="115" y="68" text-anchor="middle" class="t-vet en">move</text>
+      <text x="115" y="94" text-anchor="middle" class="t-klein nl">tot je Speed</text>
+      <text x="115" y="94" text-anchor="middle" class="t-klein en">up to your Speed</text>
+      <text x="232" y="86" text-anchor="middle" class="t-groot">+</text>
+      <rect class="vul-rood lijn" x="254" y="30" width="190" height="90" rx="8"/>
+      <text x="349" y="68" text-anchor="middle" class="t-vet nl">één actie</text>
+      <text x="349" y="68" text-anchor="middle" class="t-vet en">one action</text>
+      <text x="349" y="94" text-anchor="middle" class="t-klein nl">meestal: aanvallen</text>
+      <text x="349" y="94" text-anchor="middle" class="t-klein en">usually: attack</text>
+      <text x="466" y="86" text-anchor="middle" class="t-groot">+</text>
+      <rect class="vul-blad lijn lijn-stip" x="488" y="30" width="172" height="90" rx="8"/>
+      <text x="574" y="68" text-anchor="middle" class="t-vet">Bonus Action</text>
+      <text x="574" y="94" text-anchor="middle" class="t-klein nl">alleen als een kaart het zegt</text>
+      <text x="574" y="94" text-anchor="middle" class="t-klein en">only if a card says so</text>
+      <text x="340" y="152" text-anchor="middle" class="t-klein nl">Elke speler heeft de kaart “On Your Turn”: daar staat dit ook op.</text>
+      <text x="340" y="152" text-anchor="middle" class="t-klein en">Every player has the “On Your Turn” card: this is on it too.</text>
+    </svg>
+  </figure>
+
+  <p>
+    <span class="nl">De actie is bijna altijd <span class="term" lang="en">Attack</span> (aanvallen) of <span class="term" lang="en">Magic</span> (een spreuk doen). Wil iemand ver rennen, dan kiest hij <span class="term" lang="en">Dash</span>: nog een keer zijn Speed erbij. Weet een speler niet wat hij moet doen? Dan is <span class="term" lang="en">Dodge</span> (ontwijken) een goede keuze. Dat staat ook als tip op de kaart.</span>
+    <span class="en">The action is nearly always <span class="term">Attack</span> or <span class="term">Magic</span> (casting a spell). If someone wants to run far, they choose <span class="term">Dash</span>: their Speed once more. A player who cannot decide? Then <span class="term">Dodge</span> is a good choice. The card gives that tip too.</span>
+  </p>
+  <p>
+    <span class="nl">De monsters krijgen net zo'n beurt, en die speel jij: bewegen en één actie. Wat een monster kan, staat op zijn kaart.</span>
+    <span class="en">The monsters get the same kind of turn, and you play it: move and one action. What a monster can do is on its card.</span>
+  </p>
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">Elke beurt: bewegen plus één actie, voor helden en voor monsters.</span>
+    <span class="en">Every turn: move plus one action, for heroes and for monsters.</span>
+  </p>
+
+  <h2><span class="nr">4</span><span><span class="nl">Aanvallen: raak of mis, en dan schade</span><span class="en">Attacking: hit or miss, then damage</span></span></h2>
+  <p>
+    <span class="nl">Een aanval is dezelfde worp als op de startpagina. Alleen is het doelgetal nu de <span class="term" lang="en">Armor Class</span> van wie aangevallen wordt. De aanvaller gooit d20 en telt zijn aanvalsgetal erbij op. Gelijk of hoger? <strong>Raak.</strong> Dan gooit hij de schade die op de kaart van zijn wapen of spreuk staat, en gaan er bij het doelwit zoveel hit points af.</span>
+    <span class="en">An attack is the same roll as on the start page. Only now the target number is the <span class="term">Armor Class</span> of whoever is attacked. The attacker rolls d20 and adds their attack number. Equal or higher? <strong>A hit.</strong> Then they roll the damage shown on their weapon or spell card, and the target loses that many hit points.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 230" role="img" aria-labelledby="aanval-nl aanval-en">
+      <title id="aanval-nl" class="nl">Stroomschema: d20 plus aanvalsgetal. Is dat minstens de Armor Class? Ja: raak, schade gooien, hit points eraf. Nee: mis, er gebeurt niets.</title>
+      <title id="aanval-en" class="en">Flow chart: d20 plus attack number. Is that at least the Armor Class? Yes: hit, roll damage, hit points off. No: miss, nothing happens.</title>
+      <use href="#d20" x="20" y="34" width="72" height="72"/>
+      <text x="56" y="130" text-anchor="middle" class="t-klein nl">+ aanvalsgetal</text>
+      <text x="56" y="130" text-anchor="middle" class="t-klein en">+ attack number</text>
+      <line class="lijn" x1="100" y1="70" x2="134" y2="70" marker-end="url(#pijl)"/>
+      <rect class="vul-goud lijn" x="142" y="30" width="170" height="80" rx="8"/>
+      <text x="227" y="64" text-anchor="middle" class="t-vet nl">minstens de</text>
+      <text x="227" y="64" text-anchor="middle" class="t-vet en">at least the</text>
+      <text x="227" y="88" text-anchor="middle" class="t-vet">Armor Class?</text>
+      <line class="lijn" x1="316" y1="70" x2="352" y2="70" marker-end="url(#pijl)"/>
+      <text x="334" y="58" text-anchor="middle" class="t-klein t-groen nl">ja</text>
+      <text x="334" y="58" text-anchor="middle" class="t-klein t-groen en">yes</text>
+      <rect class="vul-groen lijn" x="360" y="30" width="140" height="80" rx="8"/>
+      <text x="430" y="64" text-anchor="middle" class="t-vet nl">raak!</text>
+      <text x="430" y="64" text-anchor="middle" class="t-vet en">a hit!</text>
+      <text x="430" y="88" text-anchor="middle" class="t-klein nl">gooi de schade</text>
+      <text x="430" y="88" text-anchor="middle" class="t-klein en">roll the damage</text>
+      <line class="lijn" x1="504" y1="70" x2="532" y2="70" marker-end="url(#pijl)"/>
+      <rect class="vul-rood lijn" x="540" y="30" width="126" height="80" rx="8"/>
+      <text x="603" y="64" text-anchor="middle" class="t-vet">Hit Points</text>
+      <text x="603" y="88" text-anchor="middle" class="t-klein nl">eraf</text>
+      <text x="603" y="88" text-anchor="middle" class="t-klein en">come off</text>
+      <line class="lijn" x1="227" y1="114" x2="227" y2="158" marker-end="url(#pijl)"/>
+      <text x="244" y="140" class="t-klein t-rood nl">nee</text>
+      <text x="244" y="140" class="t-klein t-rood en">no</text>
+      <rect class="vul-blad lijn lijn-stip" x="142" y="166" width="170" height="50" rx="8"/>
+      <text x="227" y="197" text-anchor="middle" class="t-vet nl">mis: er gebeurt niets</text>
+      <text x="227" y="197" text-anchor="middle" class="t-vet en">miss: nothing happens</text>
+    </svg>
+  </figure>
+
+  <p>
+    <span class="nl">Valt een monster een held aan, dan gooi <strong>jij</strong>: d20 plus het aanvalsgetal van de monsterkaart, tegen de Armor Class op het bord van die held. De speler gooit dan niets.</span>
+    <span class="en">When a monster attacks a hero, <strong>you</strong> roll: d20 plus the attack number on the monster card, against the Armor Class on that hero's board. The player rolls nothing.</span>
+  </p>
+  <div class="rij">
+    <div class="kaart">
+      <h3><span class="nl">Een 20 op de dobbelsteen</span><span class="en">A 20 on the die</span></h3>
+      <p><span class="nl">Altijd raak, en een <span class="term" lang="en">Critical Hit</span>: gooi alle schadedobbelstenen twee keer en tel ze op.</span><span class="en">Always a hit, and a <span class="term">Critical Hit</span>: roll all the damage dice twice and add them up.</span></p>
+    </div>
+    <div class="kaart">
+      <h3><span class="nl">Een 1 op de dobbelsteen</span><span class="en">A 1 on the die</span></h3>
+      <p><span class="nl">Altijd mis, wat er ook bij opgeteld wordt. Dit geldt alleen bij aanvallen.</span><span class="en">Always a miss, whatever gets added. This applies to attacks only.</span></p>
+    </div>
+  </div>
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">d20 plus aanvalsgetal, minstens de Armor Class: raak, schade gooien, hit points eraf.</span>
+    <span class="en">d20 plus attack number, at least the Armor Class: hit, roll damage, hit points off.</span>
+  </p>
+
+  <h2><span class="nr">5</span><span><span class="nl">Nul hit points: wat nu?</span><span class="en">Zero hit points: now what?</span></span></h2>
+  <p>
+    <span class="nl">Een <strong>monster</strong> op 0 hit points is verslagen. Fiche van tafel.</span>
+    <span class="en">A <strong>monster</strong> at 0 hit points is defeated. Take its token off the table.</span>
+  </p>
+  <p>
+    <span class="nl">Een <strong>held</strong> op 0 is niet dood, maar bewusteloos (<span class="term" lang="en">Unconscious</span>). Hij kan niets doen. Aan het begin van elke eigen beurt gooit die speler een d20, zonder er iets bij op te tellen. Dat heet een <span class="term" lang="en">Death Saving Throw</span>.</span>
+    <span class="en">A <strong>hero</strong> at 0 is not dead but <span class="term">Unconscious</span>. They cannot do anything. At the start of each of their turns that player rolls a d20, adding nothing. This is called a <span class="term">Death Saving Throw</span>.</span>
+  </p>
+
+  <figure class="tekening">
+    <svg viewBox="0 0 680 200" role="img" aria-labelledby="dood-nl dood-en">
+      <title id="dood-nl" class="nl">Links: 10 of hoger is goed; drie keer goed en de held is stabiel. Rechts: 9 of lager is fout; drie keer fout en de held is dood.</title>
+      <title id="dood-en" class="en">Left: 10 or higher is a success; three successes and the hero is stable. Right: 9 or lower is a failure; three failures and the hero is dead.</title>
+      <text x="170" y="34" text-anchor="middle" class="t-vet t-groen nl">10 of hoger: goed</text>
+      <text x="170" y="34" text-anchor="middle" class="t-vet t-groen en">10 or higher: success</text>
+      <circle class="vul-groen lijn" cx="110" cy="84" r="24"/><circle class="vul-groen lijn" cx="170" cy="84" r="24"/><circle class="vul-groen lijn" cx="230" cy="84" r="24"/>
+      <text x="170" y="142" text-anchor="middle" class="nl">drie keer goed: stabiel</text>
+      <text x="170" y="142" text-anchor="middle" class="en">three successes: stable</text>
+      <text x="170" y="166" text-anchor="middle" class="t-klein nl">hij slaapt, maar is buiten gevaar</text>
+      <text x="170" y="166" text-anchor="middle" class="t-klein en">asleep, but out of danger</text>
+      <line class="lijn lijn-stip" x1="340" y1="14" x2="340" y2="186"/>
+      <text x="510" y="34" text-anchor="middle" class="t-vet t-rood nl">9 of lager: fout</text>
+      <text x="510" y="34" text-anchor="middle" class="t-vet t-rood en">9 or lower: failure</text>
+      <circle class="vul-rood lijn" cx="450" cy="84" r="24"/><circle class="vul-rood lijn" cx="510" cy="84" r="24"/><circle class="vul-rood lijn" cx="570" cy="84" r="24"/>
+      <text x="510" y="142" text-anchor="middle" class="nl">drie keer fout: de held sterft</text>
+      <text x="510" y="142" text-anchor="middle" class="en">three failures: the hero dies</text>
+      <text x="510" y="166" text-anchor="middle" class="t-klein nl">houd het bij op de Combat Tracker</text>
+      <text x="510" y="166" text-anchor="middle" class="t-klein en">keep count on the Combat Tracker</text>
+    </svg>
+  </figure>
+
+  <ul>
+    <li>
+      <span class="nl">Gooit hij een <strong>20</strong>, dan krijgt hij 1 hit point terug en staat hij weer op.</span>
+      <span class="en">On a <strong>20</strong> they regain 1 hit point and get back up.</span>
+    </li>
+    <li>
+      <span class="nl">Gooit hij een <strong>1</strong>, dan telt dat als twee keer fout.</span>
+      <span class="en">On a <strong>1</strong> it counts as two failures.</span>
+    </li>
+    <li>
+      <span class="nl">Krijgt hij hit points terug van een vriend, bijvoorbeeld door een spreuk van de Cleric, dan is hij meteen weer wakker.</span>
+      <span class="en">If a friend gives them hit points back, for instance with a Cleric spell, they wake up straight away.</span>
+    </li>
+  </ul>
+  <div class="vakje">
+    <span class="label"><span class="nl">Lees dit één keer na in de doos</span><span class="en">Check this once in the box</span></span>
+    <p>
+      <span class="nl">Zo staat het in de gratis regels. In je <span class="term" lang="en">Play Guide</span> staat het onder <span class="term" lang="en">Dropping to 0 Hit Points</span>. Staat daar iets anders, dan geldt de Play Guide.</span>
+      <span class="en">This is how the free rules put it. In your <span class="term">Play Guide</span> it is under <span class="term">Dropping to 0 Hit Points</span>. If that says something different, the Play Guide wins.</span>
+    </p>
+  </div>
+  <div class="gouden-regel">
+    <p>
+      <span class="nl"><strong>Is het eerste gevecht te zwaar?</strong> Haal gerust één vijand weg voordat je begint. De makers doen dat zelf ook als ze het spel voor het eerst laten zien. Een avond waarop iedereen blijft leven is leuker dan een avond die na tien minuten voorbij is.</span>
+      <span class="en"><strong>Is the first fight too hard?</strong> Feel free to remove one enemy before you start. The makers do the same when they demo the game. A night where everyone survives beats a night that is over in ten minutes.</span>
+    </p>
+  </div>
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">Monster op 0: weg. Held op 0: bewusteloos, en elke beurt een d20, waarbij 10 of hoger goed is.</span>
+    <span class="en">Monster at 0: gone. Hero at 0: unconscious, and a d20 each turn, where 10 or higher is good.</span>
+  </p>
+
+  <h2><span class="nr">6</span><span><span class="nl">Uitrusten</span><span class="en">Resting</span></span></h2>
+  <p>
+    <span class="nl">Na een gevecht willen helden op adem komen. Er zijn twee soorten rust, en wat je terugkrijgt staat onderaan elk bord.</span>
+    <span class="en">After a fight heroes want to catch their breath. There are two kinds of rest, and what you get back is printed at the bottom of each board.</span>
+  </p>
+  <div class="rij">
+    <div class="kaart">
+      <h3>Short Rest</h3>
+      <p><span class="nl">Een korte pauze. Je krijgt een vast aantal hit points terug: het getal staat op je bord.</span><span class="en">A short break. You get a fixed number of hit points back: the number is on your board.</span></p>
+    </div>
+    <div class="kaart">
+      <h3>Long Rest</h3>
+      <p><span class="nl">Een nacht slapen. Alle hit points en alle Power Tokens terug. Dit kan <strong>alleen in de Keep</strong>.</span><span class="en">A night's sleep. All hit points and all Power Tokens back. This is possible <strong>only in the Keep</strong>.</span></p>
+    </div>
+  </div>
+  <p class="in-een-zin" data-kop="→">
+    <span class="nl">Korte pauze: een beetje terug. Slapen in de Keep: alles terug.</span>
+    <span class="en">Short break: a little back. Sleeping in the Keep: everything back.</span>
+  </p>
+
+  <h2><span class="nr">7</span><span><span class="nl">Speel het nu: je eerste gevecht</span><span class="en">Play it now: your first fight</span></span></h2>
+  <p>
+    <span class="nl">Eén held tegen één wolf. Jij leidt het gevecht: wie is eerst, raak of mis, hoeveel hit points blijven er over. De getallen zijn oefengetallen, niet die uit de doos.</span>
+    <span class="en">One hero against one wolf. You run the fight: who goes first, hit or miss, how many hit points are left. The numbers are practice numbers, not the ones in the box.</span>
+  </p>
+  <div class="oefen" data-oefen="level1">
+    <noscript><p>Voor de oefenronde moet JavaScript aan staan. / The practice round needs JavaScript.</p></noscript>
+  </div>
+
+  <h2><span class="nr">?</span><span><span class="nl">Overhoor jezelf</span><span class="en">Quiz yourself</span></span></h2>
+  <details class="vraag">
+    <summary><span class="nl">Wat mag je doen in één beurt?</span><span class="en">What can you do in one turn?</span></summary>
+    <div class="antwoord"><p>
+      <span class="nl">Bewegen tot je Speed en één actie doen, in de volgorde die je wilt. Een Bonus Action alleen als een kaart of je bord dat zegt.</span>
+      <span class="en">Move up to your Speed and take one action, in whichever order you like. A Bonus Action only if a card or your board says so.</span>
+    </p></div>
+  </details>
+  <details class="vraag">
+    <summary><span class="nl">Een monster valt de Fighter aan. Wie gooit, en tegen welk getal?</span><span class="en">A monster attacks the Fighter. Who rolls, and against which number?</span></summary>
+    <div class="antwoord"><p>
+      <span class="nl">Jij gooit voor het monster: d20 plus het aanvalsgetal van de monsterkaart. Het doelgetal is de Armor Class op het bord van de Fighter.</span>
+      <span class="en">You roll for the monster: d20 plus the attack number on the monster card. The target number is the Armor Class on the Fighter's board.</span>
+    </p></div>
+  </details>
+  <details class="vraag">
+    <summary><span class="nl">De Wizard zakt naar 0 hit points. Is hij dood?</span><span class="en">The Wizard drops to 0 hit points. Are they dead?</span></summary>
+    <div class="antwoord"><p>
+      <span class="nl">Nee, bewusteloos. Aan het begin van elke beurt gooit de speler een d20: 10 of hoger is goed, lager is fout. Drie keer goed is stabiel, drie keer fout is dood. Hit points terugkrijgen van een vriend maakt hem meteen wakker.</span>
+      <span class="en">No, unconscious. At the start of each turn the player rolls a d20: 10 or higher is a success, lower a failure. Three successes is stable, three failures is dead. Getting hit points back from a friend wakes them at once.</span>
+    </p></div>
+  </details>
+
+  <a class="verder" href="spiek.html">
+    <span><span class="nl">Klaar voor de eerste avond</span><span class="en">Ready for the first night</span><small><span class="nl">Leg de spiekpagina naast je bord</span><span class="en">Put the cheat sheet next to your board</span></small></span>
+    <span class="pijl" aria-hidden="true">→</span>
+  </a>
+
+</main>
+
+<footer class="voet">
+  <p>
+    <span class="nl">Een fan-uitleg in eigen woorden, niet verbonden aan of goedgekeurd door Wizards of the Coast. Dungeons &amp; Dragons en D&amp;D zijn handelsmerken van Wizards of the Coast LLC. De regels komen uit de <a href="https://www.dndbeyond.com/sources/dnd/free-rules">gratis regels van 2024</a>. Voor het spel zelf heb je de doos nodig.</span>
+    <span class="en">A fan-made guide in our own words, not affiliated with or endorsed by Wizards of the Coast. Dungeons &amp; Dragons and D&amp;D are trademarks of Wizards of the Coast LLC. The rules come from the <a href="https://www.dndbeyond.com/sources/dnd/free-rules">2024 free rules</a>. To play, you need the box.</span>
+  </p>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/oefen-level1.js"></script>
+<script src="js/oefen.js"></script>
+</body>
+</html>

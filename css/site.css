@@ -217,7 +217,9 @@ strong { font-weight: 700; }
     linear-gradient(90deg, var(--raster) 1px, transparent 1px) 0 0 / 20px 20px,
     var(--blad);
 }
-.tekening svg { display: block; width: 100%; height: auto; }
+.tekening { overflow-x: auto; }
+/* Tussenoplossing: op een smal scherm niet verder krimpen dan leesbaar is; dan schuift de tekening opzij. */
+.tekening svg { display: block; width: 100%; min-width: 30rem; height: auto; }
 .tekening figcaption { font-size: 1rem; color: var(--zacht); margin-top: 0.5rem; }
 .tekening text { font-family: var(--tekst); font-size: 17px; fill: var(--inkt); }
 .tekening .t-vet { font-weight: 700; }
@@ -437,6 +439,12 @@ strong { font-weight: 700; }
 .ladder { list-style: none; padding: 0; margin-top: 0.5rem; }
 .ladder li { display: grid; grid-template-columns: 2.6rem 1fr; gap: 0.5rem; margin: 0; padding: 0.2rem 0; border-bottom: 1px solid var(--raster); }
 .ladder b { font-family: var(--kop); font-size: 1.3rem; line-height: 1.2; color: var(--blauw); }
+
+/* ---------- Dobbelbak op de spiekpagina ---------- */
+.bak { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+.bak button { min-width: 3.4rem; }
+.bak-uit { display: block; margin-top: 0.6rem; min-height: 2.6rem; font-family: var(--kop); font-size: 2rem; font-weight: 700; }
+.bak-uit small { font-family: var(--tekst); font-size: 1rem; font-weight: 400; color: var(--zacht); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
