@@ -37,7 +37,16 @@ Started** van het gekozen boekje. [WotC: dndbeyond.com/posts/2059-how-to-get-sta
 - De Keep is de thuisbasis. Een Long Rest kan alleen in de Keep.
 - **Aanbevolen begin:** "Begin in Region 1: Trail of the Wilderness Booklet",
   drie ontmoetingen, daarna aankomen bij de Keep, daarna naar de Caves.
-  (De namen van die ontmoetingen zetten we niet op de site: spelers lezen mee.)
+  De drie ontmoetingen, in deze volgorde: Looted Wagon (wagen gevonden, er zijn
+  bandieten), Game Trail (Haldryck ontmoeten, horen over de Keep), Bandit Ambush
+  (Pral en zijn bandieten). Daarna bij de Keep: poortwachters Bartho en Gala,
+  herberg (area 9), inn (area 8) met Haldryck, kasteelheer Winvarle stuurt ze
+  naar de Caves. Verliezen ze van Pral, dan "he might become a recurring antagonist".
+  Deze namen staan alleen op `wilderness.html` (spelleider), nergens anders.
+- Wat elke ontmoeting aan worpen vraagt en hoeveel bandieten er zijn: staat niet
+  in het artikel, alleen in het boekje.
+- Geruchten staan op de achterkant van de NPC-kaarten.
+- "If something grabs your players' attention, it's okay to veer off the path."
 - Demo van 20 minuten volgens Wizards: één gevecht met **één vijand minder**. [WotC: wpn-pdf hierboven]
 - Vastgelopen spelers: stuur ze naar de herberg voor geruchten. [WotC: posts/2062]
 

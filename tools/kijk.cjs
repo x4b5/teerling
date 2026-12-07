@@ -37,6 +37,8 @@ const speelDoor = async (page) => {
       page.on('pageerror', (e) => fouten.push(`${pagina} ${opzet.naam}: ${e.message}`));
       page.on('console', (m) => { if (m.type() === 'error') fouten.push(`${pagina} ${opzet.naam}: ${m.text()}`); });
       await page.goto(`${BASIS}${pagina}?lang=${opzet.taal}`, { waitUntil: 'networkidle' });
+      // Spelleiderspagina's verbergen hun inhoud achter één klik; voor de test klappen we die open.
+      await page.evaluate(() => document.querySelectorAll('details.geheim').forEach((d) => { d.open = true; }));
       const overloop = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       const stam = `${pagina.replace('.html', '')}-${opzet.naam}`;
       await page.screenshot({ path: path.join(UIT, `${stam}.png`), fullPage: true });

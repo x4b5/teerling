@@ -404,6 +404,11 @@ strong { font-weight: 700; }
 .vraag .antwoord { padding: 0.2rem 0.9rem 0.9rem; }
 .vraag .antwoord > :first-child { margin-top: 0.6rem; }
 
+/* Het geheime deel van een spelleiderspagina: pas zichtbaar na één klik */
+.geheim { margin-top: 1.5rem; box-shadow: 4px 4px 0 var(--schaduw); }
+.geheim > summary { font-size: 1.2rem; padding: 1rem 0.9rem; }
+.geheim > .antwoord { padding: 0.2rem 0.9rem 1.2rem; }
+
 /* ---------- Verder ---------- */
 .verder {
   display: flex;

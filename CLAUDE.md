@@ -44,6 +44,9 @@ level-1.html   De eerste avond: het bord lezen, een gevecht, 0 hit points
 level-2.html   Wat erbij komt op level 2
 level-3.html   Wat erbij komt op level 3
 spiek.html     Spiekpagina voor aan tafel
+wilderness.html  ALLEEN SPELLEIDER: stappenplan eerste avond over de Trail. Verklapt het
+               avontuur; daarom buiten de trap, achter één klik, met noindex. De enige
+               pagina waar namen uit het avontuur op mogen staan.
 css/site.css   Vormgeving ("kaartpapier": ruitjespapier, blauwe kaartlijn, één rood)
 js/site.js     Taalknop en afvinklijst (localStorage, alles blijft op het apparaat)
 js/dobbel.js   De oefendobbelsteen (d20 + bonus tegen een doelgetal)
