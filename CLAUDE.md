@@ -130,10 +130,29 @@ Verder in dezelfde sessie: alle brede tekeningen staand omgetekend (niets
 schuift meer opzij op een telefoon), oefenrondes voor Level 2 en 3, een tweede
 oefengevecht met drie helden en twee monsters, lettertypen zelf gehost.
 
+**Gauntlet-lus, ronde 3 gedaan (zelfde 22 situaties).**
+
+| ronde | tafeltoets (goed van 22) | regeltoets (echte fouten) |
+|---|---|---|
+| 1 | 6 | 8 |
+| 2 | 16 | 1 |
+| 3 | **20** (spiekpagina alleen: 17) | **0** (6 te stellig) |
+
+Doel gehaald. Verwerkt uit ronde 3: sprongen bovenaan de spiekpagina; kaartjes
+"Waar staat het op het bord?", "Krachten en spreuken" en "Iets wat niet op een
+kaart staat"; Knocking Out (1 hit point, na een uur wakker); death saves gaan op
+nul na wakker of stabiel; "een spreuk kost meestal een Power Token"; in het
+wolfgevecht 2d6 + 3 (zoals een Greatsword) in plaats van 1d8 + 3; "gewoon
+Athletics" mag ook in de oefenronde van Level 2; plaatjesteksten zonder bron
+vager gemaakt.
+
+Overgebleven halve punten (tafeltoets): wat een geïmproviseerde actie precies
+doet (nu: jij kiest, in een vakje), en hoe je een gevangene laat praten.
+
 ## Wat nog moet, in deze volgorde
 
-1. **Ronde 3 van de gauntlet-lus** verwerken (zie hieronder), daarna kiest de
-   eigenaar; niet eindeloos lussen.
+1. **De eigenaar kiest** na ronde 3: stoppen met de lus, of nog een ronde met
+   nieuwe situaties. Niet zelf verder lussen.
 2. **Foto's van de doos verwerken** zodra de eigenaar ze aanlevert (zie GATEN.md).
 3. Kleine wensen: wat te doen na de dood van een held; een oefenronde voor de
    spiekpagina zelf (snel opzoeken onder tijdsdruk).

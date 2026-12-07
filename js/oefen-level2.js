@@ -67,8 +67,9 @@ window.OEFENINGEN = {
           },
           {
             label: { nl: 'Gewoon Athletics', en: 'Plain Athletics' },
-            goed: false,
-            uitleg: { nl: 'Kan, maar dan beloon je het slimme plan niet. Een goed plan verdient Advantage.', en: 'Possible, but then you do not reward the clever plan. A good plan deserves Advantage.' },
+            goed: true,
+            waarde: 'gewoon',
+            uitleg: { nl: 'Mag: jij beslist. Tip: een slim plan belonen met Advantage maakt spelers creatief.', en: 'Allowed: you decide. Tip: rewarding a clever plan with Advantage makes players creative.' },
           },
           {
             label: { nl: 'Niet gooien, het lukt', en: 'No roll, it works' },

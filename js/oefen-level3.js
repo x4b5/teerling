@@ -71,7 +71,7 @@ window.OEFENINGEN = {
           {
             label: { nl: 'Nee, de spreuk loopt gewoon door', en: 'No, the spell just keeps going' },
             goed: false,
-            uitleg: { nl: 'Bij schade moet hij gooien om de spreuk vast te houden. Dat staat ook op zijn bord.', en: 'On damage they must roll to keep hold of the spell. It is on their board too.' },
+            uitleg: { nl: 'Bij schade moet hij gooien om de spreuk vast te houden.', en: 'On damage they must roll to keep hold of the spell.' },
           },
         ],
       },
@@ -90,11 +90,11 @@ window.OEFENINGEN = {
         soort: 'vertel',
         als: 'vast',
         gelukt: {
-          tekst: { nl: 'Je wankelt van de klap, maar je bijt op je tanden. Het licht om jullie heen blijft branden.', en: 'You stagger from the blow, but you grit your teeth. The light around you keeps burning.' },
+          tekst: { nl: 'Je wankelt van de klap, maar je bijt op je tanden. Je nieuwe spreuk blijft werken.', en: 'You stagger from the blow, but you grit your teeth. Your new spell keeps working.' },
           les: { nl: 'Gelukt: de spreuk blijft. De kaart blijft op het bord liggen.', en: 'Success: the spell stays. The card stays on the board.' },
         },
         mislukt: {
-          tekst: { nl: 'De klap haalt je uit je gebed. Het licht om jullie heen flakkert en dooft.', en: 'The blow breaks your prayer. The light around you flickers and goes out.' },
+          tekst: { nl: 'De klap haalt je uit je gebed. Je nieuwe spreuk valt weg.', en: 'The blow breaks your prayer. Your new spell fades away.' },
           les: { nl: 'Mislukt: de spreuk stopt. De kaart gaat van de Concentration-plek af.', en: 'Failure: the spell ends. The card comes off the Concentration spot.' },
         },
       },
