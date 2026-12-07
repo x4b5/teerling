@@ -9,7 +9,8 @@
 //             Met aanval: true gelden de regels van een aanval: een 20 raakt altijd
 //             (Critical Hit), een 1 mist altijd.
 //   beurt     Initiative: twee worpen, wie is eerst? Onthoudt of de eerste van de lijst begint.
-//   schade    schadeworp; hoeveel hit points blijven er over? Bij een Critical Hit dubbele dobbelstenen.
+//   schade    schadeworp (aantal × d zijden + bonus); hoeveel hit points blijven er over?
+//             Bij een Critical Hit dubbel zoveel dobbelstenen.
 //   vertel    wat de spelleider vertelt
 //   einde     afsluiting
 //
@@ -194,14 +195,14 @@
       blok.append(tweetalig('p', 'oefen-vraag', stap.inleiding));
       if (kritiek) {
         blok.append(tweetalig('p', 'oefen-som-uitleg', {
-          nl: 'Critical Hit: je gooit de schadedobbelsteen twee keer en telt alles op.',
-          en: 'Critical Hit: you roll the damage die twice and add it all up.',
+          nl: 'Critical Hit: je gooit de schadedobbelstenen twee keer zo vaak en telt alles op.',
+          en: 'Critical Hit: you roll twice as many damage dice and add it all up.',
         }));
       }
       const uit = maak('div');
       const gooi = knop({ nl: 'Gooi de schade', en: 'Roll the damage' }, 'dobbel-gooi', () => {
         gooi.disabled = true;
-        const worpen = Array.from({ length: kritiek ? 2 : 1 }, () => dobbel(stap.zijden));
+        const worpen = Array.from({ length: (stap.aantal || 1) * (kritiek ? 2 : 1) }, () => dobbel(stap.zijden));
         const ogen = worpen.reduce((som, w) => som + w, 0);
         const schade = ogen + stap.bonus;
         const over = Math.max(0, stap.hp - schade);

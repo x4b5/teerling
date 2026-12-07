@@ -7,9 +7,7 @@ const BASIS = `file://${path.resolve(__dirname, '..')}/`;
 const UIT = path.join(__dirname, 'beeld'); // staat in .gitignore
 const paginas = process.argv.slice(2);
 
-const speelDoor = async (page) => {
-  const oefen = page.locator('.oefen').first();
-  if ((await oefen.count()) === 0) return 'geen oefenronde';
+const speelDoor = async (oefen) => {
   for (let i = 0; i < 80; i += 1) {
     if ((await oefen.locator('.oefen-klaar').count()) > 0) return `uitgespeeld na ${i} klikken`;
     const knoppen = oefen.locator('button:not([disabled]):visible');
@@ -42,10 +40,14 @@ const speelDoor = async (page) => {
       const overloop = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       const stam = `${pagina.replace('.html', '')}-${opzet.naam}`;
       await page.screenshot({ path: path.join(UIT, `${stam}.png`), fullPage: true });
-      const spel = await speelDoor(page);
-      const oefen = page.locator('.oefen').first();
-      if ((await oefen.count()) > 0) await oefen.screenshot({ path: path.join(UIT, `${stam}-oefen.png`) });
-      console.log(`${stam}: zijwaartse overloop ${overloop}px · oefenronde: ${spel}`);
+      const rondes = page.locator('.oefen');
+      const n = await rondes.count();
+      const spel = [];
+      for (let r = 0; r < n; r += 1) {
+        spel.push(await speelDoor(rondes.nth(r)));
+        await rondes.nth(r).screenshot({ path: path.join(UIT, `${stam}-oefen${r ? r + 1 : ''}.png`) });
+      }
+      console.log(`${stam}: zijwaartse overloop ${overloop}px · oefenronde: ${n ? spel.join(' / ') : 'geen oefenronde'}`);
       await ctx.close();
     }
   }
