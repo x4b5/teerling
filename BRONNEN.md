@@ -50,13 +50,41 @@ Started** van het gekozen boekje. [WotC: dndbeyond.com/posts/2059-how-to-get-sta
 - Demo van 20 minuten volgens Wizards: één gevecht met **één vijand minder**. [WotC: wpn-pdf hierboven]
 - Vastgelopen spelers: stuur ze naar de herberg voor geruchten. [WotC: posts/2062]
 
+## Boekje Wilderness, blz. 2 en 4–6 [FOTO: eigenaar, 8 december 2026]
+
+Alleen feiten, in eigen woorden. De tekst zelf staat niet in de repo.
+
+- Blz. 2: de grote Wilderness-kaart gaat open op tafel. Vier regio's: Trail
+  (blz. 4), Woods (8), Fens (10), Tamarack Stand (12). Elke regio 60–90
+  minuten. Trail is de oefenregio met uitlegvakken; eerste keer spelleider:
+  begin daar. Onderweg alleen Short Rests; Long Rest in de Keep.
+- Blz. 2, level omhoog: na minstens één ontmoeting in **alle vier** de regio's
+  krijgt iedereen één level, één keer; wie al level 3 is niet.
+- Blz. 2: alleen tekst in een voorleesvak lees je voor. Blz. 4: voorleesvakken
+  mag je voorlezen of in eigen woorden vertellen.
+- Blz. 4: Trail heeft **vier** ontmoetingen (1d4): Looted Wagon, Talkative
+  Traveler, Game Trail, Bandit Ambush. Eerste keer: op volgorde. Hoeveel je er
+  speelt, kies je zelf. Naast het pad is Difficult Terrain.
+- Looted Wagon: zonder kaart of fiches. Drie checks, DC 13 (Investigation,
+  Survival, Perception); mislukt = niets, opnieuw mag. Er is wat goud te vinden.
+- Talkative Traveler: NPC-kaart Mallyn, Friendly. Verhaal vertellen:
+  Deception of Performance, DC 13; gelukt levert wat goud op. Ze gaat niet mee.
+- Game Trail: NPC-kaart Haldryck, Friendly, herbergier die jaagt. Door de
+  struiken: Survival of Nature DC 12, mislukt = 1d4 Piercing. Hij vraagt een
+  geheim te bewaren en geeft dan wat goud.
+- Bandit Ambush: plattegrond Trail, Pral (Hostile) en 3 Bandits, Magic
+  Item-kaarten. Praten tegen Pral met Disadvantage (voorbeeld DC 13). Makkelijker:
+  bandiet eraf; moeilijker: bandiet erbij. Vervolg op blz. 7 (geen foto).
+- Vetgedrukte namen = onderdeel klaarleggen. NPC-kaart: plaatjeskant naar de
+  spelers, achterkant voor de spelleider. Goud: Gold Piece-fiches, eerlijk delen.
+
 ## Level omhoog
 
 - Op elk bord: "The adventure states when this advancement occurs." [FOTO]
 - "The characters gain levels by completing caves." [WotC: posts/2062]
 - Level 2 na twee grotten, level 3 na vijf grotten in totaal. [SPELER, twee keer onafhankelijk]
 - Opdrachten in de Keep geven geen level, alleen schatten. [SPELER]
-- Wilderness geeft één keer een level; wanneer precies is onduidelijk. [SPELER, drie verschillende lezingen]
+- Wilderness geeft één keer een level: na minstens één ontmoeting in alle vier de regio's. [FOTO, blz. 2]
 - Level 2: het bord omdraaien. Level 3: een nieuw bord, en een kant kiezen; elke kant is een subklasse. [FOTO: dndbeyond.com/attachments/12/313/cleric-level-2.jpg]
 
 ## Het klassenbord [FOTO]
