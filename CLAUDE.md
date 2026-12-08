@@ -44,7 +44,7 @@ level-1.html   De eerste avond: het bord lezen, een gevecht, 0 hit points
 level-2.html   Wat erbij komt op level 2
 level-3.html   Wat erbij komt op level 3
 spiek.html     Spiekpagina voor aan tafel
-wilderness.html  ALLEEN SPELLEIDER: stappenplan eerste avond over de Trail. Verklapt het
+wilderness.html  ALLEEN SPELLEIDER: draaiboek eerste avond (19 stappen met DOE/ZEG/WORP/ALS-vakjes, .db-*), over de Trail tot de Keep. Verklapt het
                avontuur; daarom buiten de trap, achter één klik, met noindex. Wel een
                zichtbare balk ernaartoe (`.spelleider-link`) op Start, Level 1 en
                Tafel: de eigenaar wilde dat de link te vinden is. De enige

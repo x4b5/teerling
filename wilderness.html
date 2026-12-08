@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>De teerling is geworpen · Alleen voor de spelleider</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="Alleen voor de spelleider: stappenplan voor de eerste avond. Dungeon Master only: a step-by-step plan for the first night.">
+<meta name="description" content="Alleen voor de spelleider: draaiboek voor de eerste avond, stap voor stap. Dungeon Master only: a step-by-step script for the first night.">
 <script>(function(){var t=null;try{t=new URLSearchParams(location.search).get('lang')||localStorage.getItem('teerling:taal')}catch(e){}if(t!=='nl'&&t!=='en'){t=(navigator.language||'nl').toLowerCase().indexOf('nl')===0?'nl':'en'}document.documentElement.dataset.lang=t;document.documentElement.lang=t})()</script>
 <link rel="stylesheet" href="css/site.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -47,13 +47,38 @@
   </div>
 
   <details class="vraag geheim">
-    <summary><span class="nl">Ik ben de spelleider. Laat het stappenplan zien.</span><span class="en">I am the Dungeon Master. Show me the plan.</span></summary>
+    <summary><span class="nl">Ik ben de spelleider. Laat het draaiboek zien.</span><span class="en">I am the Dungeon Master. Show me the script.</span></summary>
     <div class="antwoord">
 
       <p class="kern">
-        <span class="nl">Eén avond: vier ontmoetingen op de Trail, en dan slapen in de Keep. Dit is de volgorde die de makers zelf aanraden.</span>
-        <span class="en">One night: four encounters on the Trail, then sleeping in the Keep. This is the order the makers themselves recommend.</span>
+        <span class="nl">Dit is je draaiboek voor de eerste avond. Volg het van boven naar beneden. Bij elke stap staat wat je <strong>doet</strong>, wat je <strong>zegt</strong>, en wat je doet <strong>als</strong> de spelers iets bepaalds doen.</span>
+        <span class="en">This is your script for the first night. Follow it from top to bottom. Each step says what you <strong>do</strong>, what you <strong>say</strong>, and what to do <strong>if</strong> the players do something in particular.</span>
       </p>
+
+      <div class="db db-doe"><p><span class="nl">Iets met je handen: een kaart neerleggen, fiches pakken.</span><span class="en">Something with your hands: putting down a map, picking up tokens.</span></p></div>
+      <div class="db db-zeg"><p><span class="nl">Wat je hardop zegt. Zeg het zo, of op je eigen manier.</span><span class="en">What you say out loud. Say it like this, or in your own way.</span></p></div>
+      <div class="db db-worp"><p><span class="nl">Welke worp erbij hoort, en welk getal ze moeten halen.</span><span class="en">Which roll goes with it, and what number they need.</span></p></div>
+      <div class="db db-als"><p><span class="nl">Wat je doet als de spelers iets bepaalds doen.</span><span class="en">What to do if the players do something in particular.</span></p></div>
+
+      <p>
+        <span class="nl">Wat bij <strong>ZEG</strong> staat, zijn onze eigen zinnen. In het boekje staan ook voorleesvakken (grijs, met een streep ernaast). Die mag je in plaats daarvan voorlezen. Stoppen mag na elke stap. Raak je de draad kwijt? Ga terug naar de lus:</span>
+        <span class="en">The lines under <strong>SAY</strong> are our own. The booklet also has boxed text to read aloud (grey, with a line beside it). You may read that instead. You may stop after any step. Lost the thread? Go back to the loop:</span>
+      </p>
+      <div class="lus3">
+        <div><span class="nl">1 · Jij vertelt wat ze zien</span><span class="en">1 · You say what they see</span></div>
+        <div><span class="nl">2 · Zij zeggen wat ze doen</span><span class="en">2 · They say what they do</span></div>
+        <div><span class="nl">3 · Jij vertelt wat er gebeurt</span><span class="en">3 · You say what happens</span></div>
+      </div>
+
+      <nav class="sprongen" aria-label="Delen / Parts">
+        <a href="#deel-a"><span class="nl">A · Klaarleggen</span><span class="en">A · Set up</span></a>
+        <a href="#deel-b"><span class="nl">B · Begin</span><span class="en">B · Start</span></a>
+        <a href="#deel-c"><span class="nl">C · Het pad</span><span class="en">C · The Trail</span></a>
+        <a href="#stap-12"><span class="nl">Gevecht</span><span class="en">Fight</span></a>
+        <a href="#deel-d">D · Keep</a>
+        <a href="#deel-e"><span class="nl">E · Stoppen</span><span class="en">E · Stopping</span></a>
+        <a href="#nood"><span class="nl">Noodkaart</span><span class="en">Emergency card</span></a>
+      </nav>
 
       <figure class="tekening past smal">
         <svg viewBox="0 0 340 452" role="img" aria-labelledby="route-nl route-en">
@@ -62,205 +87,305 @@
           <text x="170" y="20" text-anchor="middle" class="t-vet">Region 1 · Trail</text>
           <rect class="vul-blauw lijn" x="30" y="34" width="280" height="58" rx="8"/>
           <text x="170" y="59" text-anchor="middle" class="t-vet">1 · Looted Wagon</text>
-          <text x="170" y="80" text-anchor="middle" class="t-klein nl">een wagen onderzoeken</text>
-          <text x="170" y="80" text-anchor="middle" class="t-klein en">searching a wagon</text>
+          <text x="170" y="80" text-anchor="middle" class="t-klein nl">stap 8 · een wagen onderzoeken</text>
+          <text x="170" y="80" text-anchor="middle" class="t-klein en">step 8 · searching a wagon</text>
           <line class="lijn" x1="170" y1="94" x2="170" y2="108" marker-end="url(#pijl)"/>
           <rect class="vul-groen lijn" x="30" y="110" width="280" height="58" rx="8"/>
           <text x="170" y="135" text-anchor="middle" class="t-vet">2 · Talkative Traveler</text>
-          <text x="170" y="156" text-anchor="middle" class="t-klein nl">een verhaal vertellen</text>
-          <text x="170" y="156" text-anchor="middle" class="t-klein en">telling a story</text>
+          <text x="170" y="156" text-anchor="middle" class="t-klein nl">stap 9 · een verhaal vertellen</text>
+          <text x="170" y="156" text-anchor="middle" class="t-klein en">step 9 · telling a story</text>
           <line class="lijn" x1="170" y1="170" x2="170" y2="184" marker-end="url(#pijl)"/>
           <rect class="vul-groen lijn" x="30" y="186" width="280" height="58" rx="8"/>
           <text x="170" y="211" text-anchor="middle" class="t-vet">3 · Game Trail</text>
-          <text x="170" y="232" text-anchor="middle" class="t-klein nl">Haldryck ontmoeten</text>
-          <text x="170" y="232" text-anchor="middle" class="t-klein en">meeting Haldryck</text>
+          <text x="170" y="232" text-anchor="middle" class="t-klein nl">stap 10 · Haldryck ontmoeten</text>
+          <text x="170" y="232" text-anchor="middle" class="t-klein en">step 10 · meeting Haldryck</text>
           <line class="lijn" x1="170" y1="246" x2="170" y2="260" marker-end="url(#pijl)"/>
           <rect class="vul-rood lijn" x="30" y="262" width="280" height="58" rx="8"/>
           <text x="170" y="287" text-anchor="middle" class="t-vet">4 · Bandit Ambush</text>
-          <text x="170" y="308" text-anchor="middle" class="t-klein nl">gevecht met Pral</text>
-          <text x="170" y="308" text-anchor="middle" class="t-klein en">fight with Pral</text>
+          <text x="170" y="308" text-anchor="middle" class="t-klein nl">stap 11–16 · gevecht met Pral</text>
+          <text x="170" y="308" text-anchor="middle" class="t-klein en">steps 11–16 · fight with Pral</text>
           <line class="lijn" x1="170" y1="322" x2="170" y2="336" marker-end="url(#pijl)"/>
           <rect class="vul-goud lijn" x="30" y="338" width="280" height="68" rx="8"/>
           <text x="170" y="372" text-anchor="middle" class="t-groot">Keep</text>
-          <text x="170" y="394" text-anchor="middle" class="t-klein nl">slapen: Long Rest</text>
-          <text x="170" y="394" text-anchor="middle" class="t-klein en">sleep: Long Rest</text>
-          <text x="170" y="434" text-anchor="middle" class="t-klein nl">Stoppen mag na elke ontmoeting.</text>
-          <text x="170" y="434" text-anchor="middle" class="t-klein en">You may stop after any encounter.</text>
+          <text x="170" y="394" text-anchor="middle" class="t-klein nl">stap 17–18 · slapen: Long Rest</text>
+          <text x="170" y="394" text-anchor="middle" class="t-klein en">steps 17–18 · sleep: Long Rest</text>
+          <text x="170" y="434" text-anchor="middle" class="t-klein nl">Stoppen mag na elke stap.</text>
+          <text x="170" y="434" text-anchor="middle" class="t-klein en">You may stop after any step.</text>
         </svg>
       </figure>
 
-      <h2><span class="nr">1</span><span><span class="nl">Thuis, voor je vrienden komen</span><span class="en">At home, before your friends arrive</span></span></h2>
+      <!-- ===================== A ===================== -->
+      <h2 id="deel-a"><span class="nr">A</span><span><span class="nl">Vóór je vrienden komen</span><span class="en">Before your friends arrive</span></span></h2>
+
+      <h3 class="stap"><span class="nl">Stap 1 · Klaarleggen</span><span class="en">Step 1 · Setting up</span> <small><span class="nl">(een half uur van tevoren)</span><span class="en">(half an hour before)</span></small></h3>
       <ul class="afvink">
-        <li><label><input type="checkbox" data-id="wild-lezen"><span><span class="nl">Lees in het boekje <span class="term" lang="en">Wilderness</span> alleen blz. 2 (<span class="term" lang="en">Getting Started</span>) en blz. 4 tot 7 (<span class="term" lang="en">Region 1: Trail</span>). De rest hoeft niet. De vakjes aan de rechterkant zijn uitleg voor een beginnende spelleider: lees die ook.</span><span class="en">In the <span class="term">Wilderness</span> booklet, read only page 2 (<span class="term">Getting Started</span>) and pages 4 to 7 (<span class="term">Region 1: Trail</span>). The rest can wait. The boxes on the right explain things for a first-time Dungeon Master: read those too.</span></span></label></li>
-        <li><label><input type="checkbox" data-id="wild-klaar"><span><span class="nl">Leg klaar: de grote kaart <span class="term" lang="en">Wilderness</span>, de plattegrond <span class="term" lang="en">Trail</span>, de NPC-kaarten van Mallyn en Haldryck, de kaarten en fiches van Pral en de bandieten, de heldenfiches, de Magic Item-kaarten, goudfiches, het blok <span class="term" lang="en">Combat Tracker</span> en de spiekpagina.</span><span class="en">Lay out: the big <span class="term">Wilderness</span> map, the <span class="term">Trail</span> map, the NPC cards for Mallyn and Haldryck, the cards and tokens for Pral and the bandits, the hero tokens, the Magic Item cards, gold tokens, the <span class="term">Combat Tracker</span> pad and the cheat sheet.</span></span></label></li>
-        <li><label><input type="checkbox" data-id="wild-plak"><span><span class="nl">Leg een plakbriefje bij elke ontmoeting in het boekje. Oefen de voorleesvakken één keer hardop.</span><span class="en">Put a sticky note at each encounter in the booklet. Practise the boxed texts out loud once.</span></span></label></li>
-        <li><label><input type="checkbox" data-id="wild-oefen"><span><span class="nl">Speel het <a href="level-1.html">oefengevecht van Level 1</a> nog één keer.</span><span class="en">Play the <a href="level-1.html">Level 1 practice fight</a> one more time.</span></span></label></li>
+        <li><label><input type="checkbox" data-id="wild-lezen"><span><span class="nl">Lees in het boekje <span class="term" lang="en">Wilderness</span> blz. 2 en blz. 4 tot 7. Leg er plakbriefjes bij. De rest hoeft nog niet.</span><span class="en">In the <span class="term">Wilderness</span> booklet, read page 2 and pages 4 to 7. Put sticky notes there. The rest can wait.</span></span></label></li>
+        <li><label><input type="checkbox" data-id="wild-borden"><span><span class="nl">De vier klassenborden met de kant <strong>LEVEL 1</strong> naar boven: Cleric, Fighter, Rogue, Wizard. De <span class="term" lang="en">Species</span>- en <span class="term" lang="en">Background</span>-kaarten ernaast.</span><span class="en">The four class boards, <strong>LEVEL 1</strong> side up: Cleric, Fighter, Rogue, Wizard. The <span class="term">Species</span> and <span class="term">Background</span> cards beside them.</span></span></label></li>
+        <li><label><input type="checkbox" data-id="wild-fiches"><span><span class="nl">Stapeltjes fiches: <span class="term" lang="en">Hit Point</span> (hartjes), <span class="term" lang="en">Power Tokens</span> (oranje krul) en goud. Per speler dobbelstenen en een kaart <span class="term" lang="en">On Your Turn</span>.</span><span class="en">Piles of tokens: <span class="term">Hit Point</span> (hearts), <span class="term">Power Tokens</span> (orange swirl) and gold. Dice and an <span class="term">On Your Turn</span> card for each player.</span></span></label></li>
+        <li><label><input type="checkbox" data-id="wild-klaar"><span><span class="nl">Voor jou, nog <strong>niet</strong> laten zien: de NPC-kaarten van Mallyn en Haldryck, de kaarten en fiches van Pral en drie bandieten, de <span class="term" lang="en">Magic Item</span>-kaarten, de plattegrond <span class="term" lang="en">Trail</span>, het blok <span class="term" lang="en">Combat Tracker</span> en een potlood.</span><span class="en">For you, <strong>not</strong> shown yet: the NPC cards for Mallyn and Haldryck, the cards and tokens for Pral and three bandits, the <span class="term">Magic Item</span> cards, the <span class="term">Trail</span> map, the <span class="term">Combat Tracker</span> pad and a pencil.</span></span></label></li>
+        <li><label><input type="checkbox" data-id="wild-kaart"><span><span class="nl">De grote kaart <span class="term" lang="en">Wilderness</span>, nog opgevouwen. Deze pagina en de spiekpagina op je telefoon, of geprint.</span><span class="en">The big <span class="term">Wilderness</span> map, still folded. This page and the cheat sheet on your phone, or printed.</span></span></label></li>
         <li><label><input type="checkbox" data-id="wild-droog"><span><span class="nl">Speel het gevecht met de bandieten één keer alleen na, met de echte fiches en kaarten. Dan weet je waar alles staat.</span><span class="en">Play the bandit fight through once on your own, with the real tokens and cards. Then you know where everything is.</span></span></label></li>
       </ul>
+      <div class="db db-let"><p><span class="nl">Lees vooraf de monsterkaart van een <strong>Bandit</strong> en die van <strong>Pral</strong>. Zoek op: <span class="term" lang="en">Armor Class</span>, <span class="term" lang="en">Hit Points</span>, het getal om te raken en de schade. Die heb je in het gevecht steeds nodig.</span><span class="en">Read the <strong>Bandit</strong> monster card and <strong>Pral</strong>’s card beforehand. Find: <span class="term">Armor Class</span>, <span class="term">Hit Points</span>, the number to hit and the damage. You will need them all through the fight.</span></p></div>
 
-      <h2><span class="nr">2</span><span><span class="nl">Beginnen</span><span class="en">Starting</span></span></h2>
+      <!-- ===================== B ===================== -->
+      <h2 id="deel-b"><span class="nr">B</span><span><span class="nl">Begin van de avond</span><span class="en">Start of the night</span> <small><span class="nl">± 20 min</span><span class="en">± 20 min</span></small></span></h2>
+
+      <h3 class="stap"><span class="nl">Stap 2 · Welkom</span><span class="en">Step 2 · Welcome</span></h3>
+      <div class="db db-zeg"><p><span class="nl">“Vanavond spelen we D&amp;D. Ik ben de spelleider: ik vertel wat er gebeurt, en ik speel alle andere mensen en monsters. Jullie spelen elk één held. Jullie zeggen wat je held doet. Is het spannend, dan gooi je de dobbelsteen.”</span><span class="en">“Tonight we are playing D&amp;D. I am the Dungeon Master: I tell what happens, and I play all the other people and monsters. You each play one hero. You say what your hero does. When it gets exciting, you roll the die.”</span></p>
+      <p><span class="nl">“Er is geen winnaar. We maken samen een verhaal.”</span><span class="en">“Nobody wins. We make a story together.”</span></p></div>
+
+      <h3 class="stap"><span class="nl">Stap 3 · Helden kiezen</span><span class="en">Step 3 · Choosing heroes</span> <small><span class="nl">(10 min)</span><span class="en">(10 min)</span></small></h3>
+      <div class="db db-zeg"><p><span class="nl">“De <strong>Fighter</strong> is een vechter: sterk en moeilijk te raken. De <strong>Rogue</strong> is een sluiper: snel en stiekem. De <strong>Cleric</strong> kan vrienden genezen. De <strong>Wizard</strong> kan toveren, maar is kwetsbaar. Kies er één.”</span><span class="en">“The <strong>Fighter</strong> is a warrior: strong and hard to hit. The <strong>Rogue</strong> is a sneak: quick and sly. The <strong>Cleric</strong> can heal friends. The <strong>Wizard</strong> can cast spells, but is fragile. Pick one.”</span></p></div>
+      <div class="db db-doe"><ol>
+        <li><span class="nl">Elke speler kiest een <span class="term" lang="en">Species</span>-kaart (wat voor wezen) en een <span class="term" lang="en">Background</span>-kaart (wat hij vroeger deed). Ze horen in de flappen aan de rand van het bord.</span><span class="en">Each player picks a <span class="term">Species</span> card (what kind of being) and a <span class="term">Background</span> card (what they did before). They go in the flaps at the edge of the board.</span></li>
+        <li><span class="nl">Hit Point-fiches op het bord: zoveel als bij <span class="term" lang="en">Hit Point Maximum</span> staat.</span><span class="en">Hit Point tokens on the board: as many as the <span class="term">Hit Point Maximum</span> says.</span></li>
+        <li><span class="nl">Power Tokens op de stippelrondjes rechts op het bord.</span><span class="en">Power Tokens on the dotted circles on the right of the board.</span></li>
+        <li><span class="nl">Linksonder staat <span class="term" lang="en">What you need to play</span>: daar staan de startkaarten en het startgoud. Laat ze die pakken.</span><span class="en">Bottom left says <span class="term">What you need to play</span>: the starting cards and starting gold. Have them take those.</span></li>
+        <li><span class="nl">Iedereen verzint een naam voor zijn held.</span><span class="en">Everyone makes up a name for their hero.</span></li>
+      </ol></div>
+      <div class="vakje"><span class="label"><span class="nl">Staat in het boekje</span><span class="en">In the booklet</span></span><p><span class="nl">Wat Species en Background precies doen: kijk op de kaarten zelf, of in de <span class="term" lang="en">Play Guide</span>.</span><span class="en">What Species and Background do exactly: look at the cards themselves, or in the <span class="term">Play Guide</span>.</span></p></div>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… een speler niet kan kiezen?</span><span class="en">… a player can’t choose?</span></dt>
+        <dd><span class="nl">“Neem de Fighter. Daar begin je het makkelijkst mee.”</span><span class="en">“Take the Fighter. That is the easiest to start with.”</span></dd>
+        <dt><span class="nl">… er minder dan vier spelers zijn?</span><span class="en">… there are fewer than four players?</span></dt>
+        <dd><span class="nl">Prima. De andere borden blijven in de doos.</span><span class="en">Fine. The other boards stay in the box.</span></dd>
+      </dl></div>
+
+      <h3 class="stap"><span class="nl">Stap 4 · Voorstellen</span><span class="en">Step 4 · Introductions</span></h3>
+      <div class="db db-zeg"><p><span class="nl">“Vertel eens: hoe heet je held, en hoe ziet hij eruit? Eén zin is genoeg.”</span><span class="en">“Tell us: what is your hero called, and what do they look like? One sentence is enough.”</span></p></div>
+      <div class="db db-doe"><p><span class="nl">Schrijf de namen van de helden op een briefje. Dan kun je ze straks gebruiken.</span><span class="en">Write the heroes’ names on a note. Then you can use them later.</span></p></div>
+
+      <h3 class="stap"><span class="nl">Stap 5 · De regels in één minuut</span><span class="en">Step 5 · The rules in one minute</span></h3>
+      <div class="db db-zeg"><p><span class="nl">“Als ik zeg ‘gooi maar’, gooi je de grote dobbelsteen met twintig kanten. Daar tel je het getal van je bord bij op. Is het hoog genoeg, dan lukt het. Hoe hoog, dat zeg ik.”</span><span class="en">“When I say ‘roll’, you roll the big twenty-sided die. Add the number from your board. If it is high enough, you succeed. How high, I will tell you.”</span></p></div>
+      <div class="db db-doe"><p><span class="nl">Wijs op een bord: links de vaardigheden (zoals <span class="term" lang="en">Perception</span> en <span class="term" lang="en">Stealth</span>), in het rode vak de <span class="term" lang="en">Armor Class</span>, in de rode balk het getal om te raken.</span><span class="en">Point at a board: on the left the skills (like <span class="term">Perception</span> and <span class="term">Stealth</span>), in the red box the <span class="term">Armor Class</span>, in the red bar the number to hit.</span></p></div>
+
+      <!-- ===================== C ===================== -->
+      <h2 id="deel-c"><span class="nr">C</span><span><span class="nl">Het avontuur: over het pad</span><span class="en">The adventure: along the Trail</span> <small>± 60–90 min</small></span></h2>
+
+      <h3 class="stap"><span class="nl">Stap 6 · De wildernis in</span><span class="en">Step 6 · Into the wilderness</span> <small><span class="nl">blz. 2</span><span class="en">p. 2</span></small></h3>
+      <div class="db db-doe"><p><span class="nl">Vouw de grote kaart <span class="term" lang="en">Wilderness</span> open en leg hem midden op tafel.</span><span class="en">Unfold the big <span class="term">Wilderness</span> map and put it in the middle of the table.</span></p></div>
+      <div class="db db-zeg"><p><span class="nl">“Jullie zijn avonturiers, op weg naar de Keep on the Borderlands. Jullie zoeken roem en goud. Jullie trekken de wildernis in. Hier is nog veel onbekend. Waar willen jullie heen?”</span><span class="en">“You are adventurers, on your way to the Keep on the Borderlands. You seek fame and gold. You head into the wilderness. Much here is still unknown. Where do you want to go?”</span></p></div>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… ze een plek op de kaart aanwijzen?</span><span class="en">… they point at a place on the map?</span></dt>
+        <dd><span class="nl">“Het pad daarheen begint hier.” Begin met <span class="term" lang="en">Region 1: Trail</span>. Het boekje raadt aan dat je de eerste keer daar begint.</span><span class="en">“The trail there starts here.” Begin with <span class="term">Region 1: Trail</span>. The booklet advises starting there the first time.</span></dd>
+        <dt><span class="nl">… ze het niet weten?</span><span class="en">… they don’t know?</span></dt>
+        <dd><span class="nl">“Er loopt een pad naar het oosten. Zullen we dat volgen?”</span><span class="en">“There is a trail heading east. Shall we follow it?”</span></dd>
+      </dl></div>
+
+      <h3 class="stap"><span class="nl">Stap 7 · Het pad</span><span class="en">Step 7 · The trail</span> <small><span class="nl">blz. 4</span><span class="en">p. 4</span></small></h3>
+      <div class="db db-zeg"><p><span class="nl">“Jullie lopen over een breed zandpad. Langs de kant zie je oude boomwortels en grote stenen. Het is licht en rustig.”</span><span class="en">“You walk along a wide dirt trail. Along the side you see old tree roots and big stones. It is bright and quiet.”</span></p></div>
+      <div class="db db-let"><p><span class="nl">Speel de ontmoetingen <strong>op volgorde</strong>: wagen, Mallyn, Haldryck, Pral. Is de tijd op? Sla Mallyn of Haldryck over. Bewaar het gevecht met Pral voor het eind: dat is het spannendst.</span><span class="en">Run the encounters <strong>in order</strong>: wagon, Mallyn, Haldryck, Pral. Running out of time? Skip Mallyn or Haldryck. Save the fight with Pral for the end: it is the most exciting part.</span></p></div>
+
+      <h3 class="stap"><span class="nl">Stap 8 · De wagen</span><span class="en">Step 8 · The wagon</span> <small>Looted Wagon · <span class="nl">blz. 4–5 · ± 10 min</span><span class="en">pp. 4–5 · ± 10 min</span></small></h3>
+      <div class="db db-doe"><p><span class="nl">Niets neerleggen. Dit speel je zonder plattegrond, in jullie hoofd.</span><span class="en">Put nothing down. You play this without a map, in your heads.</span></p></div>
+      <div class="db db-zeg"><p><span class="nl">“Een eind verderop staat een wagen op het pad. Er is geen mens te zien, en ook geen paard. Wat doen jullie?”</span><span class="en">“A little way ahead a wagon stands on the trail. There is nobody in sight, and no horse either. What do you do?”</span></p>
+      <p class="geheim-noot"><span class="nl">Alleen voor jou: bandieten hebben de wagen beroofd. Hun leider heet Pral.</span><span class="en">Just for you: bandits robbed the wagon. Their leader is called Pral.</span></p></div>
+      <div class="db db-worp"><p><span class="nl">Alle drie <strong>DC 13</strong>. Mislukt? “Je vindt niets bijzonders.” Ze mogen het nog eens proberen.</span><span class="en">All three <strong>DC 13</strong>. Failed? “You find nothing special.” They may try again.</span></p>
+      <dl>
+        <dt><span class="nl">Kijkt iemand hoe het gebeurd is? → <span class="term" lang="en">Investigation</span></span><span class="en">Does someone work out what happened? → <span class="term">Investigation</span></span></dt>
+        <dd><span class="nl">Gelukt: “Dit was een overval. Bandieten.”</span><span class="en">Success: “This was a robbery. Bandits.”</span></dd>
+        <dt><span class="nl">Zoekt iemand sporen? → <span class="term" lang="en">Survival</span></span><span class="en">Does someone look for tracks? → <span class="term">Survival</span></span></dt>
+        <dd><span class="nl">Gelukt: “In de modder zie je een grote laarsafdruk. In de hak staat een letter: een P.”</span><span class="en">Success: “In the mud you see a big boot print. There is a letter in the heel: a P.”</span></dd>
+        <dt><span class="nl">Doorzoekt iemand de wagen? → <span class="term" lang="en">Perception</span></span><span class="en">Does someone search the wagon? → <span class="term">Perception</span></span></dt>
+        <dd><span class="nl">Gelukt: “Tussen de zakken meel voel je iets hards: een buideltje met goud!”</span><span class="en">Success: “Between the sacks of flour you feel something hard: a little pouch of gold!”</span></dd>
+      </dl></div>
+      <div class="db db-schat"><p><span class="nl"><strong>12 GP</strong>, alleen als de Perception-worp lukt. Geef goudfiches. Laat ze eerlijk delen.</span><span class="en"><strong>12 GP</strong>, only if the Perception roll succeeds. Hand out gold tokens. Let them share fairly.</span></p></div>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… niemand iets zegt?</span><span class="en">… nobody says anything?</span></dt>
+        <dd><span class="nl">“Wil iemand de wagen bekijken? Of zoeken naar sporen?”</span><span class="en">“Does anyone want to look at the wagon? Or search for tracks?”</span></dd>
+        <dt><span class="nl">… iemand vraagt wat er in de wagen ligt?</span><span class="en">… someone asks what is in the wagon?</span></dt>
+        <dd><span class="nl">“Voer voor dieren, balen hooi en zakken meel. Spullen voor de Keep.”</span><span class="en">“Animal feed, bales of hay and sacks of flour. Supplies for the Keep.”</span></dd>
+        <dt><span class="nl">… ze klaar zijn?</span><span class="en">… they are done?</span></dt>
+        <dd><span class="nl">“Jullie laten de wagen achter je en lopen verder. Na een tijdje komt er iemand aan over het pad.”</span><span class="en">“You leave the wagon behind and walk on. After a while someone comes along the trail.”</span></dd>
+      </dl></div>
+
+      <h3 class="stap"><span class="nl">Stap 9 · Mallyn</span><span class="en">Step 9 · Mallyn</span> <small>Talkative Traveler · <span class="nl">blz. 5 · ± 10 min</span><span class="en">p. 5 · ± 10 min</span></small></h3>
+      <div class="db db-doe"><p><span class="nl">Pak de NPC-kaart van <strong>Mallyn</strong>. Laat de spelers de kant met het plaatje zien. De achterkant is voor jou.</span><span class="en">Take <strong>Mallyn</strong>’s NPC card. Show the players the picture side. The back is for you.</span></p></div>
+      <div class="db db-zeg"><p><span class="nl">“Een jonge vrouw met een enorme rugzak komt vrolijk op jullie af. Ze zwaait.”</span><span class="en">“A young woman with an enormous backpack comes cheerfully towards you. She waves.”</span></p>
+      <p><span class="nl">Met een blije, snelle stem: “Hallo! Ik ben Mallyn! Zijn jullie avonturiers? Ik wil zó graag een avontuur beleven, maar ik maak nooit iets mee. Hebben jullie een spannend verhaal voor me?”</span><span class="en">In a happy, quick voice: “Hello! I’m Mallyn! Are you adventurers? I want an adventure so badly, but nothing ever happens to me. Do you have an exciting story for me?”</span></p></div>
+      <div class="db db-worp"><p><span class="nl">Een held vertelt een verhaal (laat de speler echt iets vertellen!) en gooit <strong>DC 13</strong>:</span><span class="en">A hero tells a story (let the player really tell something!) and rolls <strong>DC 13</strong>:</span></p>
+      <dl>
+        <dt><span class="nl">Verzonnen of overdreven? → <span class="term" lang="en">Deception</span></span><span class="en">Made up or exaggerated? → <span class="term">Deception</span></span></dt>
+        <dt><span class="nl">Gezongen of voorgespeeld? → <span class="term" lang="en">Performance</span></span><span class="en">Sung or acted out? → <span class="term">Performance</span></span></dt>
+      </dl>
+      <p><span class="nl">Meer helden mogen het proberen. Eén keer gelukt is genoeg.</span><span class="en">Several heroes may try. One success is enough.</span></p></div>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… het lukt?</span><span class="en">… it works?</span></dt>
+        <dd><span class="nl">“Wauw! Dat is het mooiste verhaal dat ik ooit gehoord heb. Hier, voor jullie.” Geef <strong>10 GP</strong>.</span><span class="en">“Wow! That is the best story I have ever heard. Here, this is for you.” Give <strong>10 GP</strong>.</span></dd>
+        <dt><span class="nl">… het bij niemand lukt?</span><span class="en">… nobody succeeds?</span></dt>
+        <dd><span class="nl">“Hmm, leuk… Ga eerst maar wat echte avonturen beleven. Dan hoor ik het later wel!”</span><span class="en">“Hmm, nice… Go and have some real adventures first. Then you can tell me later!”</span></dd>
+        <dt><span class="nl">… ze vragen of ze meegaat?</span><span class="en">… they ask her to come along?</span></dt>
+        <dd><span class="nl">“Nee, dank je. Ik reis liever alleen. Veel succes!”</span><span class="en">“No, thank you. I prefer to travel alone. Good luck!”</span></dd>
+      </dl></div>
+      <div class="db db-zeg"><p><span class="nl">“Mallyn zwaait nog een keer en loopt verder. Jullie gaan ook weer op pad.”</span><span class="en">“Mallyn waves once more and walks on. You set off again too.”</span></p></div>
+
+      <h3 class="stap"><span class="nl">Stap 10 · De eland en Haldryck</span><span class="en">Step 10 · The elk and Haldryck</span> <small>Game Trail · <span class="nl">blz. 6 · ± 10 min</span><span class="en">p. 6 · ± 10 min</span></small></h3>
+      <div class="db db-zeg"><p><span class="nl">“Naast het pad, bij een dicht stekelig bosje, staat een prachtige eland. Als jullie dichterbij komen, schrikt hij en rent hij de doornstruiken in. Dan hoor je uit de struiken een boze stem: ‘Verdorie!’ Wat doen jullie?”</span><span class="en">“Beside the trail, by a thick prickly thicket, stands a magnificent elk. As you come closer it startles and runs into the thorn bushes. Then you hear an angry voice from the bushes: ‘Drat!’ What do you do?”</span></p></div>
+      <div class="db db-worp"><p><span class="nl">Wie door de struiken naar de stem wil, gooit <strong>DC 12</strong>:</span><span class="en">Whoever wants to push through to the voice rolls <strong>DC 12</strong>:</span></p>
+      <dl>
+        <dt><span class="nl">Het smalle paadje van de eland volgen? → <span class="term" lang="en">Survival</span></span><span class="en">Following the elk’s narrow path? → <span class="term">Survival</span></span></dt>
+        <dt><span class="nl">Weten hoe je doorns ontwijkt? → <span class="term" lang="en">Nature</span></span><span class="en">Knowing how to avoid thorns? → <span class="term">Nature</span></span></dt>
+      </dl>
+      <p><span class="nl">Mislukt? Hij komt er wél door, maar krijgt <strong>1d4</strong> schade van de doorns. Laat hem gooien en zoveel hit point-fiches van zijn bord halen.</span><span class="en">Failed? They still get through, but take <strong>1d4</strong> damage from the thorns. Have them roll and remove that many hit point tokens from their board.</span></p></div>
+      <div class="db db-doe"><p><span class="nl">Pak de NPC-kaart van <strong>Haldryck</strong>. Laat het plaatje zien.</span><span class="en">Take <strong>Haldryck</strong>’s NPC card. Show the picture.</span></p></div>
+      <div class="db db-zeg"><p><span class="nl">“Achter de struiken is een verborgen open plek. Daar grazen tientallen elanden, heel rustig. En in de bosjes zit een man verstopt, met een boog.”</span><span class="en">“Behind the bushes is a hidden clearing. Dozens of elk graze there, very calmly. And a man with a bow is hiding in the shrubs.”</span></p></div>
+      <div class="db db-let"><p><span class="nl">Speel Haldryck <strong>fluisterend</strong>, en duik een beetje weg achter je handen, alsof je je ook verstopt. Dat is een tip uit het boekje.</span><span class="en">Play Haldryck <strong>whispering</strong>, and duck a little behind your hands, as if you are hiding too. That is a tip from the booklet.</span></p></div>
+      <div class="db db-zeg"><p><span class="nl">Fluisterend: “Ssst! Jullie jagen alles weg! Ik ben Haldryck. Ik heb een herberg in de Keep, maar ik jaag ook graag. Dit is mijn geheime plek. Beloven jullie dat je het aan niemand vertelt?”</span><span class="en">Whispering: “Shh! You’re scaring everything away! I’m Haldryck. I run an inn at the Keep, but I like to hunt too. This is my secret spot. Do you promise not to tell anyone?”</span></p></div>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… ze het beloven?</span><span class="en">… they promise?</span></dt>
+        <dd><span class="nl">“Mooi zo. Hier, voor de moeite.” Geef <strong>5 GP</strong>. “Geef het maar uit in mijn herberg!”</span><span class="en">“Good. Here, for your trouble.” Give <strong>5 GP</strong>. “Spend it at my inn!”</span></dd>
+        <dt><span class="nl">… ze het niet beloven?</span><span class="en">… they don’t promise?</span></dt>
+        <dd><span class="nl">Haldryck kijkt teleurgesteld: “Jammer.” Geen goud.</span><span class="en">Haldryck looks disappointed: “Pity.” No gold.</span></dd>
+        <dt><span class="nl">… ze naar de Keep vragen?</span><span class="en">… they ask about the Keep?</span></dt>
+        <dd><span class="nl">“Volg het pad maar. Het is niet ver meer.”</span><span class="en">“Just follow the trail. It isn’t far now.”</span></dd>
+        <dt><span class="nl">… ze over de wagen vertellen?</span><span class="en">… they mention the wagon?</span></dt>
+        <dd><span class="nl">“Een beroofde wagen? Pas op. Er zitten bandieten in deze bossen.”</span><span class="en">“A robbed wagon? Be careful. There are bandits in these woods.”</span></dd>
+      </dl></div>
+      <div class="db db-zeg"><p><span class="nl">“Jullie nemen afscheid en lopen verder. Het pad wordt smaller. Aan beide kanten staan dichte struiken.”</span><span class="en">“You say goodbye and walk on. The trail grows narrower. Thick bushes line both sides.”</span></p></div>
+      <div class="db db-let"><p><span class="nl">Goed moment voor een korte pauze: drinken, wc. Daarna komt het gevecht.</span><span class="en">Good moment for a short break: drinks, toilet. The fight comes next.</span></p></div>
+
+      <h3 class="stap" id="stap-11"><span class="nl">Stap 11 · Pral</span><span class="en">Step 11 · Pral</span> <small>Bandit Ambush · <span class="nl">blz. 6–7</span><span class="en">pp. 6–7</span></small></h3>
+      <div class="db db-doe"><p><span class="nl">Leg de plattegrond <span class="term" lang="en">Trail</span> neer. Elke speler zet zijn heldenfiche bij het vak <span class="term" lang="en">Suggested Start Area</span> (zie het kaartje op blz. 7). Pral en de bandieten leg je nog <strong>niet</strong> neer.</span><span class="en">Put down the <span class="term">Trail</span> map. Each player places their hero token at the <span class="term">Suggested Start Area</span> (see the small map on page 7). Do <strong>not</strong> put Pral and the bandits down yet.</span></p></div>
+      <div class="db db-zeg"><p><span class="nl">“Uit de struiken slentert een knappe man in groen met goud, met mooie laarzen. Hij gaat midden op het pad staan. Jullie kunnen er niet langs.”</span><span class="en">“A handsome man in green and gold, with fine boots, strolls out of the bushes. He stands in the middle of the trail. You can’t get past.”</span></p>
+      <p><span class="nl">Opschepperig, met een brede glimlach: “Hallo! Ik ben Pral. Jullie hebben vast van me gehoord. Natuurlijk wel! Jullie geld en jullie spullen, alsjeblieft. Dit is een overval.”</span><span class="en">Boastful, with a big smile: “Hello! I’m Pral. You’ve surely heard of me. Of course you have! Your money and your things, please. This is a robbery.”</span></p></div>
+      <div class="db db-doe"><p><span class="nl">Steek je hand uit alsof je het goud komt halen. Wacht.</span><span class="en">Hold out your hand as if to collect the gold. Wait.</span></p>
+      <p class="geheim-noot"><span class="nl">Alleen voor jou: drie bandieten zitten verstopt in de struiken. Pral is vijandig (<span lang="en">Hostile</span>).</span><span class="en">Just for you: three bandits are hiding in the bushes. Pral is <span lang="en">Hostile</span>.</span></p></div>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… ze hun goud afgeven?</span><span class="en">… they hand over their gold?</span></dt>
+        <dd><span class="nl">Pral grijnst, pakt het en verdwijnt met een buiging in de struiken. Geen gevecht, maar het goud is weg.</span><span class="en">Pral grins, takes it and vanishes into the bushes with a bow. No fight, but the gold is gone.</span></dd>
+        <dt><span class="nl">… iemand probeert te praten?</span><span class="en">… someone tries talking?</span></dt>
+        <dd><span class="nl">Eén held mag het proberen. Zie WORP hieronder.</span><span class="en">One hero may try. See ROLL below.</span></dd>
+        <dt><span class="nl">… iemand meteen aanvalt?</span><span class="en">… someone attacks straight away?</span></dt>
+        <dd><span class="nl">Ga meteen naar <a href="#stap-12">stap 12</a>.</span><span class="en">Go straight to <a href="#stap-12">step 12</a>.</span></dd>
+      </dl></div>
+      <div class="db db-worp"><p><span class="nl">Praten met Pral: <strong>DC 13</strong>, met <span class="term" lang="en">Disadvantage</span> (twee d20, de laagste telt), omdat Pral vijandig is.</span><span class="en">Talking to Pral: <strong>DC 13</strong>, with <span class="term">Disadvantage</span> (two d20s, the lower one counts), because Pral is hostile.</span></p>
+      <dl>
+        <dt><span class="nl">Liegen (“wij zijn ook bandieten”)? → <span class="term" lang="en">Deception</span></span><span class="en">Lying (“we are bandits too”)? → <span class="term">Deception</span></span></dt>
+        <dt><span class="nl">Overtuigen dat vechten niet nodig is? → <span class="term" lang="en">Persuasion</span></span><span class="en">Convincing him a fight isn’t needed? → <span class="term">Persuasion</span></span></dt>
+        <dt><span class="nl">Bang maken? → <span class="term" lang="en">Intimidation</span></span><span class="en">Scaring him? → <span class="term">Intimidation</span></span></dt>
+      </dl>
+      <p><span class="nl"><strong>Gelukt:</strong> “Pral kijkt jullie lang aan. Dan haalt hij zijn schouders op. ‘Vooruit dan. Loop maar door.’” Geen gevecht.<br><strong>Mislukt:</strong> ga naar stap 12.</span><span class="en"><strong>Success:</strong> “Pral looks at you for a long time. Then he shrugs. ‘Oh, go on then. Walk on.’” No fight.<br><strong>Failure:</strong> go to step 12.</span></p></div>
+
+      <h3 class="stap" id="stap-12"><span class="nl">Stap 12 · Het gevecht begint</span><span class="en">Step 12 · The fight begins</span> <small><span class="nl">blz. 7</span><span class="en">p. 7</span></small></h3>
+      <div class="db db-zeg"><p><span class="nl">“Pral schudt zijn hoofd. ‘Tsk, tsk.’ Hij knipt met zijn vingers. Uit de struiken springen drie bandieten, wapens klaar. Jullie zijn omsingeld!”</span><span class="en">“Pral shakes his head. ‘Tsk, tsk.’ He snaps his fingers. Three bandits leap out of the bushes, weapons ready. You are surrounded!”</span></p></div>
+      <div class="db db-doe"><p><span class="nl">Zet Pral en de drie bandieten op de plattegrond, zoals op het kaartje op blz. 7 (<span lang="en">Map 1.1</span>). De bandietenfiches hebben een letter: zo hou je ze uit elkaar.</span><span class="en">Put Pral and the three bandits on the map, as on the small map on page 7 (Map 1.1). The bandit tokens have a letter: that is how you tell them apart.</span></p></div>
+      <div class="db db-zeg"><p><span class="nl">“Gooi Initiative!”</span><span class="en">“Roll Initiative!”</span></p></div>
+      <div class="db db-doe"><ol>
+        <li><span class="nl">Elke speler gooit d20 + het getal bij <span class="term" lang="en">Initiative</span> op zijn bord.</span><span class="en">Each player rolls d20 + the number at <span class="term">Initiative</span> on their board.</span></li>
+        <li><span class="nl">Jij gooit één keer voor Pral, en één keer voor de drie bandieten samen. Het getal staat op hun monsterkaart.</span><span class="en">You roll once for Pral, and once for the three bandits together. The number is on their monster card.</span></li>
+        <li><span class="nl">Schrijf alles op de <span class="term" lang="en">Combat Tracker</span>, van hoog naar laag. Zet de hit points van Pral en van elke bandiet erbij.</span><span class="en">Write everything on the <span class="term">Combat Tracker</span>, high to low. Add the hit points of Pral and of each bandit.</span></li>
+        <li><span class="nl">Gelijk? Twee helden kiezen zelf. Held tegen monster: jij kiest.</span><span class="en">A tie? Two heroes decide between themselves. Hero against monster: you decide.</span></li>
+      </ol></div>
+
+      <h3 class="stap"><span class="nl">Stap 13 · De beurt van een held</span><span class="en">Step 13 · A hero’s turn</span></h3>
+      <div class="db db-zeg"><p><span class="nl">“[naam van de held], jij bent. Wat doe je?”</span><span class="en">“[hero’s name], your turn. What do you do?”</span></p></div>
+      <div class="db db-doe"><ol>
+        <li><span class="nl">De held mag <strong>lopen</strong> (6 vakjes) <strong>en één ding doen</strong>, meestal aanvallen. Staat er een <span class="term" lang="en">Bonus Action</span> op zijn bord of kaart, dan mag die er nog bij.</span><span class="en">The hero may <strong>move</strong> (6 squares) <strong>and do one thing</strong>, usually attack. If their board or a card gives a <span class="term">Bonus Action</span>, they may add that.</span></li>
+        <li><span class="nl">Valt hij aan? Hij gooit d20 + het getal uit de rode balk. Kijk op de monsterkaart naar de <span class="term" lang="en">Armor Class</span>. Even hoog of hoger: <strong>raak</strong>.</span><span class="en">Attacking? They roll d20 + the number from the red bar. Check the <span class="term">Armor Class</span> on the monster card. Equal or higher: <strong>a hit</strong>.</span></li>
+        <li><span class="nl">Raak? Hij gooit de schade van zijn wapen- of spreukkaart. Jij streept die hit points weg op de Combat Tracker.</span><span class="en">A hit? They roll the damage from their weapon or spell card. You cross off that many hit points on the Combat Tracker.</span></li>
+        <li><span class="nl">Vertel in één zin wat er gebeurt.</span><span class="en">Say in one sentence what happens.</span></li>
+      </ol></div>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… raak?</span><span class="en">… a hit?</span></dt>
+        <dd><span class="nl">“Je zwaard raakt de bandiet in zijn schouder. Hij wankelt achteruit.”</span><span class="en">“Your sword hits the bandit in the shoulder. He staggers back.”</span></dd>
+        <dt><span class="nl">… mis?</span><span class="en">… a miss?</span></dt>
+        <dd><span class="nl">“De bandiet duikt weg. Je pijl zoeft over zijn hoofd.”</span><span class="en">“The bandit ducks. Your arrow whizzes over his head.”</span></dd>
+        <dt><span class="nl">… een 20 op de dobbelsteen?</span><span class="en">… a 20 on the die?</span></dt>
+        <dd><span class="nl">Altijd raak, en de schadedobbelstenen twee keer gooien. “Een geweldige klap!”</span><span class="en">Always a hit, and roll the damage dice twice. “A tremendous blow!”</span></dd>
+        <dt><span class="nl">… een 1 op de dobbelsteen?</span><span class="en">… a 1 on the die?</span></dt>
+        <dd><span class="nl">Altijd mis. “Je struikelt over een wortel.”</span><span class="en">Always a miss. “You trip over a root.”</span></dd>
+        <dt><span class="nl">… een bandiet op 0 hit points?</span><span class="en">… a bandit at 0 hit points?</span></dt>
+        <dd><span class="nl">Fiche van de plattegrond. “De bandiet zakt in elkaar.” Of: “De bandiet rent het bos in.”</span><span class="en">Token off the map. “The bandit collapses.” Or: “The bandit runs off into the woods.”</span></dd>
+        <dt><span class="nl">… een held wegloopt bij een bandiet die naast hem staat?</span><span class="en">… a hero moves away from a bandit right next to them?</span></dt>
+        <dd><span class="nl">Die bandiet mag één keer extra aanvallen (<span lang="en">Opportunity Attack</span>). Tenzij de held <span class="term" lang="en">Disengage</span> kiest: dan loopt hij veilig weg, maar valt hij deze beurt niet aan.</span><span class="en">That bandit gets one extra attack (Opportunity Attack). Unless the hero chooses <span class="term">Disengage</span>: then they move away safely, but don’t attack this turn.</span></dd>
+        <dt><span class="nl">… een spreuk zegt dat het doelwit moet gooien?</span><span class="en">… a spell says the target has to roll?</span></dt>
+        <dd><span class="nl">Dat is een <span class="term" lang="en">saving throw</span>. Jij gooit voor de bandiet: d20 + het getal van zijn monsterkaart, tegen de <span class="term" lang="en">Spell Save DC</span> in de rode balk van de held.</span><span class="en">That is a <span class="term">saving throw</span>. You roll for the bandit: d20 + the number from its monster card, against the <span class="term">Spell Save DC</span> in the hero’s red bar.</span></dd>
+      </dl></div>
+
+      <h3 class="stap"><span class="nl">Stap 14 · De beurt van Pral of een bandiet</span><span class="en">Step 14 · Pral’s or a bandit’s turn</span></h3>
+      <div class="db db-doe"><ol>
+        <li><span class="nl">Kies een held die dichtbij staat. Loop erheen: zet het fiche ernaast.</span><span class="en">Pick a hero who is close. Move there: put the token next to them.</span></li>
+        <li><span class="nl">Gooi d20 + het getal om te raken van de monsterkaart. Kijk naar de <span class="term" lang="en">Armor Class</span> van die held: het rode vak op zijn bord.</span><span class="en">Roll d20 + the number to hit from the monster card. Check that hero’s <span class="term">Armor Class</span>: the red box on their board.</span></li>
+        <li><span class="nl">Raak? Gooi de schade van de monsterkaart. De speler haalt zoveel fiches van zijn bord.</span><span class="en">A hit? Roll the damage from the monster card. The player removes that many tokens from their board.</span></li>
+        <li><span class="nl">Vertel het: “De bandiet slaat met zijn knuppel…”</span><span class="en">Tell it: “The bandit swings his club…”</span></li>
+      </ol></div>
+      <div class="db db-let"><p><span class="nl">De drie bandieten zijn <strong>na elkaar</strong> aan de beurt: elk loopt en valt apart aan. Laat Pral tijdens het gevecht opscheppen: “Is dat alles?” “Au! Mijn mooie hemd!”</span><span class="en">The three bandits go <strong>one after another</strong>: each moves and attacks separately. Let Pral show off during the fight: “Is that all?” “Ow! My lovely shirt!”</span></p></div>
+
+      <h3 class="stap"><span class="nl">Stap 15 · Een held op 0 hit points</span><span class="en">Step 15 · A hero at 0 hit points</span></h3>
+      <div class="db db-let"><p><span class="nl"><strong>In dit gevecht gaat niemand dood.</strong> Pral en zijn bandieten zijn rovers, geen moordenaars.</span><span class="en"><strong>Nobody dies in this fight.</strong> Pral and his bandits are robbers, not murderers.</span></p>
+      <ul>
+        <li><span class="nl">De held is bewusteloos, maar meteen <strong>stabiel</strong>. Hij hoeft <strong>geen</strong> <span lang="en">Death Saving Throws</span> te gooien.</span><span class="en">The hero is unconscious, but <strong>stable</strong> at once. They do <strong>not</strong> roll Death Saving Throws.</span></li>
+        <li><span class="nl">Krijgt hij hit points terug, bijvoorbeeld van de Cleric? Dan is hij meteen wakker en doet hij weer mee.</span><span class="en">Do they get hit points back, for instance from the Cleric? Then they wake up at once and join in again.</span></li>
+      </ul></div>
+      <div class="db db-zeg"><p><span class="nl">“[naam] zakt in elkaar. Hij leeft nog, maar is buiten westen.”</span><span class="en">“[name] collapses. Still alive, but out cold.”</span></p></div>
+
+      <h3 class="stap"><span class="nl">Stap 16 · Na het gevecht</span><span class="en">Step 16 · After the fight</span></h3>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… de helden winnen?</span><span class="en">… the heroes win?</span></dt>
+        <dd><span class="nl">“De laatste bandiet laat zijn wapen vallen en rent weg. Het is stil. Jullie hebben gewonnen!” Laat ze zoeken.</span><span class="en">“The last bandit drops his weapon and runs. It is quiet. You have won!” Let them search.</span></dd>
+        <dt><span class="nl">… alle helden neergaan?</span><span class="en">… all the heroes go down?</span></dt>
+        <dd><span class="nl">“Alles wordt zwart…” Wacht even. “Een uur later worden jullie wakker op het pad. Je hoofd bonkt. Je buidel is lichter. Op je borst ligt een briefje: ‘Bedankt voor het goud! Groetjes, Pral.’” Elke held heeft <strong>1 hit point</strong> en is <strong>10 GP</strong> kwijt (wie minder had: alles). Pral kan later terugkomen.</span><span class="en">“Everything goes black…” Pause. “An hour later you wake up on the trail. Your head is pounding. Your purse is lighter. On your chest lies a note: ‘Thanks for the gold! Cheers, Pral.’” Each hero has <strong>1 hit point</strong> and has lost <strong>10 GP</strong> (anyone with less: all of it). Pral may come back later.</span></dd>
+        <dt><span class="nl">… ze willen uitrusten?</span><span class="en">… they want to rest?</span></dt>
+        <dd><span class="nl">Op het pad mag alleen een <span class="term" lang="en">Short Rest</span>: een uur pauze. Iedereen krijgt terug wat bij <span class="term" lang="en">After a Short Rest</span> op zijn bord staat.</span><span class="en">On the trail only a <span class="term">Short Rest</span> is allowed: an hour’s break. Everyone gets back what <span class="term">After a Short Rest</span> on their board says.</span></dd>
+      </dl></div>
+      <div class="db db-schat"><p><span class="nl">Als ze winnen: in de struiken ligt de buit van de bandieten, <strong>20 GP</strong> en <strong>één magisch voorwerp</strong>. Trek een kaart van de <span class="term" lang="en">Magic Item</span>-kaarten en geef die aan wie het vindt.</span><span class="en">If they win: the bandits’ loot lies in the bushes, <strong>20 GP</strong> and <strong>one magic item</strong>. Draw a <span class="term">Magic Item</span> card and give it to whoever finds it.</span></p></div>
+
+      <!-- ===================== D ===================== -->
+      <h2 id="deel-d"><span class="nr">D</span><span><span class="nl">Naar de Keep</span><span class="en">To the Keep</span> <small>± 10 min</small></span></h2>
+      <div class="vakje"><span class="label"><span class="nl">Kijk in het boekje</span><span class="en">Check the booklet</span></span><p><span class="nl">Dit stuk komt uit de tips van de makers, niet uit het boekje <span class="term" lang="en">Keep on the Borderlands</span>. Wat de wachters precies vragen en wat eten en een kamer kosten, staat in dat boekje.</span><span class="en">This part comes from the makers’ tips, not from the <span class="term">Keep on the Borderlands</span> booklet. What the guards ask exactly, and what food and a room cost, is in that booklet.</span></p></div>
+
+      <h3 class="stap"><span class="nl">Stap 17 · Bij de poort</span><span class="en">Step 17 · At the gate</span></h3>
+      <div class="db db-zeg"><p><span class="nl">“Het bos houdt op. Op een heuvel staat een stenen burcht met hoge muren: de Keep. Bij de poort staan twee wachters. Een van hen roept: ‘Halt! Wie zijn jullie?’”</span><span class="en">“The woods come to an end. On a hill stands a stone fortress with high walls: the Keep. Two guards stand at the gate. One of them calls: ‘Halt! Who are you?’”</span></p></div>
+      <div class="db db-doe"><p><span class="nl">De wachters heten <strong>Bartho</strong> en <strong>Gala</strong>. Jij praat voor allebei: één streng, één vriendelijk. Laat elke speler zeggen wie zijn held is.</span><span class="en">The guards are called <strong>Bartho</strong> and <strong>Gala</strong>. You speak for both: one stern, one friendly. Have each player say who their hero is.</span></p></div>
+
+      <h3 class="stap"><span class="nl">Stap 18 · Eten en slapen</span><span class="en">Step 18 · Food and sleep</span></h3>
+      <div class="db db-zeg"><p><span class="nl">Als wachter: “Jullie zien er moe uit. In de kroeg krijg je warm eten. En in de herberg een bed.”</span><span class="en">As a guard: “You look tired. The tavern has hot food. And the inn has a bed.”</span></p></div>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… ze naar de kroeg gaan?</span><span class="en">… they go to the tavern?</span></dt>
+        <dd><span class="nl">Dat is de <span lang="en">Tavern</span>, nummer 9 op de plattegrond van de Keep. Warm eten, en een gerucht: lees er één voor van de achterkant van een NPC-kaart.</span><span class="en">That is the Tavern, area 9 on the Keep map. Hot food, and a rumour: read one from the back of an NPC card.</span></dd>
+        <dt><span class="nl">… ze naar de herberg gaan?</span><span class="en">… they go to the inn?</span></dt>
+        <dd><span class="nl">Dat is de <span lang="en">Inn</span>, nummer 8. Daar is Haldryck weer! “Daar zijn mijn vrienden uit het bos!” Hielden ze zijn geheim? Dan is hij extra blij.</span><span class="en">That is the Inn, area 8. Haldryck is there again! “There are my friends from the woods!” Did they keep his secret? Then he is extra pleased.</span></dd>
+      </dl></div>
+      <div class="db db-zeg"><p><span class="nl">“Jullie krijgen een kamer. Het bed is zacht, het vuur knispert. Jullie slapen tot de zon opkomt. Pak al je fiches maar terug.”</span><span class="en">“You get a room. The bed is soft, the fire crackles. You sleep until sunrise. Take all your tokens back.”</span></p></div>
+      <div class="db db-doe"><p><span class="nl">Dat is de <span class="term" lang="en">Long Rest</span>: alle hit points en alle Power Tokens terug op het bord.</span><span class="en">That is the <span class="term">Long Rest</span>: all hit points and all Power Tokens back on the board.</span></p></div>
+
+      <!-- ===================== E ===================== -->
+      <h2 id="deel-e"><span class="nr">E</span><span><span class="nl">Afsluiten</span><span class="en">Wrapping up</span> <small>± 5 min</small></span></h2>
+
+      <h3 class="stap"><span class="nl">Stap 19 · Stoppen</span><span class="en">Step 19 · Stopping</span></h3>
+      <div class="db db-zeg"><p><span class="nl">“Hier stoppen we voor vandaag. Volgende keer gaan we verder in de Keep. Wat was jullie mooiste moment?”</span><span class="en">“This is where we stop for today. Next time we carry on in the Keep. What was your favourite moment?”</span></p></div>
+      <ul class="afvink">
+        <li><label><input type="checkbox" data-id="wild-zakje"><span><span class="nl">Iedereen stopt zijn eigen bord, kaarten, fiches en goud in een zakje.</span><span class="en">Everyone puts their own board, cards, tokens and gold in a baggie.</span></span></label></li>
+        <li><label><input type="checkbox" data-id="wild-opschrijven"><span><span class="nl">Schrijf op hoeveel goud iedereen heeft, en wie welk magisch voorwerp heeft.</span><span class="en">Write down how much gold everyone has, and who has which magic item.</span></span></label></li>
+        <li><label><input type="checkbox" data-id="wild-pral"><span><span class="nl">Kwam Pral weg? Schrijf het op. Hij kan terugkomen.</span><span class="en">Did Pral get away? Write it down. He may come back.</span></span></label></li>
+      </ul>
       <p>
-        <span class="nl">Leg de grote kaart <span class="term" lang="en">Wilderness</span> op tafel, zodat iedereen hem ziet. Vertel eerst in twee zinnen waarom de helden hier zijn, bijvoorbeeld:</span>
-        <span class="en">Put the big <span class="term">Wilderness</span> map on the table where everyone can see it. First say in two sentences why the heroes are here, for example:</span>
-      </p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Jullie zijn avonturiers, op weg naar de Keep on the Borderlands. Jullie zoeken roem en fortuin.</span>
-        <span class="en">You are adventurers, on your way to the Keep on the Borderlands. You seek fame and fortune.</span>
-      </blockquote>
-      <p>
-        <span class="nl">Lees dan het voorleesvak van <strong>blz. 2</strong> voor. Het eindigt met de vraag waar ze heen willen. Het boekje raadt aan: is het je eerste keer, laat ze dan bij <span class="term" lang="en">Trail</span> beginnen. Lees daarna het vak bovenaan <strong>blz. 4</strong> voor.</span>
-        <span class="en">Then read the boxed text on <strong>page 2</strong>. It ends by asking where they want to go. The booklet advises: if it is your first time, have them start on the <span class="term">Trail</span>. Then read the box at the top of <strong>page 4</strong>.</span>
+        <span class="nl">De volgende keer vertelt kasteelheer <strong>Winvarle</strong> over de <span class="term" lang="en">Caves of Chaos</span> en stuurt hij de helden erheen. Daar worden ze sterker: volgens de makers krijgen ze een level door grotten af te maken.</span>
+        <span class="en">Next time the castellan <strong>Winvarle</strong> tells them about the <span class="term">Caves of Chaos</span> and sends the heroes there. That is where they grow stronger: according to the makers they gain levels by completing caves.</span>
       </p>
 
-      <h2><span class="nr">3</span><span><span class="nl">De vier ontmoetingen: wat je zegt</span><span class="en">The four encounters: what you say</span></span></h2>
-      <p>
-        <span class="nl">Het boekje zegt: is het je eerste keer als spelleider, speel de ontmoetingen dan <strong>op volgorde</strong>. Hoeveel je er speelt, kies je zelf. Bij elke ontmoeting lees je eerst het voorleesvak. De zinnen hieronder zijn van ons, voor de stukken ertussen.</span>
-        <span class="en">The booklet says: if it is your first time as Dungeon Master, run the encounters <strong>in order</strong>. How many you play is up to you. At each encounter, first read the boxed text. The lines below are ours, for the bits in between.</span>
-      </p>
-      <h3 class="zeg-kop">1 · Looted Wagon <small>· <span class="nl">blz.</span><span class="en">p.</span> 4–5</small></h3>
-      <p>
-        <span class="nl"><strong>Lees het voorleesvak in het boekje voor</strong> (het grijze vak met een streep ernaast). Of vertel het in je eigen woorden.</span>
-        <span class="en"><strong>Read the boxed text in the booklet aloud</strong> (the grey box with a line beside it). Or tell it in your own words.</span>
-      </p>
-      <p>
-        <span class="nl">Hier zijn geen kaart en fiches nodig: het speelt zich af in jullie hoofd. Er zijn drie worpen om de wagen te onderzoeken, allemaal <strong>DC 13</strong>. Mislukt? Er gebeurt niets, en ze mogen het nog een keer proberen.</span>
-        <span class="en">No map or tokens needed here: it plays out in your heads. There are three rolls for searching the wagon, all <strong>DC 13</strong>. Failed? Nothing happens, and they may try again.</span>
-      </p>
-      <p class="zeg-als"><span class="nl"><strong>Blijft het stil?</strong> Zeg:</span><span class="en"><strong>Gone quiet?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Wil iemand de wagen bekijken? Of zoeken naar sporen?</span>
-        <span class="en">Does anyone want to look at the wagon? Or search for tracks?</span>
-      </blockquote>
-      <p class="zeg-als"><span class="nl"><strong>Willen ze verder lopen?</strong> Zeg:</span><span class="en"><strong>Do they want to move on?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Jullie laten de wagen achter je en lopen verder over het pad. Na een tijdje komt er iemand aan.</span>
-        <span class="en">You leave the wagon behind and carry on along the trail. After a while someone comes along.</span>
-      </blockquote>
-      <h3 class="zeg-kop">2 · Talkative Traveler <small>· <span class="nl">blz.</span><span class="en">p.</span> 5</small></h3>
-      <p>
-        <span class="nl">Pak de NPC-kaart van <strong>Mallyn</strong> en laat de spelers de kant met het plaatje zien. Lees het voorleesvak voor. Mallyn is vriendelijk en wil een spannend verhaal horen. Jij praat voor haar: vrolijk en nieuwsgierig.</span>
-        <span class="en">Take <strong>Mallyn</strong>’s NPC card and show the players the picture side. Read the boxed text. Mallyn is friendly and wants to hear an exciting story. You speak for her: cheerful and curious.</span>
-      </p>
-      <p class="zeg-als"><span class="nl"><strong>Vertelt een held een verhaal?</strong> Zeg:</span><span class="en"><strong>Does a hero tell a story?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Mooi! Gooi maar Deception als het verzonnen is, of Performance als je het voorspeelt of zingt.</span>
-        <span class="en">Great! Roll Deception if it is made up, or Performance if you act it out or sing it.</span>
-      </blockquote>
-      <p class="zeg-als"><span class="nl"><strong>Willen ze dat Mallyn meegaat?</strong> Zeg:</span><span class="en"><strong>Do they want Mallyn to come along?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">“Dank je, maar ik reis liever alleen. Veel geluk!”</span>
-        <span class="en">“Thanks, but I prefer to travel alone. Good luck!”</span>
-      </blockquote>
-      <h3 class="zeg-kop">3 · Game Trail <small>· <span class="nl">blz.</span><span class="en">p.</span> 6</small></h3>
-      <p>
-        <span class="nl"><strong>Lees het voorleesvak in het boekje voor</strong> (het grijze vak met een streep ernaast). Of vertel het in je eigen woorden.</span>
-        <span class="en"><strong>Read the boxed text in the booklet aloud</strong> (the grey box with a line beside it). Or tell it in your own words.</span>
-      </p>
-      <p>
-        <span class="nl">Wie door de struiken naar de stem wil, gooit <strong>DC 12</strong>. Wat er gebeurt als het mislukt, staat in het boekje. Daarachter zit <strong>Haldryck</strong> verstopt. Pak zijn NPC-kaart.</span>
-        <span class="en">Whoever wants to get through the bushes to the voice rolls <strong>DC 12</strong>. What happens on a failure is in the booklet. Behind them, <strong>Haldryck</strong> is hiding. Take his NPC card.</span>
-      </p>
-      <p>
-        <span class="nl">Het boekje geeft een tip: speel hem alsof je je zelf achter struiken verstopt, en <strong>fluister</strong>. Hij is vriendelijk, en hij heeft een geheim dat hij de helden vraagt te bewaren.</span>
-        <span class="en">The booklet has a tip: play him as if you are hiding behind bushes yourself, and <strong>whisper</strong>. He is friendly, and he has a secret he asks the heroes to keep.</span>
-      </p>
-      <p class="zeg-als"><span class="nl"><strong>Klaar met praten?</strong> Zeg:</span><span class="en"><strong>Done talking?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Jullie nemen afscheid en lopen verder. Het pad wordt smaller. Aan beide kanten staan dichte struiken.</span>
-        <span class="en">You say goodbye and walk on. The trail grows narrower. Thick bushes line both sides.</span>
-      </blockquote>
-      <h3 class="zeg-kop">4 · Bandit Ambush <small>· <span class="nl">blz.</span><span class="en">p.</span> 6–7</small></h3>
-      <p>
-        <span class="nl">Leg de plattegrond <span class="term" lang="en">Trail</span> neer en zet de heldenfiches erop. Lees het voorleesvak voor. Pral is een opschepper: zeg zijn zinnen met een brede glimlach, en steek je hand uit alsof je het goud al komt halen.</span>
-        <span class="en">Put down the <span class="term">Trail</span> map and place the hero tokens on it. Read the boxed text. Pral is a show-off: say his lines with a big smile, and hold out your hand as if you are about to collect the gold.</span>
-      </p>
-      <p>
-        <span class="nl">Laat je vrienden eerst reageren. Pral is vijandig: praten mag (<span lang="en">Deception</span>, <span lang="en">Persuasion</span> of <span lang="en">Intimidation</span>, DC 13), maar ze gooien met Disadvantage. Gelukt? Dan mogen ze ongedeerd door. Mislukt, of geven ze niets af? Dan komen de bandieten uit de struiken. Lees het voorleesvak op <strong>blz. 7</strong> voor.</span>
-        <span class="en">Let your friends react first. Pral is hostile: they may talk (Deception, Persuasion or Intimidation, DC 13), but they roll with Disadvantage. Success? Then they may pass unharmed. Failure, or they hand over nothing? Then the bandits burst out of the bushes. Read the boxed text on <strong>page 7</strong>.</span>
-      </p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Gooi Initiative!</span>
-        <span class="en">Roll Initiative!</span>
-      </blockquote>
-      <p>
-        <span class="nl">Zet de fiches neer zoals op het kaartje op blz. 7 (<span lang="en">Map 1.1</span>): de helden bij <span lang="en">Suggested Start Area</span>. Pral gooit apart Initiative; voor de drie bandieten gooi je één keer samen. Schrijf de volgorde op de <span class="term" lang="en">Combat Tracker</span>. Daarna zeg je steeds: <strong>“Jij bent. Wat doe je?”</strong> Na elke aanval vertel je in één zin wat er gebeurt.</span>
-        <span class="en">Place the tokens as shown on the small map on page 7 (Map 1.1): the heroes at the Suggested Start Area. Pral rolls Initiative on his own; roll once together for the three bandits. Write the order on the <span class="term">Combat Tracker</span>. Then you keep saying: <strong>“Your turn. What do you do?”</strong> After every attack, tell what happens in one sentence.</span>
-      </p>
-      <p class="zeg-als"><span class="nl"><strong>Raak?</strong> Zeg:</span><span class="en"><strong>A hit?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Je zwaard raakt de bandiet in zijn schouder. Hij wankelt achteruit.</span>
-        <span class="en">Your sword hits the bandit in the shoulder. He staggers back.</span>
-      </blockquote>
-      <p class="zeg-als"><span class="nl"><strong>Mis?</strong> Zeg:</span><span class="en"><strong>A miss?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">De bandiet duikt weg. Je pijl zoeft over zijn hoofd.</span>
-        <span class="en">The bandit ducks. Your arrow whizzes over his head.</span>
-      </blockquote>
-      <p class="zeg-als"><span class="nl"><strong>Winnen de helden?</strong> Zeg:</span><span class="en"><strong>Do the heroes win?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">De laatste bandiet laat zijn wapen vallen en rent het bos in. Het is stil. Jullie hebben gewonnen!</span>
-        <span class="en">The last bandit drops his weapon and runs into the woods. It is quiet. You have won!</span>
-      </blockquote>
-      <p>
-        <span class="nl"><strong>Hier gaat niemand dood.</strong> Pral en zijn bandieten zijn rovers, geen moordenaars. Valt een held door hen op 0 hit points, dan is hij bewusteloos maar meteen stabiel: geen <span lang="en">Death Saving Throws</span>. Gaan ze allemaal neer? Dan worden ze een uur later wakker op het pad, met 1 hit point en minder goud. Pral kan later terugkomen.</span>
-        <span class="en"><strong>Nobody dies here.</strong> Pral and his bandits are robbers, not murderers. If a hero drops to 0 hit points because of them, they are unconscious but stable at once: no Death Saving Throws. Do they all go down? Then they wake up an hour later on the trail, with 1 hit point and less gold. Pral may come back later.</span>
-      </p>
-      <p>
-        <span class="nl"><strong>Winnen ze?</strong> In de struiken ligt de buit van de bandieten: goud en één magisch voorwerp. Trek een kaart van de <span lang="en">Magic Item</span>-kaarten en geef die aan de speler.</span>
-        <span class="en"><strong>Do they win?</strong> The bandits' loot lies in the bushes: gold and one magic item. Draw a Magic Item card and hand it to the player.</span>
-      </p>
-      <p>
-        <span class="nl"><strong>Te zwaar?</strong> Haal één bandiet weg voor je begint. Het boekje zegt dat zelf ook.</span>
-        <span class="en"><strong>Too hard?</strong> Remove one bandit before you start. The booklet says so too.</span>
-      </p>
+      <!-- ===================== Nood ===================== -->
+      <h2 id="nood"><span class="nr">!</span><span><span class="nl">Noodkaart</span><span class="en">Emergency card</span></span></h2>
+      <div class="db db-als"><dl>
+        <dt><span class="nl">… je een regel niet weet?</span><span class="en">… you don’t know a rule?</span></dt>
+        <dd><span class="nl">Kies wat eerlijk voelt, zeg het hardop en speel door. Na afloop zoek je het op.</span><span class="en">Pick what feels fair, say it out loud and play on. Look it up afterwards.</span></dd>
+        <dt><span class="nl">… niemand iets zegt?</span><span class="en">… nobody says anything?</span></dt>
+        <dd><span class="nl">“Wat doen jullie?” Of wijs op een bord: “Waar is jouw held goed in?”</span><span class="en">“What do you do?” Or point at a board: “What is your hero good at?”</span></dd>
+        <dt><span class="nl">… iemand iets geks wil doen?</span><span class="en">… someone wants to do something odd?</span></dt>
+        <dd><span class="nl">Kan het mislukken en is het spannend? Laat gooien: kies een vaardigheid, en DC 10 (makkelijk) of DC 15 (lastig). Anders lukt het gewoon.</span><span class="en">Could it fail, and is it exciting? Have them roll: pick a skill, and DC 10 (easy) or DC 15 (hard). Otherwise it just works.</span></dd>
+        <dt><span class="nl">… iemand iets heel slims of grappigs doet?</span><span class="en">… someone does something really clever or funny?</span></dt>
+        <dd><span class="nl">Geef <span class="term" lang="en">Heroic Inspiration</span>: hij mag later één keer opnieuw gooien.</span><span class="en">Give <span class="term">Heroic Inspiration</span>: they may reroll once later.</span></dd>
+        <dt><span class="nl">… het gevecht te zwaar lijkt?</span><span class="en">… the fight looks too hard?</span></dt>
+        <dd><span class="nl">Haal vóór het gevecht één bandiet weg. Het boekje zegt zelf dat dat mag.</span><span class="en">Remove one bandit before the fight. The booklet itself says you may.</span></dd>
+        <dt><span class="nl">… je vrienden iets anders willen dan in het boekje staat?</span><span class="en">… your friends want something other than what the booklet says?</span></dt>
+        <dd><span class="nl">Dat mag. Ga met ze mee. Dit draaiboek is een hulp, geen wet.</span><span class="en">That is fine. Go along with them. This script is a help, not a law.</span></dd>
+      </dl></div>
 
-      <h2><span class="nr">4</span><span><span class="nl">Aankomen bij de Keep</span><span class="en">Arriving at the Keep</span></span></h2>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Het bos houdt op. Op een heuvel voor jullie staat een stenen burcht met hoge muren: de Keep. Bij de poort staan twee wachters. Een van hen roept: “Halt! Wie zijn jullie, en wat komen jullie doen?”</span>
-        <span class="en">The woods come to an end. On a hill ahead stands a stone fortress with high walls: the Keep. Two guards stand at the gate. One of them calls: “Halt! Who are you, and what is your business?”</span>
-      </blockquote>
       <p>
-        <span class="nl">De wachters heten <strong>Bartho</strong> en <strong>Gala</strong>. Jij praat voor allebei. Laat de spelers vertellen wie ze zijn. Daarna vragen de wachters of de helden de Keep willen helpen.</span>
-        <span class="en">The guards are called <strong>Bartho</strong> and <strong>Gala</strong>. You speak for both. Let the players say who they are. Then the guards ask whether the heroes will help the Keep.</span>
+        <span class="nl">Printen? Gebruik gewoon <em>Afdrukken</em> in je browser: deze pagina gaat dan vanzelf open.</span>
+        <span class="en">Printing? Just use <em>Print</em> in your browser: this page opens up by itself.</span>
       </p>
-      <p class="zeg-als"><span class="nl"><strong>Weten ze niet waar ze heen moeten?</strong> Zeg:</span><span class="en"><strong>Not sure where to go?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">“Jullie zien er moe en hongerig uit. In de kroeg krijg je warm eten. En wie weet hoor je daar nog wat.”</span>
-        <span class="en">“You look tired and hungry. The tavern serves hot food. And who knows what you might hear there.”</span>
-      </blockquote>
-      <p>
-        <span class="nl">De kroeg is de <span lang="en">Tavern</span>, nummer 9 op de plattegrond van de Keep. Daar kun je een gerucht voorlezen van de achterkant van een kaart van iemand uit de Keep.</span>
-        <span class="en">The tavern is area 9 on the Keep map. There you can read out a rumour from the back of the card of someone in the Keep.</span>
-      </p>
-      <p class="zeg-als"><span class="nl"><strong>Willen ze slapen?</strong> Zeg:</span><span class="en"><strong>Do they want to sleep?</strong> Say:</span></p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Jullie krijgen een kamer in de herberg. Het bed is zacht, het vuur knispert. Jullie slapen tot de zon opkomt. Pak al je fiches maar terug.</span>
-        <span class="en">You get a room at the inn. The bed is soft, the fire crackles. You sleep until sunrise. Take all your tokens back.</span>
-      </blockquote>
-      <p>
-        <span class="nl">De herberg is de <span lang="en">Inn</span>, nummer 8. Daar zien ze Haldryck terug. Een nacht slapen is een <span class="term" lang="en">Long Rest</span>: alle hit points en Power Tokens terug.</span>
-        <span class="en">The inn is area 8. There they meet Haldryck again. A night’s sleep is a <span class="term">Long Rest</span>: all hit points and Power Tokens back.</span>
-      </p>
-
-      <h2><span class="nr">5</span><span><span class="nl">Stoppen, en de volgende keer</span><span class="en">Stopping, and next time</span></span></h2>
-      <p>
-        <span class="nl">Slapen in de Keep is een mooi einde van de avond. Iedereen stopt zijn eigen kaarten en fiches in een zakje, dan ligt alles de volgende keer zo weer klaar.</span>
-        <span class="en">Sleeping in the Keep is a good end to the night. Everyone puts their own cards and tokens in a baggie, so everything is ready again next time.</span>
-      </p>
-      <blockquote class="oefen-citaat">
-        <span class="nl">Hier stoppen we voor vandaag. Volgende keer gaan we verder in de Keep. Wat was jullie mooiste moment?</span>
-        <span class="en">This is where we stop for today. Next time we carry on in the Keep. What was your favourite moment?</span>
-      </blockquote>
-      <p>
-        <span class="nl">De volgende keer vertelt kasteelheer <strong>Winvarle</strong> over de <span class="term" lang="en">Caves of Chaos</span> en stuurt hij de helden erheen. Daar worden de helden sterker: volgens de makers krijgen ze een level door grotten af te maken.</span>
-        <span class="en">Next time the castellan <strong>Winvarle</strong> tells them about the <span class="term">Caves of Chaos</span> and sends the heroes there. That is where the heroes grow stronger: according to the makers they gain levels by completing caves.</span>
-      </p>
-      <div class="gouden-regel">
-        <p>
-          <span class="nl"><strong>Willen je vrienden iets anders dan in het boekje staat?</strong> Dat mag. Ga met ze mee. De volgorde hierboven is een hulpmiddel, geen wet.</span>
-          <span class="en"><strong>Do your friends want something other than what the booklet says?</strong> That is fine. Go along with them. The order above is a help, not a law.</span>
-        </p>
-      </div>
 
       <a class="verder" href="spiek.html">
         <span><span class="nl">Naar de spiekpagina</span><span class="en">To the cheat sheet</span><small><span class="nl">Die mag iedereen zien</span><span class="en">Everyone may see that one</span></small></span>

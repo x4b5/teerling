@@ -60,4 +60,8 @@
 
   startTaal();
   startAfvinklijst();
+  // Printen: open eerst het geheime deel, anders komt het niet op papier.
+  window.addEventListener('beforeprint', () => {
+    document.querySelectorAll('details.geheim').forEach((d) => { d.open = true; });
+  });
 })();
