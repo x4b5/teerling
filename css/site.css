@@ -595,3 +595,4 @@ html[data-lang="en"] .db-let::before { content: "NOTE"; }
   .db, .stap { break-inside: avoid; }
   .stap { break-after: avoid; }
 }
+.leeswijzer-kop { font-size: 1.3rem; margin-top: 1.6rem; }
