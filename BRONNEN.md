@@ -78,7 +78,14 @@ Alleen feiten, in eigen woorden. De tekst zelf staat niet in de repo.
   geheim te bewaren en geeft dan wat goud.
 - Bandit Ambush: plattegrond Trail, Pral (Hostile) en 3 Bandits, Magic
   Item-kaarten. Praten tegen Pral met Disadvantage (voorbeeld DC 13). Makkelijker:
-  bandiet eraf; moeilijker: bandiet erbij. Vervolg op blz. 7 (geen foto).
+  bandiet eraf; moeilijker: bandiet erbij.
+- Blz. 7: gevecht ontlopen met Deception, Persuasion of Intimidation, DC 13
+  (met Disadvantage, want Pral is Hostile); gelukt = ongedeerd door. Gevecht:
+  Pral eigen Initiative, de drie bandieten samen één worp. Fiches volgens map 1.1,
+  helden bij "Suggested Start Area". Een held die door hen op 0 komt is
+  Unconscious maar meteen Stable. Iedereen neer: een uur later wakker met 1 HP,
+  10 GP minder per held, spotbriefje; Pral kan terugkomen. Gewonnen: 20 GP en één
+  Magic Item-kaart.
 - Vetgedrukte namen = onderdeel klaarleggen. NPC-kaart: plaatjeskant naar de
   spelers, achterkant voor de spelleider. Goud: Gold Piece-fiches, eerlijk delen.
 

@@ -5,7 +5,6 @@ gestippeld vakje. Vul niets in op gevoel. Wat we wél weten staat in BRONNEN.md.
 
 ## Wachten op foto's uit de doos
 
-- [ ] Wilderness blz. 7, **Fighting the Bandits**: hoe het gevecht met Pral verder gaat. → `wilderness.html`
 
 - [ ] Klassenborden **Fighter, Rogue, Wizard**: de kant van level 2, en het bord van level 3 (beide kanten). → `level-2.html` en `level-3.html`
 - [ ] Klassenbord **Cleric**, level 3, kant Light Domain.
@@ -23,6 +22,8 @@ gestippeld vakje. Vul niets in op gevoel. Wat we wél weten staat in BRONNEN.md.
 - [ ] De gedrukte namen van de twee Wizard-richtingen.
 
 ## Dicht
+
+- [x] Hoe loopt het gevecht met Pral af? Niemand sterft; zie BRONNEN, blz. 7. (foto)
 
 - [x] Wanneer geeft Wilderness een level? Na een ontmoeting in alle vier de regio's. (foto blz. 2)
 - [x] Hoeveel ontmoetingen heeft de Trail? Vier, met Mallyn als tweede. (foto blz. 4)
