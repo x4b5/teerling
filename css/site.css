@@ -558,3 +558,40 @@ strong { font-weight: 700; }
 .sprongen a { padding: 0.3rem 0.7rem; border: 1.5px solid var(--blauw); border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 0.95rem; color: var(--blauw); background: var(--blad); }
 .spiek .kaart { scroll-margin-top: 1rem; }
 @media print { .sprongen { display: none; } }
+
+/* Spelleiderspagina: draaiboek. Elke stap heeft vakjes DOE / ZEG / ALS / WORP. */
+.stap { margin-top: 1.8rem; padding-bottom: 0.2rem; border-bottom: 3px solid var(--rood); font-size: 1.3rem; scroll-margin-top: 1rem; }
+.stap small { font-weight: 400; color: var(--zacht); font-size: 0.95rem; }
+.db { margin: 0.6rem 0; padding: 0.55rem 0.9rem 0.6rem; border-left: 6px solid var(--inkt); background: var(--blad); }
+.db > :first-child { margin-top: 0; }
+.db > p, .db > ul, .db > ol, .db > dl { margin-bottom: 0; }
+.db::before { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; color: var(--zacht); }
+.db-doe { border-color: var(--groen); background: var(--groen-vlak); }
+.db-zeg { border-color: var(--rood); background: var(--rood-vlak); font-size: 1.15rem; line-height: 1.45; }
+.db-worp { border-color: var(--blauw); background: var(--blauw-vlak); }
+.db-schat { border-color: var(--goud); background: var(--goud-vlak); }
+.db-als { border-color: var(--inkt); border-top: 1px solid var(--raster); border-right: 1px solid var(--raster); border-bottom: 1px solid var(--raster); }
+.db-let { border: 2px solid var(--rood); border-left-width: 6px; }
+.db-doe::before { content: "DOE"; }
+.db-zeg::before { content: "ZEG"; }
+.db-worp::before { content: "WORP"; }
+.db-schat::before { content: "SCHAT"; }
+.db-als::before { content: "ALS …"; }
+.db-let::before { content: "LET OP"; }
+html[data-lang="en"] .db-doe::before { content: "DO"; }
+html[data-lang="en"] .db-zeg::before { content: "SAY"; }
+html[data-lang="en"] .db-worp::before { content: "ROLL"; }
+html[data-lang="en"] .db-schat::before { content: "LOOT"; }
+html[data-lang="en"] .db-als::before { content: "IF …"; }
+html[data-lang="en"] .db-let::before { content: "NOTE"; }
+.db dt { font-weight: 700; margin-top: 0.5rem; }
+.db dt:first-child { margin-top: 0.2rem; }
+.db dd { margin: 0.1rem 0 0 1rem; }
+.db .geheim-noot { color: var(--zacht); font-style: italic; }
+.lus3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; margin: 0.8rem 0; text-align: center; }
+.lus3 div { border: 2px solid var(--inkt); padding: 0.45rem 0.3rem; font-weight: 700; background: var(--blad); font-size: 1rem; line-height: 1.3; }
+@media print {
+  .geheim { break-inside: auto; box-shadow: none; }
+  .db, .stap { break-inside: avoid; }
+  .stap { break-after: avoid; }
+}
