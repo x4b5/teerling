@@ -19,7 +19,11 @@ komen in een gestippeld vakje, met "kijk in je boekje" erbij.
 - De boekjes zijn "suitable for 30- to 90-minute game sessions": één speelsessie duurt dus 30 tot 90 minuten (niet: elk stukje). [WotC: posts/2062, posts/2063]
 - Van uitpakken tot spelen: ongeveer 20 minuten bij testers. [WotC: posts/2063]
 
-## Read Me First, voorkant [FOTO: geekdad.com/wp-content/uploads/2025/10/DNDBorderlands-Components.png]
+## Read Me First, voorkant [FOTO: geekdad.com/wp-content/uploads/2025/10/DNDBorderlands-Components.png; ook eigen foto 8 december 2026]
+
+Nieuw op de eigen foto: fiches en kaarten gaan in een sorteerbak uit de doos; er staat
+een QR-code naar een "Quick-Start Video"; de Play Guide heeft een woordenlijst van
+regeltermen (woorden met een hoofdletter).
 
 1. Boekjes en plattegronden uit de doos, twee stapels.
 2. Fiches uitdrukken, sorteren op soort, de Player Character Tokens apart.
