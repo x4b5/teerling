@@ -6,9 +6,6 @@
 <title>De teerling is geworpen · Spiekpagina</title>
 <meta name="description" content="De spiekpagina voor de spelleider, voor aan tafel. The Dungeon Master's cheat sheet for the table.">
 <script>(function(){var t=null;try{t=new URLSearchParams(location.search).get('lang')||localStorage.getItem('teerling:taal')}catch(e){}if(t!=='nl'&&t!=='en'){t=(navigator.language||'nl').toLowerCase().indexOf('nl')===0?'nl':'en'}document.documentElement.dataset.lang=t;document.documentElement.lang=t})()</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,700;1,400&amp;family=Grenze+Gotisch:wght@600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -44,9 +41,20 @@
     <span class="pijl" aria-hidden="true">→</span>
   </a>
 
+  <nav class="sprongen" aria-label="Spring naar / Jump to">
+    <a href="#worp"><span class="nl">Worp</span><span class="en">Roll</span></a>
+    <a href="#gevecht"><span class="nl">Gevecht</span><span class="en">Fight</span></a>
+    <a href="#aanval"><span class="nl">Aanval</span><span class="en">Attack</span></a>
+    <a href="#nul">0 HP</a>
+    <a href="#spreuken"><span class="nl">Spreuken</span><span class="en">Spells</span></a>
+    <a href="#rust"><span class="nl">Rust</span><span class="en">Rest</span></a>
+    <a href="#vast"><span class="nl">Vastgelopen</span><span class="en">Stuck</span></a>
+    <a href="#bak"><span class="nl">Dobbelbak</span><span class="en">Dice</span></a>
+  </nav>
+
   <div class="spiek">
 
-    <div class="kaart">
+    <div class="kaart" id="lus">
       <h3><span class="nl">De lus</span><span class="en">The loop</span></h3>
       <ol>
         <li><span class="nl">Jij beschrijft wat er te zien is.</span><span class="en">You describe what they see.</span></li>
@@ -56,7 +64,7 @@
       <p><span class="nl">Eindig met: <strong>“Wat doen jullie?”</strong></span><span class="en">End with: <strong>“What do you do?”</strong></span></p>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="worp">
       <h3><span class="nl">De worp</span><span class="en">The roll</span></h3>
       <p><span class="nl">Alleen als het kan mislukken en spannend is.</span><span class="en">Only when it can fail and it is exciting.</span></p>
       <p><strong><span class="nl">d20 + getal van het bord</span><span class="en">d20 + number on the board</span></strong><br><span class="nl">gelijk of hoger dan het doelgetal = gelukt</span><span class="en">equal to or higher than the target = success</span></p>
@@ -65,9 +73,10 @@
         <li><span class="nl">Aanvallen: het doelgetal is de <strong>Armor Class</strong> van het doelwit.</span><span class="en">Attacking: the target is the target's <strong>Armor Class</strong>.</span></li>
       </ul>
       <p><span class="nl">In het boekje: <strong lang="en">DC 12 Wisdom (Perception) check</strong> = d20 + het getal bij <span lang="en">Perception</span>, 12 of hoger.</span><span class="en">In the booklet: <strong>DC 12 Wisdom (Perception) check</strong> = d20 + the number for Perception, 12 or higher.</span></p>
+      <p><span class="nl">Alleen een eigenschap, zoals <strong lang="en">Strength check</strong>? Dan het getal in het rondje bij <span lang="en">STR</span>.</span><span class="en">Only an ability, such as <strong>Strength check</strong>? Then the number in the circle for STR.</span></p>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="doelgetal">
       <h3><span class="nl">Welk doelgetal?</span><span class="en">Which target number?</span></h3>
       <ul class="ladder">
         <li><b>5</b><span><span class="nl">heel makkelijk</span><span class="en">very easy</span></span></li>
@@ -80,7 +89,7 @@
       <p><span class="nl">Staat er een getal in je boekje, dan geldt dat.</span><span class="en">If your booklet gives a number, use that.</span></p>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="vaardigheid">
       <h3><span class="nl">Welke vaardigheid?</span><span class="en">Which skill?</span></h3>
       <p><span class="nl">Jij zegt de naam, de speler zoekt het getal links op zijn bord.</span><span class="en">You name it, the player finds the number on the left of their board.</span></p>
       <ul>
@@ -88,7 +97,7 @@
         <li><strong lang="en">Acrobatics</strong> · <span class="nl">evenwicht houden, een kunstje</span><span class="en">keeping your balance, a stunt</span></li>
         <li><strong lang="en">Stealth</strong> · <span class="nl">sluipen, je verstoppen</span><span class="en">sneaking, hiding</span></li>
         <li><strong lang="en">Sleight of Hand</strong> · <span class="nl">iets ongemerkt pakken of wegstoppen</span><span class="en">taking or hiding something unnoticed</span></li>
-        <li><strong lang="en">Perception</strong> · <span class="nl">iets opmerken, luisteren, rondkijken</span><span class="en">noticing something, listening, looking around</span></li>
+        <li><strong lang="en">Perception</strong> · <span class="nl">iets opmerken, luisteren, rondkijken, zoeken naar iets verstopts</span><span class="en">noticing something, listening, looking around, searching for something hidden</span></li>
         <li><strong lang="en">Investigation</strong> · <span class="nl">uitpluizen hoe iets werkt</span><span class="en">working out how something works</span></li>
         <li><strong lang="en">Insight</strong> · <span class="nl">aanvoelen wat iemand van plan is</span><span class="en">sensing what someone intends</span></li>
         <li><strong lang="en">Persuasion</strong> · <span class="nl">eerlijk overhalen</span><span class="en">honestly talking someone round</span></li>
@@ -102,54 +111,105 @@
       </ul>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="save">
       <h3><span class="nl">De spreuk waarbij het doelwit gooit</span><span class="en">The spell where the target rolls</span></h3>
       <p><span class="nl">Staat er <strong lang="en">saving throw</strong> op de spreukkaart? Dan gooit het <strong>doelwit</strong>: d20 + zijn getal bij die <span lang="en">Save</span>. Doelgetal: de <strong lang="en">Spell Save DC</strong> van de tovenaar (rode balk op zijn bord). Gelijk of hoger = weerstaan.</span><span class="en">Does the spell card say <strong>saving throw</strong>? Then the <strong>target</strong> rolls: d20 + its number for that Save. Target number: the caster's <strong>Spell Save DC</strong> (red bar on their board). Equal or higher = resisted.</span></p>
+      <p><span class="nl">Ook bij gif, vallen of een monsterkracht kan het boekje erom vragen. <strong lang="en">DC 12 Constitution saving throw</strong> = de held gooit d20 + zijn getal bij <span lang="en">CON Save</span>, 12 of hoger.</span><span class="en">Poison, falling or a monster power can call for one too. <strong>DC 12 Constitution saving throw</strong> = the hero rolls d20 + their CON Save number, 12 or higher.</span></p>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="adv">
       <h3>Advantage · Disadvantage</h3>
       <ul>
         <li><span class="nl"><strong>Advantage</strong> (hulp, slim plan): twee d20's, de hoogste telt.</span><span class="en"><strong>Advantage</strong> (help, clever plan): two d20s, the higher counts.</span></li>
         <li><span class="nl"><strong>Disadvantage</strong> (donker, glad, haast): twee d20's, de laagste telt.</span><span class="en"><strong>Disadvantage</strong> (dark, slippery, rushed): two d20s, the lower counts.</span></li>
+      </ul>
+      <p><span class="nl">In een gevecht vaak:</span><span class="en">Common in a fight:</span></p>
+      <ul>
+        <li><span class="nl"><strong>Advantage:</strong> het doelwit ziet de aanvaller niet (verstopt); het doelwit ligt op de grond en jij staat ernaast; het doelwit is bewusteloos; een vriend deed <span lang="en">Help</span>.</span><span class="en"><strong>Advantage:</strong> the target cannot see the attacker (hidden); the target is lying on the ground and you are next to it; the target is unconscious; a friend took the Help action.</span></li>
+        <li><span class="nl"><strong>Disadvantage:</strong> een aanval op afstand (ook een spreuk) terwijl er een vijand naast je staat; op afstand aanvallen op iemand die op de grond ligt; het doelwit doet <span lang="en">Dodge</span>; je ziet het doelwit niet.</span><span class="en"><strong>Disadvantage:</strong> a ranged attack (spells too) while an enemy stands next to you; a ranged attack on someone lying on the ground; the target is Dodging; you cannot see the target.</span></li>
         <li><span class="nl">Allebei tegelijk: gewoon één d20.</span><span class="en">Both at once: just one d20.</span></li>
       </ul>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="gevecht">
       <h3><span class="nl">Een gevecht</span><span class="en">A fight</span></h3>
       <ol>
         <li><span class="nl"><strong>“Gooi Initiative!”</strong> Iedereen d20 + Initiative. Jij gooit voor de monsters.</span><span class="en"><strong>“Roll Initiative!”</strong> Everyone d20 + Initiative. You roll for the monsters.</span></li>
         <li><span class="nl">Schrijf op van hoog naar laag. Die volgorde blijft. Gelijk? Twee helden kiezen zelf; held tegen monster: jij kiest.</span><span class="en">Write it down from high to low. That order stays. A tie? Two heroes choose themselves; hero against monster: you choose.</span></li>
-        <li><span class="nl">Elke beurt: <strong>bewegen + één actie</strong>. Meestal <span lang="en">Attack</span>, <span lang="en">Magic</span>, <span lang="en">Dash</span> (nog een keer je Speed) of <span lang="en">Dodge</span> (aanvallen op jou met Disadvantage).</span><span class="en">Every turn: <strong>move + one action</strong>. Usually Attack, Magic, Dash (your Speed once more) or Dodge (attacks on you have Disadvantage).</span></li>
+        <li><span class="nl">Elke beurt: <strong>bewegen + één actie</strong>. Meestal <span lang="en">Attack</span>, <span lang="en">Magic</span>, <span lang="en">Dash</span> (nog een keer je Speed) of <span lang="en">Dodge</span> (aanvallen op jou met Disadvantage). Een <span lang="en">Bonus Action</span> erbij alleen als een kaart of het bord dat zegt. Alle acties staan op de kaart <span lang="en">On Your Turn</span>.</span><span class="en">Every turn: <strong>move + one action</strong>. Usually Attack, Magic, Dash (your Speed once more) or Dodge (attacks on you have Disadvantage). A Bonus Action on top only if a card or the board says so. All actions are on the On Your Turn card.</span></li>
         <li><span class="nl">Wegloopt van een vijand naast je? Die mag één keer extra slaan (<span lang="en">Opportunity Attack</span>). Veilig weg: <span lang="en">Disengage</span>.</span><span class="en">Walking away from an enemy next to you? It gets one extra strike (Opportunity Attack). To leave safely: Disengage.</span></li>
         <li><span class="nl">Iedereen geweest? Volgende ronde, weer vooraan.</span><span class="en">Everyone done? Next round, from the top.</span></li>
       </ol>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="aanval">
       <h3><span class="nl">Een aanval</span><span class="en">An attack</span></h3>
       <ol>
-        <li><span class="nl">De aanvaller gooit d20 + aanvalsgetal.</span><span class="en">The attacker rolls d20 + attack number.</span></li>
+        <li><span class="nl">De aanvaller gooit d20 + aanvalsgetal. Valt een monster aan, dan gooi jij, met het getal van de monsterkaart, tegen de Armor Class in het rode vak van de held.</span><span class="en">The attacker rolls d20 + attack number. When a monster attacks, you roll, with the number from the monster card, against the Armor Class in the hero's red box.</span></li>
         <li><span class="nl">Minstens de Armor Class? <strong>Raak.</strong></span><span class="en">At least the Armor Class? <strong>A hit.</strong></span></li>
         <li><span class="nl">Gooi de schade van de kaart. Zoveel hit points eraf.</span><span class="en">Roll the damage on the card. That many hit points off.</span></li>
       </ol>
       <p><span class="nl"><strong>20</strong> op de dobbelsteen: altijd raak, schadedobbelstenen twee keer (het vaste getal één keer). <strong>1</strong>: altijd mis. Dit geldt alleen bij aanvallen.</span><span class="en"><strong>20</strong> on the die: always a hit, damage dice twice (the fixed number once). <strong>1</strong>: always a miss. This applies to attacks only.</span></p>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="nul">
       <h3><span class="nl">Nul hit points</span><span class="en">Zero hit points</span></h3>
       <ul>
         <li><span class="nl"><strong>Monster:</strong> verslagen.</span><span class="en"><strong>Monster:</strong> defeated.</span></li>
         <li><span class="nl"><strong>Held:</strong> bewusteloos. Begin van zijn eigen beurt een d20 zonder iets erbij.</span><span class="en"><strong>Hero:</strong> unconscious. Start of their own turn a d20 with nothing added.</span></li>
-        <li><span class="nl">10 of hoger: goed. Drie keer goed: stabiel (nog bewusteloos, maar gooit niet meer).</span><span class="en">10 or higher: success. Three successes: stable (still unconscious, but no more rolls).</span></li>
+        <li><span class="nl">10 of hoger: goed. Drie keer goed: stabiel (nog bewusteloos, gooit niet meer; na 1d4 uur vanzelf 1 hit point). Wakker of stabiel: de telling gaat weer op nul.</span><span class="en">10 or higher: success. Three successes: stable (still unconscious, no more rolls; 1 hit point on their own after 1d4 hours). Awake or stable: the count goes back to zero.</span></li>
         <li><span class="nl">9 of lager: fout. Drie keer fout: dood.</span><span class="en">9 or lower: failure. Three failures: dead.</span></li>
         <li><span class="nl">Een 20: 1 hit point terug. Een 1: twee keer fout.</span><span class="en">A 20: 1 hit point back. A 1: two failures.</span></li>
-        <li><span class="nl">Schade terwijl hij op 0 ligt: één keer fout. Hit points terug van een vriend: meteen wakker.</span><span class="en">Damage while at 0: one failure. Hit points back from a friend: awake at once.</span></li>
+        <li><span class="nl">Schade terwijl hij op 0 ligt: één keer fout. Aanval op hem: met Advantage; raak van vlak ernaast = Critical Hit = twee keer fout.</span><span class="en">Damage while at 0: one failure. Attacks on them: with Advantage; a hit from right next to them = Critical Hit = two failures.</span></li>
+        <li><span class="nl">Hit points terug van een vriend: meteen wakker.</span><span class="en">Hit points back from a friend: awake at once.</span></li>
+        <li><span class="nl"><strong>Monster niet doden?</strong> Aanval van dichtbij op 0: de speler mag zeggen “buiten westen”. Het monster houdt 1 hit point, is bewusteloos en wordt na een uur wakker (of eerder als het geneest).</span><span class="en"><strong>Not killing a monster?</strong> A close-up attack that drops it to 0: the player may say “knocked out”. The monster keeps 1 hit point, is unconscious and wakes after an hour (or sooner if healed).</span></li>
       </ul>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="waar">
+      <h3><span class="nl">Waar staat het op het bord?</span><span class="en">Where is it on the board?</span></h3>
+      <ul>
+        <li><span class="nl"><strong>Rode balk:</strong> aanvalsgetal en <span lang="en">Spell Save DC</span>.</span><span class="en"><strong>Red bar:</strong> attack number and Spell Save DC.</span></li>
+        <li><span class="nl"><strong>Rood vak:</strong> <span lang="en">Armor Class</span> (ligt er een harnaskaart, dan die).</span><span class="en"><strong>Red box:</strong> Armor Class (if an armour card lies there, that one).</span></li>
+        <li><span class="nl"><strong>Linkerkolom:</strong> vaardigheden en <span lang="en">Saves</span>; het getal in het rondje is de eigenschap zelf.</span><span class="en"><strong>Left column:</strong> skills and Saves; the number in the circle is the ability itself.</span></li>
+        <li><span class="nl"><strong>Midden:</strong> <span lang="en">Initiative</span>, <span lang="en">Speed</span> en de hit point-fiches.</span><span class="en"><strong>Middle:</strong> Initiative, Speed and the hit point tokens.</span></li>
+        <li><span class="nl"><strong>Rechts:</strong> krachten met Power Tokens, en wat je terugkrijgt na rusten.</span><span class="en"><strong>Right:</strong> powers with Power Tokens, and what you get back after resting.</span></li>
+        <li><span class="nl"><strong>Monster:</strong> alles op zijn monsterkaart.</span><span class="en"><strong>Monster:</strong> everything on its monster card.</span></li>
+      </ul>
+    </div>
+
+    <div class="kaart" id="spreuken">
+      <h3><span class="nl">Krachten en spreuken</span><span class="en">Powers and spells</span></h3>
+      <ul>
+        <li><span class="nl">Een spreuk of kracht gebruiken: <strong>één Power Token eraf</strong>, tenzij de kaart of het bord iets anders zegt.</span><span class="en">Using a spell or power: <strong>one Power Token off</strong>, unless the card or board says otherwise.</span></li>
+        <li><span class="nl">Op is op, tot een <span lang="en">Short Rest</span> (als het bord het zegt) of een <span lang="en">Long Rest</span>.</span><span class="en">Gone is gone, until a Short Rest (if the board says so) or a Long Rest.</span></li>
+        <li><span class="nl"><strong lang="en">Sneak Attack</strong> (Rogue): één keer per beurt 1d6 extra, met een Finesse- of afstandswapen, als hij Advantage heeft of er een vriend naast het doelwit staat.</span><span class="en"><strong>Sneak Attack</strong> (Rogue): once per turn 1d6 extra, with a Finesse or ranged weapon, if they have Advantage or a friend is next to the target.</span></li>
+        <li><span class="nl"><strong lang="en">Second Wind</strong> (Fighter): een <span lang="en">Bonus Action</span>, dus naast zijn gewone actie.</span><span class="en"><strong>Second Wind</strong> (Fighter): a Bonus Action, so on top of their normal action.</span></li>
+      </ul>
+    </div>
+
+    <div class="kaart" id="geks">
+      <h3><span class="nl">Iets wat niet op een kaart staat</span><span class="en">Something not on any card</span></h3>
+      <p><span class="nl">Een held wil een kaars omgooien, een tafel omduwen, aan een kroonluchter slingeren?</span><span class="en">A hero wants to knock over a candle, shove a table, swing from a chandelier?</span></p>
+      <ol>
+        <li><span class="nl">In een gevecht kost het zijn actie.</span><span class="en">In a fight it costs their action.</span></li>
+        <li><span class="nl">Kies een vaardigheid (vaak <span lang="en">Athletics</span> of <span lang="en">Acrobatics</span>) en een doelgetal, meestal 10 of 15.</span><span class="en">Pick a skill (often Athletics or Acrobatics) and a target number, usually 10 or 15.</span></li>
+        <li><span class="nl">Gelukt? Kies één gevolg: het monster valt om, schuift een vakje op, of krijgt wat schade.</span><span class="en">Success? Pick one result: the monster falls over, slides one square, or takes some damage.</span></li>
+      </ol>
+      <div class="vakje"><p><span class="nl">Hoeveel schade? Dat staat nergens op een kaart: <strong>jij kiest</strong>. Een kleine dobbelsteen (1d6) voor iets kleins, een grotere (1d10) voor iets flinks, zoals vuur.</span><span class="en">How much damage? No card says: <strong>you choose</strong>. A small die (1d6) for something small, a bigger one (1d10) for something big, like fire.</span></p></div>
+      <p><span class="nl">Was het slim of grappig? Geef er <span lang="en">Heroic Inspiration</span> voor.</span><span class="en">Was it clever or funny? Give Heroic Inspiration for it.</span></p>
+    </div>
+
+    <div class="kaart" id="conc">
+      <h3>Concentration</h3>
+      <ul>
+        <li><span class="nl">Staat het op de spreukkaart: één tegelijk. Een tweede zulke spreuk? De eerste stopt.</span><span class="en">If the spell card says so: one at a time. A second such spell? The first one ends.</span></li>
+        <li><span class="nl">Schade? Gooi d20 + <span lang="en">CON Save</span>, tegen DC 10 (of de helft van de schade, als dat meer is). Mislukt: de spreuk stopt.</span><span class="en">Damage? Roll d20 + CON Save, against DC 10 (or half the damage, if that is more). Failed: the spell ends.</span></li>
+        <li><span class="nl">Op 0 hit points: de spreuk stopt.</span><span class="en">At 0 hit points: the spell ends.</span></li>
+      </ul>
+    </div>
+
+    <div class="kaart" id="rust">
       <h3><span class="nl">Uitrusten</span><span class="en">Resting</span></h3>
       <ul>
         <li><span class="nl"><strong>Short Rest:</strong> wat rechtsonder op je bord staat: een vast aantal hit points, soms één Power Token.</span><span class="en"><strong>Short Rest:</strong> what the bottom right of your board says: a fixed number of hit points, sometimes one Power Token.</span></li>
@@ -157,22 +217,25 @@
       </ul>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="vast">
       <h3><span class="nl">Vastgelopen?</span><span class="en">Stuck?</span></h3>
       <ul>
         <li><span class="nl">Vraag: <strong>“Wat doen jullie?”</strong></span><span class="en">Ask: <strong>“What do you do?”</strong></span></li>
         <li><span class="nl">Weet niemand het? Wijs op een bord: “Waar is jouw held goed in?”</span><span class="en">Nobody knows? Point at a board: “What is your hero good at?”</span></li>
+        <li><span class="nl">Nog steeds stil? <strong>Laat iets gebeuren</strong>: een geluid, iemand komt eraan, het begint te regenen.</span><span class="en">Still quiet? <strong>Make something happen</strong>: a noise, someone approaches, it starts to rain.</span></li>
+        <li><span class="nl">Geen idee waar ze heen moeten? Laat iemand een gerucht vertellen. Geruchten staan op de achterkant van de <span lang="en">NPC</span>-kaarten.</span><span class="en">No idea where to go? Have someone tell a rumour. Rumours are on the back of the NPC cards.</span></li>
+        <li><span class="nl">Ruzie over de richting? Laat stemmen, of laat de held met de hoogste <span lang="en">Perception</span> eerst rondkijken.</span><span class="en">Arguing about which way? Let them vote, or let the hero with the highest Perception look around first.</span></li>
         <li><span class="nl">Weet jij een regel niet? Kies wat eerlijk voelt, zeg het hardop, speel door.</span><span class="en">Not sure about a rule? Pick what feels fair, say it out loud, keep playing.</span></li>
         <li><span class="nl">Stopt de avond? Iedereen stopt zijn kaarten en fiches in een eigen zakje. Midden in een gevecht: schrijf ook op wie aan de beurt was en hoeveel hit points de monsters nog hebben.</span><span class="en">Stopping for the night? Everyone puts their cards and tokens in their own baggie. In the middle of a fight: also write down whose turn it was and how many hit points the monsters have left.</span></li>
       </ul>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="beloning">
       <h3><span class="nl">Een beloning uitdelen</span><span class="en">Handing out a reward</span></h3>
       <p><span class="nl">Doet iemand iets dappers, slims of grappigs? Geef <strong lang="en">Heroic Inspiration</strong>: één keer een dobbelsteen opnieuw gooien, direct na de worp. De nieuwe worp telt. Hoogstens één tegelijk. Ook fijn voor wie de hele avond pech heeft.</span><span class="en">Someone does something brave, clever or funny? Give <strong>Heroic Inspiration</strong>: reroll one die, once, right after the roll. The new roll counts. One at a time at most. Also nice for whoever has had bad luck all night.</span></p>
     </div>
 
-    <div class="kaart">
+    <div class="kaart" id="bak">
       <h3><span class="nl">Dobbelbak</span><span class="en">Dice tray</span></h3>
       <p><span class="nl">Dobbelsteen onder de bank gerold? Gooi hier.</span><span class="en">Die rolled under the sofa? Roll here.</span></p>
       <div class="bak" role="group" aria-label="Dobbelstenen / Dice">

@@ -125,14 +125,15 @@
           alleenAls: 'raak',
           id: 'verslagen',
           kritiekVan: 'raak',
-          zijden: 8,
+          aantal: 2,
+          zijden: 6,
           bonus: 3,
           hp: 9,
           doelwit: { nl: 'De wolf', en: 'The wolf' },
           bijNul: { nl: 'De wolf is verslagen.', en: 'The wolf is defeated.' },
           inleiding: {
-            nl: 'Raak! Op de kaart van het zwaard staat de schade: 1d8 + 3. Dat is één keer de dobbelsteen met acht vlakken, plus 3. De wolf heeft 9 hit points.',
-            en: 'A hit! The sword card shows the damage: 1d8 + 3. That is the eight-sided die once, plus 3. The wolf has 9 hit points.',
+            nl: 'Raak! Op de wapenkaart staat de schade. In deze oefening: 2d6 + 3. Dat is twee keer de dobbelsteen met zes vlakken, plus 3. De wolf heeft 9 hit points.',
+            en: 'A hit! The weapon card shows the damage. In this practice: 2d6 + 3. That is the six-sided die twice, plus 3. The wolf has 9 hit points.',
           },
         },
         {
@@ -163,7 +164,7 @@
             {
               label: { nl: '“Je held is dood.”', en: '“Your hero is dead.”' },
               goed: false,
-              uitleg: { nl: 'Nee. Een held op 0 is bewusteloos. Meteen dood is hij alleen bij een reusachtige klap, en dat komt bijna nooit voor.', en: 'No. A hero at 0 is unconscious. They only die at once from a gigantic blow, which almost never happens.' },
+              uitleg: { nl: 'Nee. Een held op 0 is bewusteloos. Meteen dood is hij alleen bij een heel grote klap; dat is zeldzaam.', en: 'No. A hero at 0 is unconscious. They only die at once from a very big blow; that is rare.' },
             },
             {
               label: { nl: '“Je bent bewusteloos. Begin van je eigen beurt: gooi een d20.”', en: '“You are unconscious. Start of your own turn: roll a d20.”' },
@@ -180,8 +181,8 @@
         {
           soort: 'einde',
           tekst: {
-            nl: 'Dat was één ronde: iedereen is één keer aan de beurt geweest. Een echt gevecht is een paar van zulke rondes achter elkaar, met meer helden en meer monsters, steeds in dezelfde volgorde.',
-            en: 'That was one round: everyone has had one turn. A real fight is a few such rounds in a row, with more heroes and more monsters, always in the same order.',
+            nl: 'Zo gaat een ronde: wie nog meedoet, is één keer aan de beurt. Een echt gevecht is een paar van zulke rondes achter elkaar, met meer helden en meer monsters, steeds in dezelfde volgorde.',
+            en: 'That is how a round goes: everyone still in the fight gets one turn. A real fight is a few such rounds in a row, with more heroes and more monsters, always in the same order.',
           },
         },
       ],

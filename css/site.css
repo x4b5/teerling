@@ -1,6 +1,14 @@
 /* De teerling is geworpen — "kaartpapier"
    Ruitjespapier, blauwe kaartlijn, één rood. In het donker: fakkellicht. */
 
+/* Lettertypen staan in fonts/ (SIL Open Font License, zie de .txt-bestanden). Alleen het latijnse deel. */
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/alegreya-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/alegreya-sans-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; font-weight: 400; font-display: swap; src: url("../fonts/alegreya-sans-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Grenze Gotisch"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/grenze-gotisch-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Grenze Gotisch"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/grenze-gotisch-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Grenze Gotisch"; font-style: normal; font-weight: 800; font-display: swap; src: url("../fonts/grenze-gotisch-latin-800-normal.woff2") format("woff2"); }
+
 :root {
   --tafel: #e9e2d0;
   --raster: #d3dfea;
@@ -544,3 +552,9 @@ strong { font-weight: 700; }
   .blad { border: 0; box-shadow: none; padding: 0; max-width: none; }
   .kaart, .vraag { break-inside: avoid; }
 }
+
+/* Spiekpagina: sprongen naar de kaartjes */
+.sprongen { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1rem; }
+.sprongen a { padding: 0.3rem 0.7rem; border: 1.5px solid var(--blauw); border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 0.95rem; color: var(--blauw); background: var(--blad); }
+.spiek .kaart { scroll-margin-top: 1rem; }
+@media print { .sprongen { display: none; } }

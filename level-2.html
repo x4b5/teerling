@@ -6,9 +6,6 @@
 <title>De teerling is geworpen · Level 2</title>
 <meta name="description" content="Level 2: het bord draait om en elke held krijgt er iets bij. Level 2: the board flips and every hero gains something.">
 <script>(function(){var t=null;try{t=new URLSearchParams(location.search).get('lang')||localStorage.getItem('teerling:taal')}catch(e){}if(t!=='nl'&&t!=='en'){t=(navigator.language||'nl').toLowerCase().indexOf('nl')===0?'nl':'en'}document.documentElement.dataset.lang=t;document.documentElement.lang=t})()</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,700;1,400&amp;family=Grenze+Gotisch:wght@600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
@@ -50,23 +47,23 @@
     <span class="en">Read this only once the first night is behind you. Four minutes.</span>
   </p>
 
-  <figure class="tekening">
-    <svg viewBox="0 0 680 190" role="img" aria-labelledby="draai-nl draai-en">
+  <figure class="tekening past smal">
+    <svg viewBox="0 0 340 300" role="img" aria-labelledby="draai-nl draai-en">
       <title id="draai-nl" class="nl">Het bord van level 1 draait om naar de kant van level 2: meer hit points en iets nieuws.</title>
       <title id="draai-en" class="en">The level 1 board flips to its level 2 side: more hit points and something new.</title>
-      <rect class="vul-blauw lijn" x="30" y="30" width="230" height="120" rx="10"/>
-      <text x="145" y="76" text-anchor="middle" class="t-groot">Level 1</text>
-      <text x="145" y="110" text-anchor="middle" class="t-klein nl">de voorkant</text>
-      <text x="145" y="110" text-anchor="middle" class="t-klein en">the front</text>
-      <path class="lijn" d="M276 90 H 396" marker-end="url(#pijl)"/>
-      <text x="336" y="74" text-anchor="middle" class="t-vet nl">omdraaien</text>
-      <text x="336" y="74" text-anchor="middle" class="t-vet en">flip</text>
-      <rect class="vul-goud lijn" x="412" y="30" width="238" height="120" rx="10"/>
-      <text x="531" y="76" text-anchor="middle" class="t-groot">Level 2</text>
-      <text x="531" y="106" text-anchor="middle" class="t-klein nl">meer hit points</text>
-      <text x="531" y="106" text-anchor="middle" class="t-klein en">more hit points</text>
-      <text x="531" y="128" text-anchor="middle" class="t-klein nl">+ iets nieuws</text>
-      <text x="531" y="128" text-anchor="middle" class="t-klein en">+ something new</text>
+      <rect class="vul-blauw lijn" x="50" y="6" width="240" height="100" rx="10"/>
+      <text x="170" y="50" text-anchor="middle" class="t-groot">Level 1</text>
+      <text x="170" y="82" text-anchor="middle" class="t-klein nl">de voorkant</text>
+      <text x="170" y="82" text-anchor="middle" class="t-klein en">the front</text>
+      <path class="lijn" d="M170 112 V 176" marker-end="url(#pijl)"/>
+      <text x="184" y="150" class="t-vet nl">omdraaien</text>
+      <text x="184" y="150" class="t-vet en">flip</text>
+      <rect class="vul-goud lijn" x="50" y="184" width="240" height="110" rx="10"/>
+      <text x="170" y="226" text-anchor="middle" class="t-groot">Level 2</text>
+      <text x="170" y="256" text-anchor="middle" class="t-klein nl">meer hit points</text>
+      <text x="170" y="256" text-anchor="middle" class="t-klein en">more hit points</text>
+      <text x="170" y="278" text-anchor="middle" class="t-klein nl">+ iets nieuws</text>
+      <text x="170" y="278" text-anchor="middle" class="t-klein en">+ something new</text>
     </svg>
   </figure>
 
@@ -119,6 +116,15 @@
     <span class="en">Well played? You give Heroic Inspiration: reroll one die, once.</span>
   </p>
 
+  <h2><span class="nr">4</span><span><span class="nl">Speel het nu: level omhoog</span><span class="en">Play it now: levelling up</span></span></h2>
+  <p>
+    <span class="nl">De helden gaan naar level 2, en daarna springt er een held over een kapotte brug. Jij leidt het. De scène is verzonnen; de getallen zijn oefengetallen.</span>
+    <span class="en">The heroes reach level 2, and then a hero jumps across a broken bridge. You run it. The scene is made up; the numbers are practice numbers.</span>
+  </p>
+  <div class="oefen" data-oefen="level2">
+    <noscript><p>Voor de oefenronde moet JavaScript aan staan. / The practice round needs JavaScript.</p></noscript>
+  </div>
+
   <h2><span class="nr">?</span><span><span class="nl">Overhoor jezelf</span><span class="en">Quiz yourself</span></span></h2>
   <details class="vraag">
     <summary><span class="nl">Wie bepaalt wanneer de helden level 2 worden?</span><span class="en">Who decides when the heroes reach level 2?</span></summary>
@@ -150,5 +156,7 @@
 </footer>
 
 <script src="js/site.js"></script>
+<script src="js/oefen-level2.js"></script>
+<script src="js/oefen.js"></script>
 </body>
 </html>
